@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '2';
+const CSS_VERSION = '3';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
