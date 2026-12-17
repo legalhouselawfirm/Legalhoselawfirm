@@ -3,6 +3,7 @@ function Header({ onNavigate, onGoSection }) {
   const [mobileOpen, setMobileOpen] = React.useState(false);
   const [activeId, setActiveId] = React.useState('');
   const goSection = (e, href) => {
+    if (!href.startsWith('#')) return; // real page links (e.g. /blog/) navigate normally
     if (onGoSection) { e.preventDefault(); setMobileOpen(false); onGoSection(href); }
   };
 
