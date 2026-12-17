@@ -78,7 +78,7 @@ const navLinks = [
   { name: 'Our Team', href: '#team' },
   { name: 'Our Work', href: '#testimonials' },
   { name: 'Internship', href: '#internship' },
-  { name: 'Legal Insights', href: '/blog/' },
+  { name: 'Blogs', href: '/blog/' },
 ];
 
 const aboutContent = {
