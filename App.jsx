@@ -1,5 +1,13 @@
 function App() {
-  const [accepted, setAccepted] = React.useState(false);
+  // The disclaimer is accepted once per browser session, so moving between the
+  // blog and the main site does not ask again.
+  const [accepted, setAccepted] = React.useState(() => {
+    try { return window.sessionStorage.getItem('lhDisclaimerAccepted') === '1'; } catch (e) { return false; }
+  });
+  const accept = () => {
+    try { window.sessionStorage.setItem('lhDisclaimerAccepted', '1'); } catch (e) { /* private mode */ }
+    setAccepted(true);
+  };
   const [page, setPage] = React.useState('home');
   const [selectedArea, setSelectedArea] = React.useState(null);
 
@@ -40,6 +48,24 @@ function App() {
     }, 60);
   };
 
+  // Links from other pages (e.g. the blog's "Contact" -> /#location) arrive with a
+  // hash. The sections render after the page loads, so scroll to it once the
+  // disclaimer is out of the way.
+  React.useEffect(() => {
+    if (!accepted) return;
+    const hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    const t = setTimeout(() => {
+      let el = null;
+      try { el = document.querySelector(hash); } catch (e) { return; }
+      if (el) {
+        const y = el.getBoundingClientRect().top + window.scrollY - 145;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }, 150);
+    return () => clearTimeout(t);
+  }, [accepted]);
+
   // Safety: always start subpages at the very top (esp. mobile, where a late
   // render could otherwise leave the previous scroll position).
   React.useEffect(() => {
@@ -59,7 +85,7 @@ function App() {
   if (page === 'practice-area') {
     return (
       <div style={{ minHeight: '100vh', background: '#fff' }}>
-        {!accepted && <LHDisclaimerModal onAccept={() => setAccepted(true)} />}
+        {!accepted && <LHDisclaimerModal onAccept={accept} />}
         <div style={accepted ? {} : { pointerEvents: 'none' }}>
           <LHHeader onNavigate={goHome} onGoSection={goToSection} />
           <LHPracticeAreaPage area={selectedArea} onBack={goHome} onGoExpertise={() => goToSection('#expertise')} />
@@ -73,7 +99,7 @@ function App() {
   if (page === 'internship-form') {
     return (
       <div style={{ minHeight: '100vh', background: '#fff' }}>
-        {!accepted && <LHDisclaimerModal onAccept={() => setAccepted(true)} />}
+        {!accepted && <LHDisclaimerModal onAccept={accept} />}
         <div style={accepted ? {} : { pointerEvents: 'none' }}>
           <LHHeader onNavigate={goHome} onGoSection={goToSection} />
           <div style={{ paddingTop: 130 }}>
@@ -89,7 +115,7 @@ function App() {
   if (page === 'corporate-inquiry') {
     return (
       <div style={{ minHeight: '100vh', background: '#fff' }}>
-        {!accepted && <LHDisclaimerModal onAccept={() => setAccepted(true)} />}
+        {!accepted && <LHDisclaimerModal onAccept={accept} />}
         <div style={accepted ? {} : { pointerEvents: 'none' }}>
           <LHHeader onNavigate={goHome} onGoSection={goToSection} />
           <div style={{ paddingTop: 130 }}>
@@ -105,7 +131,7 @@ function App() {
   return (
     <div style={{ minHeight: '100vh', background: '#fff' }}>
       <LHTweaks />
-      {!accepted && <LHDisclaimerModal onAccept={() => setAccepted(true)} />}
+      {!accepted && <LHDisclaimerModal onAccept={accept} />}
       <div style={accepted ? {} : { pointerEvents: 'none' }}>
         <LHHeader onNavigate={goHome} onGoSection={goToSection} />
         <main>
