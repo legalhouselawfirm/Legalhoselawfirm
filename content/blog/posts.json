@@ -63,5 +63,308 @@
       { "label": "Manohar Singh v. Collector, MP 4914/2022, म.प्र. उच्च न्यायालय, इंदौर (8 जनवरी 2025), 2025:MPHC-IND:836", "url": "https://mphc.gov.in/upload/indore/MPHCIND/2022/MP/4914/MP_4914_2022_FinalOrder_08-01-2025.pdf" },
       { "label": "Murlidhar v. Board of Revenue, (2013) 3 MPLJ 184" }
     ]
+  },
+  {
+    "slug": "zameen-bantwara-partition-section-178-mplrc",
+    "lang": "hi",
+    "alternate": "partition-agricultural-land-section-178-mplrc",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "title": "खेती की जमीन का बँटवारा (Partition) कैसे कराएँ? मध्य प्रदेश भू-राजस्व संहिता धारा 178 और 178-A: आवेदन, प्रक्रिया और अपील",
+    "seoTitle": "खेती की जमीन का बँटवारा कैसे कराएँ? MP भू-राजस्व संहिता धारा 178 और 178-A",
+    "short": "बँटवारा (Partition) की प्रक्रिया",
+    "coverHi": "बँटवारा",
+    "coverEn": "Partition",
+    "titleEn": "Partition of agricultural land in Madhya Pradesh: Sections 178 and 178-A of the Land Revenue Code, process and appeal",
+    "summaryEn": "How to get joint agricultural land partitioned by the Tehsildar in Madhya Pradesh under Sections 178 and 178-A MPLRC: application, documents, title disputes, daughters' share and appeal.",
+    "description": "मध्य प्रदेश में संयुक्त खेती की जमीन का बँटवारा (Partition) तहसीलदार से कैसे कराएँ: धारा 178 और 178-A, आवेदन, दस्तावेज़, स्वत्व विवाद पर 3 माह की रोक, बेटियों का हिस्सा और अपील।",
+    "keywords": [
+      "जमीन का बँटवारा कैसे करें",
+      "खेती की जमीन का बटवारा",
+      "धारा 178 भू-राजस्व संहिता",
+      "बटवारा आवेदन तहसीलदार",
+      "partition of agricultural land MP",
+      "section 178 MPLRC",
+      "family land partition India"
+    ],
+    "about": [
+      "Partition of agricultural land",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Hindu Succession Act, 1956"
+    ],
+    "faqs": [
+      {
+        "q": "क्या सभी हिस्सेदारों की सहमति ज़रूरी है?",
+        "a": "नहीं। कोई एक सह-भूमिस्वामी भी आवेदन कर सकता है। सहमति हो तो प्रक्रिया जल्दी पूरी होती है, पर असहमति में भी तहसीलदार सुनवाई के बाद बँटवारा कर सकता है।"
+      },
+      {
+        "q": "बँटवारे में कितना समय लगता है?",
+        "a": "यह आपत्तियों, पटवारी रिपोर्ट और सुनवाई की तारीखों पर निर्भर है। सहमति वाले मामलों में यह अपेक्षाकृत जल्दी होता है; स्वत्व विवाद होने पर लंबा खिंच सकता है।"
+      },
+      {
+        "q": "क्या पिता अपने जीवनकाल में बँटवारा कर सकते हैं?",
+        "a": "हाँ, धारा 178-A के अंतर्गत भूमिस्वामी अपने कानूनी वारिसों में जीवनकाल में बँटवारे के लिए आवेदन कर सकता है।"
+      },
+      {
+        "q": "क्या शादीशुदा बेटी को भी हिस्सा मिलेगा?",
+        "a": "हिंदू उत्तराधिकार अधिनियम के अनुसार विवाह से बेटी का अधिकार समाप्त नहीं होता। उसे बँटवारे की कार्यवाही में पक्षकार बनाना आवश्यक है।"
+      },
+      {
+        "q": "क्या तहसीलदार यह तय कर सकता है कि जमीन किसकी है?",
+        "a": "नहीं। स्वत्व का विवादित प्रश्न सिविल न्यायालय तय करता है; तहसीलदार दर्ज हिस्सों के आधार पर बँटवारा करता है।"
+      },
+      {
+        "q": "बँटवारे के बाद क्या अलग से सीमांकन कराना पड़ता है?",
+        "a": "ज़मीन पर पक्की सीमाएँ तय करनी हों तो धारा 129 के अंतर्गत सीमांकन कराया जा सकता है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 50, 164, 178, 178-A"
+      },
+      {
+        "label": "हिंदू उत्तराधिकार अधिनियम, 1956 (2005 संशोधन सहित), धारा 6"
+      },
+      {
+        "label": "विनीता शर्मा बनाम राकेश शर्मा, (2020) 9 SCC 1"
+      },
+      {
+        "label": "शिव कुमार वैश्य बनाम शुभकरण वैश्य, WP 504/2013, म.प्र. उच्च न्यायालय (2026)"
+      },
+      {
+        "label": "उधम सिंह बनाम कमल सिंह, WP 37832/2024, म.प्र. उच्च न्यायालय (2025)"
+      }
+    ]
+  },
+  {
+    "slug": "partition-agricultural-land-section-178-mplrc",
+    "lang": "en",
+    "alternate": "zameen-bantwara-partition-section-178-mplrc",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "title": "Partition of agricultural land in Madhya Pradesh: Sections 178 and 178-A of the Land Revenue Code, process and appeal",
+    "seoTitle": "Partition of agricultural land in MP: Section 178 and 178-A MPLRC explained",
+    "short": "Partition of agricultural land",
+    "coverHi": "Partition",
+    "description": "How to get joint agricultural land partitioned by the Tehsildar in Madhya Pradesh under Sections 178 and 178-A MPLRC: application, documents, title disputes, daughters' share and appeal.",
+    "keywords": [
+      "partition of agricultural land MP",
+      "section 178 MPLRC",
+      "section 178-A MPLRC",
+      "family land partition India",
+      "partition application Tehsildar"
+    ],
+    "about": [
+      "Partition of agricultural land",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Hindu Succession Act, 1956"
+    ],
+    "faqs": [
+      {
+        "q": "Do all co-owners have to agree?",
+        "a": "No. Any one co-bhumiswami can apply. Consent makes it faster, but the Tehsildar can partition after hearing objections."
+      },
+      {
+        "q": "How long does partition take?",
+        "a": "It depends on objections, the patwari report and hearing dates. Agreed cases move faster; title disputes take longer."
+      },
+      {
+        "q": "Can a father partition land in his lifetime?",
+        "a": "Yes, under Section 178-A among his legal heirs."
+      },
+      {
+        "q": "Does a married daughter get a share?",
+        "a": "Marriage does not end a daughter's rights under the Hindu Succession Act. She must be made a party."
+      },
+      {
+        "q": "Can the Tehsildar decide who owns the land?",
+        "a": "No. Disputed title is for the civil court; the Tehsildar partitions on recorded shares."
+      },
+      {
+        "q": "Is demarcation needed after partition?",
+        "a": "If you want fixed boundaries on the ground, apply for demarcation under Section 129."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 50, 164, 178, 178-A"
+      },
+      {
+        "label": "Hindu Succession Act, 1956 (as amended in 2005), Section 6"
+      },
+      {
+        "label": "Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1"
+      },
+      {
+        "label": "Shiv Kumar Vaishya v. Shubhkaran Vaishya, WP 504/2013, MP High Court (2026)"
+      },
+      {
+        "label": "Udham Singh v. Kamal Singh, WP 37832/2024, MP High Court (2025)"
+      }
+    ]
+  },
+  {
+    "slug": "anticipatory-bail-agrim-jamanat-section-482-bnss",
+    "lang": "hi",
+    "alternate": "anticipatory-bail-section-482-bnss",
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "title": "अग्रिम जमानत (Anticipatory Bail) कैसे मिलती है? BNSS धारा 482: आवेदन, शर्तें और प्रमुख निर्णय",
+    "seoTitle": "अग्रिम जमानत (Anticipatory Bail) कैसे मिलती है? BNSS धारा 482: प्रक्रिया, शर्तें और निर्णय",
+    "short": "अग्रिम जमानत (Anticipatory Bail)",
+    "coverHi": "अग्रिम जमानत",
+    "coverEn": "Anticipatory Bail",
+    "titleEn": "Anticipatory bail under Section 482 BNSS: who can apply, where, conditions and key judgments",
+    "summaryEn": "Anticipatory bail under Section 482 BNSS (old Section 438 CrPC): when to apply, Sessions Court or High Court, documents, conditions, exclusions and leading Supreme Court judgments.",
+    "description": "गिरफ्तारी की आशंका हो तो अग्रिम जमानत: BNSS धारा 482 (पुरानी CrPC 438), सत्र न्यायालय या उच्च न्यायालय, दस्तावेज़, शर्तें, किन मामलों में नहीं मिलती और सुप्रीम कोर्ट के प्रमुख निर्णय।",
+    "keywords": [
+      "अग्रिम जमानत कैसे मिलती है",
+      "अग्रिम जमानत धारा 482 BNSS",
+      "anticipatory bail process",
+      "anticipatory bail BNSS 482",
+      "CrPC 438 new section",
+      "अग्रिम जमानत के लिए दस्तावेज़"
+    ],
+    "about": [
+      "Anticipatory bail",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "Section 482 BNSS"
+    ],
+    "faqs": [
+      {
+        "q": "क्या FIR दर्ज होने से पहले अग्रिम जमानत मिल सकती है?",
+        "a": "हाँ, यदि गिरफ्तारी की आशंका ठोस तथ्यों पर आधारित है, तो FIR से पहले भी आवेदन किया जा सकता है।"
+      },
+      {
+        "q": "अग्रिम जमानत कितने समय तक वैध रहती है?",
+        "a": "सुशीला अग्रवाल के अनुसार सामान्यतः यह मुकदमे के अंत तक रह सकती है, जब तक न्यायालय विशेष कारणों से अवधि सीमित न करे।"
+      },
+      {
+        "q": "क्या सीधे उच्च न्यायालय जा सकते हैं?",
+        "a": "कानूनन दोनों न्यायालयों को अधिकार है, पर सामान्य प्रक्रिया पहले सत्र न्यायालय जाने की है।"
+      },
+      {
+        "q": "CrPC 438 और BNSS 482 में क्या अंतर है?",
+        "a": "मूल अधिकार वही है। BNSS में धारा 482(4) में बालिकाओं के विरुद्ध गंभीर यौन अपराधों पर रोक बनी हुई है और प्रावधान की भाषा सरल की गई है।"
+      },
+      {
+        "q": "अग्रिम जमानत निरस्त हो जाए तो?",
+        "a": "सत्र न्यायालय से निरस्त होने पर उच्च न्यायालय में, और फिर सर्वोच्च न्यायालय में विशेष अनुमति याचिका का विकल्प रहता है।"
+      },
+      {
+        "q": "क्या अग्रिम जमानत मिलने पर जाँच रुक जाती है?",
+        "a": "नहीं। जाँच जारी रहती है; केवल गिरफ्तारी की स्थिति में रिहाई का संरक्षण मिलता है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 35, 482"
+      },
+      {
+        "label": "भारतीय न्याय संहिता, 2023: धारा 65, 70(2)"
+      },
+      {
+        "label": "अनुसूचित जाति एवं जनजाति (अत्याचार निवारण) अधिनियम, 1989: धारा 18, 18-A"
+      },
+      {
+        "label": "गुरबख्श सिंह सिब्बिया बनाम पंजाब राज्य, (1980) 2 SCC 565"
+      },
+      {
+        "label": "सिद्धराम सतलिंगप्पा म्हेत्रे बनाम महाराष्ट्र राज्य, (2011) 1 SCC 694"
+      },
+      {
+        "label": "सुशीला अग्रवाल बनाम राज्य (NCT दिल्ली), (2020) 5 SCC 1"
+      },
+      {
+        "label": "पृथ्वी राज चौहान बनाम भारत संघ, (2020) 4 SCC 727"
+      },
+      {
+        "label": "मोहम्मद रसल सी. बनाम केरल राज्य, 2025 SCC OnLine SC 2728"
+      }
+    ]
+  },
+  {
+    "slug": "anticipatory-bail-section-482-bnss",
+    "lang": "en",
+    "alternate": "anticipatory-bail-agrim-jamanat-section-482-bnss",
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "title": "Anticipatory bail under Section 482 BNSS: who can apply, where, conditions and key judgments",
+    "seoTitle": "Anticipatory bail under Section 482 BNSS: who can apply, where, conditions and key judgments",
+    "short": "Anticipatory bail",
+    "coverHi": "Anticipatory Bail",
+    "description": "Anticipatory bail under Section 482 BNSS (old Section 438 CrPC): when to apply, Sessions Court or High Court, documents, conditions, exclusions and leading Supreme Court judgments.",
+    "keywords": [
+      "anticipatory bail process",
+      "anticipatory bail BNSS 482",
+      "CrPC 438 new section",
+      "anticipatory bail Sessions Court High Court",
+      "anticipatory bail documents"
+    ],
+    "about": [
+      "Anticipatory bail",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "Section 482 BNSS"
+    ],
+    "faqs": [
+      {
+        "q": "Can I get anticipatory bail before an FIR?",
+        "a": "Yes, if the fear of arrest rests on concrete facts."
+      },
+      {
+        "q": "How long does it last?",
+        "a": "Under Sushila Aggarwal, ordinarily until the end of trial unless the court limits it for special reasons."
+      },
+      {
+        "q": "Can I go directly to the High Court?",
+        "a": "Both courts have power, but the usual route is the Sessions Court first."
+      },
+      {
+        "q": "What changed from Section 438 CrPC to Section 482 BNSS?",
+        "a": "The core right is the same. Section 482(4) keeps the bar for grave sexual offences against girls, and the wording is simplified."
+      },
+      {
+        "q": "What if it is rejected?",
+        "a": "After the Sessions Court, apply to the High Court, and then by special leave petition to the Supreme Court."
+      },
+      {
+        "q": "Does anticipatory bail stop the investigation?",
+        "a": "No. Investigation continues; you are only protected by release if arrested."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 35, 482"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Sections 65, 70(2)"
+      },
+      {
+        "label": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989: Sections 18, 18-A"
+      },
+      {
+        "label": "Gurbaksh Singh Sibbia v. State of Punjab, (1980) 2 SCC 565"
+      },
+      {
+        "label": "Siddharam Satlingappa Mhetre v. State of Maharashtra, (2011) 1 SCC 694"
+      },
+      {
+        "label": "Sushila Aggarwal v. State (NCT of Delhi), (2020) 5 SCC 1"
+      },
+      {
+        "label": "Prathvi Raj Chauhan v. Union of India, (2020) 4 SCC 727"
+      },
+      {
+        "label": "Mohd. Rasal C. v. State of Kerala, 2025 SCC OnLine SC 2728"
+      }
+    ]
   }
 ]
