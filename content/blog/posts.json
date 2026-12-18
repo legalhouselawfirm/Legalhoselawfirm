@@ -2,6 +2,7 @@
   {
     "slug": "namantaran-mutation-process-madhya-pradesh",
     "lang": "hi",
+    "alternate": "land-mutation-process-madhya-pradesh",
     "category": "property-land",
     "author": "anirudh-patwa",
     "published": "2026-12-17",
@@ -36,6 +37,7 @@
   {
     "slug": "simankan-land-demarcation-madhya-pradesh",
     "lang": "hi",
+    "alternate": "land-demarcation-section-129-madhya-pradesh",
     "category": "property-land",
     "author": "anirudh-patwa",
     "published": "2026-12-17",
@@ -364,6 +366,152 @@
       },
       {
         "label": "Mohd. Rasal C. v. State of Kerala, 2025 SCC OnLine SC 2728"
+      }
+    ]
+  },
+  {
+    "slug": "land-mutation-process-madhya-pradesh",
+    "lang": "en",
+    "alternate": "namantaran-mutation-process-madhya-pradesh",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-17",
+    "updated": "2026-12-18",
+    "title": "Land mutation in Madhya Pradesh: Sections 109 and 110, Cyber Tehsil, timelines and appeal",
+    "seoTitle": "Land mutation in MP: process, documents, time limits and appeal (Section 110 MPLRC)",
+    "short": "Land mutation process",
+    "coverHi": "Mutation",
+    "description": "How land records are updated in Madhya Pradesh after a sale deed, inheritance or Will: Sections 109 and 110 MPLRC, the 2018 Rules, Cyber Tehsil, documents, time limits at each stage, objections and the 45-day appeal to the SDO.",
+    "keywords": [
+      "land mutation Madhya Pradesh",
+      "mutation process MP",
+      "dakhil kharij",
+      "section 110 MPLRC",
+      "Cyber Tehsil MP",
+      "mutation on the basis of a Will",
+      "mutation appeal SDO"
+    ],
+    "about": [
+      "Land mutation",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Cyber Tehsil Madhya Pradesh"
+    ],
+    "faqs": [
+      {
+        "q": "How long does mutation take in Madhya Pradesh?",
+        "a": "Under Section 110, an undisputed case should be decided within 30 days of registration of the case and a disputed one within 5 months. The whole process should finish in 2 months for an undisputed case and 6 months for a disputed one. A government document reports that the Cyber Tehsil decides undisputed, registry-based cases in about 20 days on average."
+      },
+      {
+        "q": "Do I need to apply separately for mutation after the registry?",
+        "a": "For a registered document, the registering officer informs the Tehsildar within 10 days, and the Cyber Tehsil registers the case automatically. Even so, Section 109 places the duty to report within 6 months on the person acquiring the right, so keep checking the status and report it yourself if needed."
+      },
+      {
+        "q": "How do I get land mutated after my father's death?",
+        "a": "Report it to the Patwari or Tehsildar in the prescribed form with the death certificate, a list of all legal heirs, a copy of the khasra and identity proof. The Tehsildar issues notice to all heirs and a public proclamation, then passes the mutation order. Do not leave out any heir."
+      },
+      {
+        "q": "Can land be mutated on the basis of a Will?",
+        "a": "Yes. Under the Madhya Pradesh High Court Full Bench ruling of February 2025, the Tehsildar may mutate land on an undisputed Will after notice to the heirs, and probate is not compulsory in Madhya Pradesh. If the Will is disputed, its validity is for the civil court."
+      },
+      {
+        "q": "Where and within how many days do I appeal a mutation order?",
+        "a": "The first appeal against the Tehsildar's order lies to the Sub-Divisional Officer (SDO) under Section 44, and under Section 47 it must be filed within 45 days of the date of the order."
+      },
+      {
+        "q": "Does mutation give ownership of the land?",
+        "a": "Mutation is not final proof of ownership; title disputes are decided by the civil court. Even so, in Madhya Pradesh important rights such as transfer of the land depend on mutation, so it should be done on time."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 109, 110, 44, 47 (India Code)",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      },
+      {
+        "label": "Section 110, MP Land Revenue Code (substituted by M.P. Act 23 of 2018)",
+        "url": "https://indiankanoon.org/doc/18902792/"
+      },
+      {
+        "label": "Madhya Pradesh Land Revenue Code (Mutation in Land Records) Rules, 2018",
+        "url": "https://indiankanoon.org/doc/28459929/"
+      },
+      {
+        "label": "Anand Choudhary v. State of M.P., 2025 SCC OnLine MP 977 (Full Bench, 14 February 2025): SCC Online summary",
+        "url": "https://www.scconline.com/blog/post/2025/02/19/tehsildar-cant-decide-mutation-applications-based-on-disputed-testamentary-documents-particularly-a-will-mp-high-court-scc-times/"
+      },
+      {
+        "label": "Jitendra Singh v. State of M.P., (2021) SCC OnLine SC 802, Supreme Court of India"
+      },
+      {
+        "label": "Cyber Tehsil: e-mutation through e-court, DARPG, Government of India",
+        "url": "https://www.darpg.gov.in/static/uploads/2025/10/b9ae17c722b6387a0344d369a8601cc3.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "land-demarcation-section-129-madhya-pradesh",
+    "lang": "en",
+    "alternate": "simankan-land-demarcation-madhya-pradesh",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-17",
+    "updated": "2026-12-18",
+    "title": "Land demarcation in Madhya Pradesh: the Section 129 process, objections and remedies",
+    "seoTitle": "Land demarcation in MP: Section 129 process, objections and the 45-day SDO remedy",
+    "short": "Land demarcation process",
+    "coverHi": "Demarcation",
+    "description": "How land is demarcated in Madhya Pradesh under Section 129 MPLRC: who can apply, notice to neighbours, the report and its confirmation by the Tehsildar, the 45-day challenge before the SDO, and what to do if encroachment is found.",
+    "keywords": [
+      "land demarcation Madhya Pradesh",
+      "section 129 MPLRC",
+      "demarcation process MP",
+      "hadbandi",
+      "boundary dispute MP",
+      "demarcation objection SDO",
+      "encroachment on land"
+    ],
+    "about": [
+      "Land demarcation",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Boundary dispute"
+    ],
+    "faqs": [
+      {
+        "q": "Under which section is land demarcated in Madhya Pradesh?",
+        "a": "Section 129 of the Madhya Pradesh Land Revenue Code, 1959. The application goes to the Tehsildar, who has the land demarcated by a Revenue Inspector, Patwari or Town Surveyor and confirms the report after a hearing."
+      },
+      {
+        "q": "Can I get my land demarcated if I am not in possession?",
+        "a": "Yes. The Madhya Pradesh High Court (Kanchan Motiani, 2024) held that Section 129 does not require the applicant to be in possession."
+      },
+      {
+        "q": "What if the demarcation report is wrong?",
+        "a": "Apply to the SDO under Section 129(5) against the Tehsildar's confirmation, within 45 days of the confirmation or of learning of it, whichever is later."
+      },
+      {
+        "q": "Is there an appeal against a demarcation order?",
+        "a": "No. Under Section 129(8), no appeal under Section 44 or revision under Section 50 lies against orders under this section. The remedy is the application to the SDO under Section 129(5)."
+      },
+      {
+        "q": "If demarcation shows a neighbour's encroachment, how do I get possession back?",
+        "a": "Demarcation does not itself restore possession. Depending on the facts, apply to the Tehsildar for restoration of possession under Section 250, or file a civil suit. Where title is disputed, the civil court is the proper forum."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Madhya Pradesh Land Revenue Code, 1959: Section 129 (as amended by M.P. Act 23 of 2018)",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      },
+      {
+        "label": "Smt. Kanchan Motiani v. State of M.P., WP 8333/2023, MP High Court, Indore (19 April 2024)",
+        "url": "https://www.mphc.gov.in/upload/indore/MPHCIND/2023/WP/8333/WP_8333_2023_FinalOrder_19-Apr-2024_digi.pdf"
+      },
+      {
+        "label": "Manohar Singh v. Collector, MP 4914/2022, MP High Court, Indore (8 January 2025), 2025:MPHC-IND:836",
+        "url": "https://mphc.gov.in/upload/indore/MPHCIND/2022/MP/4914/MP_4914_2022_FinalOrder_08-01-2025.pdf"
+      },
+      {
+        "label": "Murlidhar v. Board of Revenue, (2013) 3 MPLJ 184"
       }
     ]
   }
