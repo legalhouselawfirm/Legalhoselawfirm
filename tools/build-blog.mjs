@@ -21,7 +21,10 @@ const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
   .filter((p) => !p.draft)
-  .sort((a, b) => (a.published < b.published ? 1 : -1));
+  .sort((a, b) => (a.published === b.published ? 0 : a.published < b.published ? 1 : -1));
+// English versions that mirror a Hindi article are reached through "Read in English"
+// and hreflang, so the index, related band and feed list each article once.
+const listed = posts.filter((p) => !(p.lang === 'en' && p.alternate));
 const authors = JSON.parse(readFileSync(join(ROOT, 'content/blog/authors.json'), 'utf8'));
 const categories = JSON.parse(readFileSync(join(ROOT, 'content/blog/categories.json'), 'utf8'));
 
@@ -178,7 +181,7 @@ function card(p, big = false) {
   return `<a class="card${big ? ' feature' : ''}" href="/blog/${p.slug}/" data-cat="${p.category}" data-text="${esc(text)}">
   ${cover(p, big)}
   <span class="card-body">
-    <span class="card-meta"><span class="pill">${esc(categories[p.category].en)}</span><span class="pill lang">In ${LANG_NAME[lang]}</span><span>${readMinutes(p)} min read</span></span>
+    <span class="card-meta"><span class="pill">${esc(categories[p.category].en)}</span><span class="pill lang">${p.alternate ? 'In Hindi &amp; English' : `In ${LANG_NAME[lang]}`}</span><span>${readMinutes(p)} min read</span></span>
     <span class="card-title" lang="${lang}">${esc(p.title)}</span>
     ${p.titleEn ? `<span class="card-en">${esc(p.titleEn)}</span>` : ''}
     ${big && p.summaryEn ? `<span class="card-sum">${esc(p.summaryEn)}</span>` : ''}
@@ -196,7 +199,8 @@ function buildPost(p) {
   const headings = [...body.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)];
   const toc = headings.map((m) => `<li><a href="#${m[1]}">${m[2]}</a></li>`).join('') + (p.faqs && p.faqs.length ? `<li><a href="#faq">${a.faq}</a></li>` : '');
   const cat = categories[p.category];
-  const related = [...posts.filter((o) => o.slug !== p.slug && o.category === p.category), ...posts.filter((o) => o.slug !== p.slug && o.category !== p.category)].slice(0, 3);
+  const others = listed.filter((o) => o.slug !== p.slug && o.slug !== p.alternate);
+  const related = [...others.filter((o) => o.category === p.category), ...others.filter((o) => o.category !== p.category)].slice(0, 3);
   const alt = p.alternate ? posts.find((o) => o.slug === p.alternate) : null;
 
   const hreflang = [`<link rel="alternate" hreflang="${lang}" href="${url(p)}">`];
@@ -290,9 +294,9 @@ ${SCRIPT}
 function buildIndex() {
   const title = `${BLOG_NAME} | Legal House — Land, Property, Criminal and Corporate Law`;
   const description = 'Clear, well-sourced guides on Indian land, property, criminal and corporate law, written by the advocates of Legal House. Each article cites the statute and the court rulings behind it.';
-  const used = Object.entries(categories).filter(([k]) => posts.some((p) => p.category === k));
-  const [first, ...rest] = posts;
-  const chips = `<button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>${posts.length}</span></button>${used.map(([k, c]) => `<button type="button" class="chip" data-filter="${k}" aria-pressed="false">${esc(c.en)} <span>${posts.filter((p) => p.category === k).length}</span></button>`).join('')}`;
+  const used = Object.entries(categories).filter(([k]) => listed.some((p) => p.category === k));
+  const [first, ...rest] = listed;
+  const chips = `<button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>${listed.length}</span></button>${used.map(([k, c]) => `<button type="button" class="chip" data-filter="${k}" aria-pressed="false">${esc(c.en)} <span>${listed.filter((p) => p.category === k).length}</span></button>`).join('')}`;
   const ld = jsonLd({
     '@context': 'https://schema.org', '@type': 'Blog', name: `Legal House — ${BLOG_NAME}`, url: `${SITE}/blog/`, inLanguage: ['en', 'hi'], publisher: publisher(),
     blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, alternativeHeadline: p.titleEn, url: url(p), datePublished: p.published, inLanguage: p.lang })),
@@ -308,7 +312,7 @@ ${header()}
     <div class="divider"></div>
     <p class="lede">Clear, well-sourced guides on the law that shapes everyday life: land and property, criminal and corporate law. Every article cites the statute and the court rulings behind it.</p>
     <div class="tools">
-      <label class="search">${ICON.search}<span class="sr">Search articles</span><input id="q" type="search" placeholder="Search articles, e.g. mutation, demarcation" autocomplete="off"></label>
+      <label class="search">${ICON.search}<span class="sr">Search articles</span><input id="q" type="search" placeholder="Search articles, e.g. partition, anticipatory bail" autocomplete="off"></label>
     </div>
   </div></section>
   <section class="index-body"><div class="wrap">
@@ -328,7 +332,7 @@ ${SCRIPT}
 }
 
 function buildFeed() {
-  const items = posts.map((p) => `<item><title>${esc(p.title)}</title><link>${url(p)}</link><guid isPermaLink="true">${url(p)}</guid><pubDate>${new Date(p.published + 'T09:00:00+05:30').toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n');
+  const items = listed.map((p) => `<item><title>${esc(p.title)}</title><link>${url(p)}</link><guid isPermaLink="true">${url(p)}</guid><pubDate>${new Date(p.published + 'T09:00:00+05:30').toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>Legal House — ${BLOG_NAME}</title><link>${SITE}/blog/</link><description>Guides on Indian land, property, criminal and corporate law</description><language>hi</language>
