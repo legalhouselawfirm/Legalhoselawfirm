@@ -6,8 +6,10 @@
 // then commit the generated files. Vercel serves them as plain files,
 // so no build setting on Vercel needs to change.
 //
-// The site chrome (top bar, menu, breadcrumbs, labels, footer) is in English
-// to match the main site; only the article itself is in the post's language.
+// Every article exists in Hindi and English at its own URL, linked by hreflang.
+// /blog/ lists the English articles and /blog/hi/ the Hindi ones; the language
+// switch moves between the two versions of the same page. The main-site menu and
+// footer stay in English to match the main site; blog labels follow the page.
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -16,30 +18,65 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '3';
+const CSS_VERSION = '4';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
   .filter((p) => !p.draft)
   .sort((a, b) => (a.published === b.published ? 0 : a.published < b.published ? 1 : -1));
-// English versions that mirror a Hindi article are reached through "Read in English"
-// and hreflang, so the index, related band and feed list each article once.
-const listed = posts.filter((p) => !(p.lang === 'en' && p.alternate));
+// Each language's listing shows its own articles, plus any article not yet
+// translated, so nothing disappears while a translation is pending.
+const listedIn = (lang) => posts.filter((p) => p.lang === lang || !p.alternate);
+const LISTING = { en: '/blog/', hi: '/blog/hi/' };
+const altOf = (p) => (p.alternate ? posts.find((o) => o.slug === p.alternate) : null);
 const authors = JSON.parse(readFileSync(join(ROOT, 'content/blog/authors.json'), 'utf8'));
 const categories = JSON.parse(readFileSync(join(ROOT, 'content/blog/categories.json'), 'utf8'));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const stripTags = (s) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const url = (p) => `${SITE}/blog/${p.slug}/`;
-const fmtDate = (iso) => new Date(iso + 'T00:00:00+05:30').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
+const fmtDate = (iso, lang = 'en') => new Date(iso + 'T00:00:00+05:30').toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
 const jsonLd = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
 const LANG_NAME = { hi: 'Hindi', en: 'English' };
+const NATIVE = { en: 'English', hi: 'हिन्दी' };
 const readMinutes = (p) => Math.max(3, Math.round(stripTags(readFileSync(join(ROOT, 'content/blog', `${p.slug}.html`), 'utf8')).split(' ').length / 180));
 
 // Article-language labels: these sit inside the article, so they follow its language.
 const A = {
   hi: { faq: 'अक्सर पूछे जाने वाले प्रश्न', sources: 'स्रोत और संदर्भ', by: 'लेखक', disclaimer: 'यह लेख केवल सामान्य कानूनी जानकारी के लिए है। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें। कानून और नियम बदलते रहते हैं; ऊपर दी गई तिथि तक की स्थिति के अनुसार लिखा गया है।' },
   en: { faq: 'Frequently asked questions', sources: 'Sources and references', by: 'By', disclaimer: 'This article is general legal information only. It is not legal advice and does not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter. Laws and rules change; this reflects the position as of the date shown above.' },
+};
+
+// Blog labels, in the page's language.
+const U = {
+  en: {
+    blog: 'Blogs', home: 'Home', eyebrow: 'From Our Chambers', min: 'min read', read: 'Read article', updated: 'Updated',
+    lede: 'Clear, well-sourced guides on the law that shapes everyday life: land and property, criminal and corporate law. Every article cites the statute and the court rulings behind it.',
+    search: 'Search articles', placeholder: 'Search articles, e.g. partition, anticipatory bail', all: 'All', filter: 'Filter by area of law',
+    empty: 'No articles match your search yet. Try another word, or pick a different area of law.',
+    ctaEy: 'Have a question of your own?', ctaH: 'Speak with the advocates of Legal House.', contact: 'Contact us', book: 'Book Free Consultation',
+    disclaimer: 'These articles are general legal information only. They are not legal advice and do not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter.',
+    inArticle: 'In this article', share: 'Share this article', copy: 'Copy link', copied: 'Link copied', talkH: 'Talk to Legal House', talk: 'Questions on a matter of your own? Speak with our advocates.', offices: 'All offices and contact details',
+    keep: 'Keep reading', more: 'More from our', seeAll: 'See all articles', back: 'Back to all articles', readIn: 'Read in Hindi',
+    switch: 'Language', title: 'Blogs | Legal House — Land, Property, Criminal and Corporate Law',
+    description: 'Clear, well-sourced guides on Indian land, property, criminal and corporate law, written by the advocates of Legal House. Each article cites the statute and the court rulings behind it.',
+    feed: 'Guides on Indian land, property, criminal and corporate law',
+    nudge: 'You chose English.', nudgeGo: 'Read this page in English',
+  },
+  hi: {
+    blog: 'ब्लॉग', home: 'होम', eyebrow: 'Legal House की कलम से', min: 'मिनट', read: 'लेख पढ़ें', updated: 'अद्यतन',
+    lede: 'रोज़मर्रा के जीवन से जुड़े कानून पर सरल और प्रमाणिक मार्गदर्शन: भूमि और संपत्ति, आपराधिक और कॉर्पोरेट कानून। हर लेख में संबंधित धारा और न्यायालयों के निर्णयों का संदर्भ दिया गया है।',
+    search: 'लेख खोजें', placeholder: 'लेख खोजें, जैसे बँटवारा, अग्रिम जमानत', all: 'सभी', filter: 'कानून के क्षेत्र से छाँटें',
+    empty: 'आपकी खोज से मेल खाता कोई लेख नहीं मिला। कोई दूसरा शब्द आज़माएँ या कानून का कोई अन्य क्षेत्र चुनें।',
+    ctaEy: 'आपका कोई अपना प्रश्न है?', ctaH: 'Legal House के अधिवक्ताओं से बात करें।', contact: 'संपर्क करें', book: 'निःशुल्क परामर्श बुक करें',
+    disclaimer: 'ये लेख केवल सामान्य कानूनी जानकारी के लिए हैं। ये कानूनी सलाह नहीं हैं और इनसे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें।',
+    inArticle: 'इस लेख में', share: 'यह लेख साझा करें', copy: 'लिंक कॉपी करें', copied: 'लिंक कॉपी हुआ', talkH: 'Legal House से बात करें', talk: 'अपने मामले पर कोई प्रश्न है? हमारे अधिवक्ताओं से बात करें।', offices: 'सभी कार्यालय और संपर्क विवरण',
+    keep: 'और पढ़ें', more: 'हमारे', seeAll: 'सभी लेख देखें', back: 'सभी लेखों पर वापस', readIn: 'Read in English',
+    switch: 'भाषा', title: 'ब्लॉग | Legal House — भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर हिंदी लेख',
+    description: 'भारतीय भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर Legal House के अधिवक्ताओं द्वारा लिखे गए सरल, प्रमाणिक हिंदी लेख, हर लेख में धारा और न्यायालयों के निर्णयों के संदर्भ के साथ।',
+    feed: 'भारतीय भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर हिंदी लेख',
+    nudge: 'आपने हिन्दी चुनी है।', nudgeGo: 'यह पृष्ठ हिन्दी में पढ़ें',
+  },
 };
 
 const PHONES = ['+91 93431 38491', '+91 9893555578'];
@@ -63,7 +100,7 @@ const NAV = [
   { name: 'Area of Expertise', href: '/#expertise' },
   { name: 'Our Team', href: '/#team' },
   { name: 'Our Work', href: '/#testimonials' },
-  { name: BLOG_NAME, href: '/blog/', current: true },
+  { name: BLOG_NAME, href: '/blog/', current: true, blog: true },
   { name: 'Contact', href: '/#location' },
 ];
 
@@ -74,6 +111,7 @@ const ICON = {
   menu: '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
   arrow: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   back: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
   search: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   linkedin: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>',
   whatsapp: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98 1-3.63-.24-.37A9.8 9.8 0 0 1 2.2 12C2.2 6.58 6.6 2.2 12.04 2.2c2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.96c0 5.43-4.41 9.75-9.84 9.75zm8.38-18.13A11.8 11.8 0 0 0 12.04 0C5.5 0 .17 5.33.17 11.88c0 2.09.55 4.14 1.59 5.94L.07 24l6.33-1.66a11.86 11.86 0 0 0 5.63 1.43h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.5-8.4z"/></svg>',
@@ -84,11 +122,20 @@ const ICON = {
 
 const FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&family=Mukta:wght@400;500;700&display=swap">';
 
-function header() {
-  const links = NAV.map((l) => `<a href="${l.href}"${l.current ? ' aria-current="page"' : ''}>${l.name}</a>`).join('');
+// The language switch: two links to the two versions of the same page. Each
+// version has its own URL, so search engines index both; the choice is also
+// remembered in the browser to offer that language on other blog pages.
+function langSwitch(lang, hrefs, cls = '') {
+  return `<div class="lang-switch${cls ? ` ${cls}` : ''}" role="group" aria-label="Language / भाषा">${ICON.globe}${['en', 'hi'].map((l) => (l === lang
+    ? `<a href="${hrefs[l]}" hreflang="${l}" lang="${l}" aria-current="true" data-lang="${l}">${NATIVE[l]}</a>`
+    : hrefs[l] ? `<a href="${hrefs[l]}" hreflang="${l}" lang="${l}" data-lang="${l}">${NATIVE[l]}</a>` : '')).join('')}</div>`;
+}
+
+function header(lang, hrefs) {
+  const links = NAV.map((l) => `<a href="${l.blog ? LISTING[lang] : l.href}"${l.current ? ' aria-current="page"' : ''}>${l.name}</a>`).join('');
   return `<a class="skip" href="#main">Skip to content</a>
 <div class="lh-chrome" lang="en">
-<div class="lh-top"><div class="wrap"><span class="lbl">Request Appointment -</span><a href="tel:${PHONES[0].replace(/\s/g, '')}">${PHONES[0]}</a><span class="sep">;</span><a class="p2" href="tel:${PHONES[1].replace(/\s/g, '')}">${PHONES[1]}</a></div></div>
+<div class="lh-top"><div class="wrap"><span class="appt"><span class="lbl">Request Appointment -</span><a href="tel:${PHONES[0].replace(/\s/g, '')}">${PHONES[0]}</a><span class="sep">;</span><a class="p2" href="tel:${PHONES[1].replace(/\s/g, '')}">${PHONES[1]}</a></span></div></div>
 <header class="lh-bar"><div class="wrap">
   <a href="/" class="brand"><img src="/assets/legal-house-logo-full.png" alt="Legal House — Advocates &amp; Consultants" width="260" height="68"></a>
   <nav class="lh-nav" aria-label="Main">${links}<a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a></nav>
@@ -96,6 +143,7 @@ function header() {
 </div>
 <nav class="lh-mnav" id="lh-mnav" aria-label="Main" hidden>${links}<a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a></nav>
 </header>
+<div class="lang-nudge" data-page-lang="${lang}" hidden><div class="wrap">${['en', 'hi'].filter((l) => l !== lang && hrefs[l]).map((l) => `<span lang="${l}">${U[l].nudge}</span> <a href="${hrefs[l]}" hreflang="${l}" lang="${l}" data-lang="${l}">${U[l].nudgeGo} →</a>`).join('')}<button type="button" class="nudge-x" aria-label="Close">×</button></div></div>
 </div>`;
 }
 
@@ -126,7 +174,12 @@ const SCRIPT = `<script>
   if(t&&m)t.addEventListener('click',function(){var o=m.hasAttribute('hidden');if(o)m.removeAttribute('hidden');else m.setAttribute('hidden','');t.setAttribute('aria-expanded',String(o));});
   var bar=document.querySelector('.progress span'),art=document.querySelector('article');
   if(bar&&art){var f=function(){var r=art.getBoundingClientRect(),h=r.height-innerHeight;var p=h>0?Math.min(1,Math.max(0,-r.top/h)):1;bar.style.transform='scaleX('+p+')';};addEventListener('scroll',f,{passive:true});f();}
-  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-copy');var done=function(){var l=b.querySelector('.lbl');if(l){var o=l.textContent;l.textContent='Link copied';setTimeout(function(){l.textContent=o;},1800);}};if(navigator.clipboard)navigator.clipboard.writeText(u).then(done,done);else done();});});
+  var K='lh-blog-lang',st=null;try{st=localStorage;}catch(e){}
+  document.querySelectorAll('a[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{st&&st.setItem(K,a.getAttribute('data-lang'));st&&st.removeItem(K+'-x');}catch(e){}});});
+  var nd=document.querySelector('.lang-nudge');
+  if(nd&&st){var pref=st.getItem(K),pl=nd.getAttribute('data-page-lang');if(pref&&pref!==pl&&!st.getItem(K+'-x')&&nd.querySelector('a[data-lang="'+pref+'"]'))nd.removeAttribute('hidden');
+    var x=nd.querySelector('.nudge-x');if(x)x.addEventListener('click',function(){nd.setAttribute('hidden','');try{st.setItem(K,pl);}catch(e){}});}
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-copy');var done=function(){var l=b.querySelector('.lbl');if(l){var o=l.textContent;l.textContent=b.getAttribute('data-copied')||'Link copied';setTimeout(function(){l.textContent=o;},1800);}};if(navigator.clipboard)navigator.clipboard.writeText(u).then(done,done);else done();});});
   var q=document.getElementById('q'),chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('[data-cat]'),empty=document.querySelector('.empty');
   if(cards.length){var cat='all';var run=function(){var s=(q&&q.value||'').trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=(cat==='all'||c.getAttribute('data-cat')===cat)&&(!s||c.getAttribute('data-text').indexOf(s)>-1);c.hidden=!ok;if(ok)n++;});if(empty)empty.hidden=n>0;};
     chips.forEach(function(c){c.addEventListener('click',function(){cat=c.getAttribute('data-filter');chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===c));});run();});});
@@ -135,6 +188,7 @@ const SCRIPT = `<script>
 </script>`;
 
 function head({ lang, title, description, canonical, type, image, extra = '' }) {
+  const feed = lang === 'hi' ? `${SITE}/blog/hi/feed.xml` : `${SITE}/blog/feed.xml`;
   return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
@@ -146,7 +200,7 @@ function head({ lang, title, description, canonical, type, image, extra = '' }) 
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0C1A2E">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="alternate" type="application/rss+xml" title="Legal House — ${BLOG_NAME}" href="${SITE}/blog/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Legal House — ${U[lang].blog}" href="${feed}">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="Legal House">
 <meta property="og:locale" content="${lang === 'hi' ? 'hi_IN' : 'en_IN'}">
@@ -172,20 +226,23 @@ function personLd(a) {
 // A typographic cover in the firm's navy and gold, since posts have no photos yet.
 function cover(p, big = false) {
   const lang = p.lang || 'hi';
-  return `<span class="cover${big ? ' big' : ''}" aria-hidden="true"><span class="cv-cat">${esc(categories[p.category].en)}</span><span class="cv-word" lang="${lang}">${esc(p.coverHi || p.short || '')}</span>${p.coverEn ? `<span class="cv-en">${esc(p.coverEn)}</span>` : ''}<span class="cv-mark">Legal House</span></span>`;
+  return `<span class="cover${big ? ' big' : ''}" aria-hidden="true"><span class="cv-cat" lang="${lang}">${esc(categories[p.category][lang])}</span><span class="cv-word" lang="${lang}">${esc(p.coverHi || p.short || '')}</span>${p.coverEn ? `<span class="cv-en">${esc(p.coverEn)}</span>` : ''}<span class="cv-mark">Legal House</span></span>`;
 }
 
-function card(p, big = false) {
+// ui = the language of the page the card sits on.
+function card(p, ui, big = false) {
   const lang = p.lang || 'hi';
-  const text = [p.title, p.titleEn, p.summaryEn, p.description, categories[p.category].en, ...(p.keywords || [])].join(' ').toLowerCase();
+  const u = U[ui];
+  const text = [p.title, p.titleEn, p.summaryEn, p.description, categories[p.category].en, categories[p.category].hi, ...(p.keywords || [])].join(' ').toLowerCase();
+  const sum = ui === 'en' ? (lang === 'en' ? p.description : p.summaryEn) : p.description;
   return `<a class="card${big ? ' feature' : ''}" href="/blog/${p.slug}/" data-cat="${p.category}" data-text="${esc(text)}">
   ${cover(p, big)}
   <span class="card-body">
-    <span class="card-meta"><span class="pill">${esc(categories[p.category].en)}</span><span class="pill lang">${p.alternate ? 'In Hindi &amp; English' : `In ${LANG_NAME[lang]}`}</span><span>${readMinutes(p)} min read</span></span>
+    <span class="card-meta"><span class="pill" lang="${ui}">${esc(categories[p.category][ui])}</span>${lang !== ui ? `<span class="pill lang">In ${LANG_NAME[lang]}</span>` : ''}<span lang="${ui}">${readMinutes(p)} ${u.min}</span></span>
     <span class="card-title" lang="${lang}">${esc(p.title)}</span>
-    ${p.titleEn ? `<span class="card-en">${esc(p.titleEn)}</span>` : ''}
-    ${big && p.summaryEn ? `<span class="card-sum">${esc(p.summaryEn)}</span>` : ''}
-    <span class="card-foot"><span>${fmtDate(p.updated || p.published)}</span><span class="read">Read article ${ICON.arrow}</span></span>
+    ${lang !== ui && ui === 'en' && p.titleEn ? `<span class="card-en">${esc(p.titleEn)}</span>` : ''}
+    ${big && sum ? `<span class="card-sum" lang="${ui === 'en' && lang !== 'en' ? 'en' : lang}">${esc(sum)}</span>` : ''}
+    <span class="card-foot" lang="${ui}"><span>${fmtDate(p.updated || p.published, ui)}</span><span class="read">${u.read} ${ICON.arrow}</span></span>
   </span>
 </a>`;
 }
@@ -193,15 +250,18 @@ function card(p, big = false) {
 function buildPost(p) {
   const lang = p.lang || 'hi';
   const a = A[lang];
+  const u = U[lang];
   const body = readFileSync(join(ROOT, 'content/blog', `${p.slug}.html`), 'utf8');
   const author = authors[p.author];
   const minutes = readMinutes(p);
   const headings = [...body.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)];
   const toc = headings.map((m) => `<li><a href="#${m[1]}">${m[2]}</a></li>`).join('') + (p.faqs && p.faqs.length ? `<li><a href="#faq">${a.faq}</a></li>` : '');
   const cat = categories[p.category];
-  const others = listed.filter((o) => o.slug !== p.slug && o.slug !== p.alternate);
+  const others = listedIn(lang).filter((o) => o.slug !== p.slug && o.slug !== p.alternate);
   const related = [...others.filter((o) => o.category === p.category), ...others.filter((o) => o.category !== p.category)].slice(0, 3);
-  const alt = p.alternate ? posts.find((o) => o.slug === p.alternate) : null;
+  const alt = altOf(p);
+  const hrefs = { [lang]: `/blog/${p.slug}/` };
+  if (alt) hrefs[alt.lang] = `/blog/${alt.slug}/`;
 
   const hreflang = [`<link rel="alternate" hreflang="${lang}" href="${url(p)}">`];
   if (alt) hreflang.push(`<link rel="alternate" hreflang="${alt.lang}" href="${url(alt)}">`);
@@ -218,7 +278,7 @@ function buildPost(p) {
     jsonLd({
       '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-        { '@type': 'ListItem', position: 2, name: BLOG_NAME, item: `${SITE}/blog/` },
+        { '@type': 'ListItem', position: 2, name: u.blog, item: `${SITE}${LISTING[lang]}` },
         { '@type': 'ListItem', position: 3, name: p.short || p.title, item: url(p) },
       ],
     }),
@@ -238,23 +298,22 @@ function buildPost(p) {
   const faqHtml = p.faqs && p.faqs.length ? `<section class="faq" aria-labelledby="faq"><h2 id="faq">${a.faq}</h2>${p.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : '';
   const srcHtml = p.sources && p.sources.length ? `<section class="sources" aria-labelledby="sources"><h2 id="sources">${a.sources}</h2><ol>${p.sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.label)}</a>` : esc(s.label)}</li>`).join('')}</ol></section>` : '';
   const shareText = encodeURIComponent(`${p.title} ${url(p)}`);
-  const share = `<div class="share" lang="en"><p class="side-h">Share this article</p><div class="share-row">
+  const share = `<div class="share" lang="${lang}"><p class="side-h">${u.share}</p><div class="share-row">
     <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url(p))}" rel="noopener" target="_blank" aria-label="Share on LinkedIn">${ICON.linkedin}<span class="lbl">LinkedIn</span></a>
     <a href="https://wa.me/?text=${shareText}" rel="noopener" target="_blank" aria-label="Share on WhatsApp">${ICON.whatsapp}<span class="lbl">WhatsApp</span></a>
-    <button type="button" data-copy="${url(p)}">${ICON.link}<span class="lbl">Copy link</span></button>
+    <button type="button" data-copy="${url(p)}" data-copied="${u.copied}">${ICON.link}<span class="lbl">${u.copy}</span></button>
   </div></div>`;
-  const relHtml = related.length ? `<section class="more" lang="en"><div class="wrap"><div class="more-head"><p class="eyebrow">Keep reading</p><h2>More from our <em>${BLOG_NAME}</em></h2></div><div class="cards">${related.map((r) => card(r)).join('')}</div><p class="all"><a class="btn-line" href="/blog/">See all ${BLOG_NAME} ${ICON.arrow}</a></p></div></section>` : '';
+  const relHtml = related.length ? `<section class="more" lang="${lang}"><div class="wrap"><div class="more-head"><p class="eyebrow">${u.keep}</p><h2>${u.more} <em>${u.blog}</em></h2></div><div class="cards">${related.map((r) => card(r, lang)).join('')}</div><p class="all"><a class="btn-line" href="${LISTING[lang]}">${u.seeAll} ${ICON.arrow}</a></p></div></section>` : '';
 
   return `${head({ lang, title: `${p.seoTitle || p.title} | Legal House`, description: p.description, canonical: url(p), type: 'article', extra })}
 <body class="is-post">
-${header()}
+${header(lang, hrefs)}
 <div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
   <div class="post-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb" lang="en"><a href="/">Home</a><span>›</span><a href="/blog/">${BLOG_NAME}</a><span>›</span><span aria-current="page">${esc(cat.en)}</span></nav>
-    <div class="post-tags" lang="en"><span class="pill">${esc(cat.en)}</span><span class="pill lang">In ${LANG_NAME[lang]}</span><span>${minutes} min read</span><span>Updated ${fmtDate(p.updated || p.published)}</span></div>
+    <div class="hero-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><a href="${LISTING[lang]}">${u.blog}</a><span>›</span><span aria-current="page">${esc(cat[lang])}</span></nav>${alt ? langSwitch(lang, hrefs, 'hero') : ''}</div>
+    <div class="post-tags"><span class="pill">${esc(cat[lang])}</span><span>${minutes} ${u.min}</span><span>${u.updated} ${fmtDate(p.updated || p.published, lang)}</span></div>
     <h1>${esc(p.title)}</h1>
-    ${p.titleEn ? `<p class="post-en" lang="en">${esc(p.titleEn)}</p>` : ''}
   </div></div>
   <div class="wrap post-layout">
     <article>
@@ -262,7 +321,7 @@ ${header()}
         <p class="dek">${esc(p.description)}</p>
         <p class="meta">${a.by} <strong>${esc(lang === 'hi' ? author.nameHi : author.nameEn)}</strong>, ${esc(lang === 'hi' ? author.jobTitleHi : author.jobTitleEn)}${alt ? ` · <a href="/blog/${alt.slug}/" hreflang="${alt.lang}" lang="en">Read in ${LANG_NAME[alt.lang]}</a>` : ''}</p>
       </header>
-      ${toc ? `<nav class="toc toc-inline" aria-label="In this article"><p lang="en">In this article</p><ol>${toc}</ol></nav>` : ''}
+      ${toc ? `<nav class="toc toc-inline" aria-label="${u.inArticle}"><p>${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       <div class="prose">
 ${body}
       </div>
@@ -274,12 +333,12 @@ ${body}
       </section>
       <p class="disclaimer">${a.disclaimer}</p>
       <div class="share-end">${share}</div>
-      <p class="back" lang="en"><a href="/blog/">${ICON.back} Back to all ${BLOG_NAME}</a></p>
+      <p class="back"><a href="${LISTING[lang]}">${ICON.back} ${u.back}</a></p>
     </article>
-    <aside class="side" lang="en">
-      ${toc ? `<nav class="toc" aria-label="In this article"><p class="side-h">In this article</p><ol>${toc}</ol></nav>` : ''}
+    <aside class="side">
+      ${toc ? `<nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       ${share}
-      <div class="side-card"><p class="side-h">Talk to Legal House</p><p>Questions on a matter of your own? Speak with our advocates.</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a><a class="side-link" href="/#location">All offices and contact details ${ICON.arrow}</a></div>
+      <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a><a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>
     </aside>
   </div>
   ${relHtml}
@@ -291,37 +350,51 @@ ${SCRIPT}
 `;
 }
 
-function buildIndex() {
-  const title = `${BLOG_NAME} | Legal House — Land, Property, Criminal and Corporate Law`;
-  const description = 'Clear, well-sourced guides on Indian land, property, criminal and corporate law, written by the advocates of Legal House. Each article cites the statute and the court rulings behind it.';
-  const used = Object.entries(categories).filter(([k]) => listed.some((p) => p.category === k));
-  const [first, ...rest] = listed;
-  const chips = `<button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>${listed.length}</span></button>${used.map(([k, c]) => `<button type="button" class="chip" data-filter="${k}" aria-pressed="false">${esc(c.en)} <span>${listed.filter((p) => p.category === k).length}</span></button>`).join('')}`;
-  const ld = jsonLd({
-    '@context': 'https://schema.org', '@type': 'Blog', name: `Legal House — ${BLOG_NAME}`, url: `${SITE}/blog/`, inLanguage: ['en', 'hi'], publisher: publisher(),
-    blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, alternativeHeadline: p.titleEn, url: url(p), datePublished: p.published, inLanguage: p.lang })),
-  });
-  return `${head({ lang: 'en', title, description, canonical: `${SITE}/blog/`, type: 'website', extra: ld })}
+function buildIndex(lang) {
+  const u = U[lang];
+  const list = listedIn(lang);
+  const canonical = `${SITE}${LISTING[lang]}`;
+  const used = Object.entries(categories).filter(([k]) => list.some((p) => p.category === k));
+  const [first, ...rest] = list;
+  const chips = `<button type="button" class="chip" data-filter="all" aria-pressed="true">${u.all} <span>${list.length}</span></button>${used.map(([k, c]) => `<button type="button" class="chip" data-filter="${k}" aria-pressed="false">${esc(c[lang])} <span>${list.filter((p) => p.category === k).length}</span></button>`).join('')}`;
+  const hrefs = { en: LISTING.en, hi: LISTING.hi };
+  const extra = [
+    `<link rel="alternate" hreflang="en" href="${SITE}${LISTING.en}">`,
+    `<link rel="alternate" hreflang="hi" href="${SITE}${LISTING.hi}">`,
+    `<link rel="alternate" hreflang="x-default" href="${SITE}${LISTING.en}">`,
+    jsonLd({
+      '@context': 'https://schema.org', '@type': 'Blog', name: `Legal House — ${u.blog}`, url: canonical, inLanguage: lang, publisher: publisher(),
+      blogPost: list.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: url(p), datePublished: p.published, inLanguage: p.lang })),
+    }),
+    jsonLd({
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: u.home, item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: u.blog, item: canonical },
+      ],
+    }),
+  ].join('\n');
+  return `${head({ lang, title: u.title, description: u.description, canonical, type: 'website', extra })}
 <body class="is-index">
-${header()}
+${header(lang, hrefs)}
 <main id="main">
   <section class="index-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><span aria-current="page">${BLOG_NAME}</span></nav>
-    <p class="eyebrow">From Our Chambers</p>
-    <h1>${BLOG_NAME}</h1>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><span aria-current="page">${u.blog}</span></nav>
+    <p class="eyebrow">${u.eyebrow}</p>
+    <h1>${u.blog}</h1>
     <div class="divider"></div>
-    <p class="lede">Clear, well-sourced guides on the law that shapes everyday life: land and property, criminal and corporate law. Every article cites the statute and the court rulings behind it.</p>
+    <p class="lede">${u.lede}</p>
+    ${langSwitch(lang, hrefs, 'big')}
     <div class="tools">
-      <label class="search">${ICON.search}<span class="sr">Search articles</span><input id="q" type="search" placeholder="Search articles, e.g. partition, anticipatory bail" autocomplete="off"></label>
+      <label class="search">${ICON.search}<span class="sr">${u.search}</span><input id="q" type="search" placeholder="${u.placeholder}" autocomplete="off"></label>
     </div>
   </div></section>
   <section class="index-body"><div class="wrap">
-    <div class="chips" role="toolbar" aria-label="Filter by area of law">${chips}</div>
-    ${first ? `<div class="feature-wrap">${card(first, true)}</div>` : ''}
-    ${rest.length ? `<div class="cards">${rest.map((p) => card(p)).join('')}</div>` : ''}
-    <p class="empty" hidden>No articles match your search yet. Try another word, or pick a different area of law.</p>
-    <div class="index-cta"><div><p class="eyebrow">Have a question of your own?</p><p class="cta-h">Speak with the advocates of Legal House.</p></div><div class="cta-btns"><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a><a class="btn-line light" href="/#location">Contact us ${ICON.arrow}</a></div></div>
-    <p class="disclaimer">These articles are general legal information only. They are not legal advice and do not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter.</p>
+    <div class="chips" role="toolbar" aria-label="${u.filter}">${chips}</div>
+    ${first ? `<div class="feature-wrap">${card(first, lang, true)}</div>` : ''}
+    ${rest.length ? `<div class="cards">${rest.map((p) => card(p, lang)).join('')}</div>` : ''}
+    <p class="empty" hidden>${u.empty}</p>
+    <div class="index-cta"><div><p class="eyebrow">${u.ctaEy}</p><p class="cta-h">${u.ctaH}</p></div><div class="cta-btns"><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a><a class="btn-line light" href="/#location">${u.contact} ${ICON.arrow}</a></div></div>
+    <p class="disclaimer">${u.disclaimer}</p>
   </div></section>
 </main>
 ${footer()}
@@ -331,11 +404,11 @@ ${SCRIPT}
 `;
 }
 
-function buildFeed() {
-  const items = listed.map((p) => `<item><title>${esc(p.title)}</title><link>${url(p)}</link><guid isPermaLink="true">${url(p)}</guid><pubDate>${new Date(p.published + 'T09:00:00+05:30').toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n');
+function buildFeed(lang) {
+  const items = listedIn(lang).filter((p) => p.lang === lang).map((p) => `<item><title>${esc(p.title)}</title><link>${url(p)}</link><guid isPermaLink="true">${url(p)}</guid><pubDate>${new Date(p.published + 'T09:00:00+05:30').toUTCString()}</pubDate><description>${esc(p.description)}</description></item>`).join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-<title>Legal House — ${BLOG_NAME}</title><link>${SITE}/blog/</link><description>Guides on Indian land, property, criminal and corporate law</description><language>hi</language>
+<title>Legal House — ${U[lang].blog}</title><link>${SITE}${LISTING[lang]}</link><description>${esc(U[lang].feed)}</description><language>${lang}</language>
 ${items}
 </channel></rss>
 `;
@@ -346,10 +419,11 @@ function buildSitemap() {
   const latest = posts.length ? posts.map((p) => p.updated || p.published).sort().pop() : today;
   const entries = [
     { loc: `${SITE}/`, lastmod: today },
-    { loc: `${SITE}/blog/`, lastmod: latest },
+    ...['en', 'hi'].map((l) => ({ loc: `${SITE}${LISTING[l]}`, lastmod: latest, alts: [['en', `${SITE}${LISTING.en}`], ['hi', `${SITE}${LISTING.hi}`], ['x-default', `${SITE}${LISTING.en}`]] })),
     ...posts.map((p) => {
-      const alt = p.alternate ? posts.find((o) => o.slug === p.alternate) : null;
-      return { loc: url(p), lastmod: p.updated || p.published, alts: alt ? [[p.lang, url(p)], [alt.lang, url(alt)]] : null };
+      const alt = altOf(p);
+      const en = p.lang === 'en' ? p : alt;
+      return { loc: url(p), lastmod: p.updated || p.published, alts: alt ? [[p.lang, url(p)], [alt.lang, url(alt)], ['x-default', url(en)]] : null };
     }),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -364,7 +438,10 @@ for (const p of posts) {
   if (!existsSync(dir)) mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'index.html'), buildPost(p));
 }
-writeFileSync(join(ROOT, 'blog/index.html'), buildIndex());
-writeFileSync(join(ROOT, 'blog/feed.xml'), buildFeed());
+mkdirSync(join(ROOT, 'blog/hi'), { recursive: true });
+writeFileSync(join(ROOT, 'blog/index.html'), buildIndex('en'));
+writeFileSync(join(ROOT, 'blog/hi/index.html'), buildIndex('hi'));
+writeFileSync(join(ROOT, 'blog/feed.xml'), buildFeed('en'));
+writeFileSync(join(ROOT, 'blog/hi/feed.xml'), buildFeed('hi'));
 writeFileSync(join(ROOT, 'sitemap.xml'), buildSitemap());
-console.log(`Built ${posts.length} post(s), blog index, feed and sitemap.`);
+console.log(`Built ${posts.length} post(s), English and Hindi listings, feeds and sitemap.`);
