@@ -2,18 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://legalhouselawfirm.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://legalhouselawfirm.com/blog/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/zameen-bantwara-partition-section-178-mplrc/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/zameen-bantwara-partition-section-178-mplrc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/partition-agricultural-land-section-178-mplrc/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/partition-agricultural-land-section-178-mplrc/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/partition-agricultural-land-section-178-mplrc/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/zameen-bantwara-partition-section-178-mplrc/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/anticipatory-bail-agrim-jamanat-section-482-bnss/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/anticipatory-bail-agrim-jamanat-section-482-bnss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/anticipatory-bail-section-482-bnss/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/anticipatory-bail-section-482-bnss/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/anticipatory-bail-section-482-bnss/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/anticipatory-bail-agrim-jamanat-section-482-bnss/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/namantaran-mutation-process-madhya-pradesh/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://legalhouselawfirm.com/blog/simankan-land-demarcation-madhya-pradesh/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://legalhouselawfirm.com/blog/namantaran-mutation-process-madhya-pradesh/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
