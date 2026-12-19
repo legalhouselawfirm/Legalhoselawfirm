@@ -1,5 +1,305 @@
 [
   {
+    "slug": "zameen-avaidh-kabja-section-250-mplrc",
+    "lang": "hi",
+    "alternate": "illegal-possession-land-section-250-mplrc",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "title": "जमीन पर अवैध कब्जा कैसे हटाएँ? धारा 250 भू-राजस्व संहिता, सिविल वाद और पुलिस शिकायत: पूरी प्रक्रिया",
+    "seoTitle": "जमीन पर अवैध कब्जा कैसे हटाएँ? MP भू-राजस्व संहिता धारा 250, सिविल वाद और पुलिस शिकायत",
+    "short": "जमीन पर अवैध कब्जा",
+    "coverHi": "अवैध कब्जा",
+    "coverEn": "Illegal Possession",
+    "titleEn": "How to remove illegal possession of land: Section 250 MPLRC, civil suit and police complaint",
+    "summaryEn": "Someone has occupied your land? Restoration through the Tehsildar under Section 250 MPLRC, a suit under Section 6 Specific Relief Act, a criminal trespass complaint under Section 329 BNS, documents and process.",
+    "description": "किसी ने आपकी खेती की जमीन पर कब्जा कर लिया है? धारा 250 के अंतर्गत तहसीलदार से कब्जा वापसी, 6 माह के भीतर सिविल वाद (विशिष्ट अनुतोष अधिनियम धारा 6), BNS धारा 329 में शिकायत, दस्तावेज़ और प्रक्रिया।",
+    "keywords": [
+      "जमीन पर अवैध कब्जा कैसे हटाएं",
+      "कब्जा हटाने का आवेदन",
+      "धारा 250 भू-राजस्व संहिता",
+      "जमीन पर कब्जा शिकायत",
+      "section 250 MPLRC",
+      "section 6 specific relief act"
+    ],
+    "about": [
+      "Illegal possession of land",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Section 250 MPLRC"
+    ],
+    "faqs": [
+      {
+        "q": "क्या तहसीलदार मकान या प्लॉट का कब्जा हटा सकता है?",
+        "a": "धारा 250 भूमिस्वामी की भूमि के लिए है। शहरी मकान, फ्लैट या प्लॉट के लिए सामान्यतः सिविल न्यायालय का रास्ता अपनाना होता है।"
+      },
+      {
+        "q": "कब्जा हुए 6 महीने से ज़्यादा हो गए, अब क्या?",
+        "a": "धारा 250 का आवेदन फिर भी किया जा सकता है, पर अंतरिम आदेश की सुविधा और धारा 6 का वाद 6 माह के भीतर के लिए ही है। सिविल न्यायालय में स्वत्व के आधार पर कब्जा वापसी का वाद भी दायर किया जा सकता है।"
+      },
+      {
+        "q": "क्या पुलिस कब्जा हटा सकती है?",
+        "a": "पुलिस अपराध (जैसे अतिचार, धमकी) पर कार्रवाई करती है। कब्जा किसका है, यह राजस्व अधिकारी या सिविल न्यायालय तय करते हैं।"
+      },
+      {
+        "q": "कब्जाधारी कहे कि उसने जमीन खरीदी है, तो?",
+        "a": "स्वत्व का विवादित प्रश्न सिविल न्यायालय तय करता है। ऐसी स्थिति में घोषणा और कब्जा वापसी का वाद उपयुक्त होता है।"
+      },
+      {
+        "q": "क्या कब्जाधारी से नुकसान की भरपाई मिल सकती है?",
+        "a": "धारा 250 में ₹10,000 प्रति हेक्टेयर प्रति वर्ष की दर से क्षतिपूर्ति का प्रावधान है। सिविल वाद में अंतःकालीन लाभ (mesne profits) भी माँगे जा सकते हैं।"
+      },
+      {
+        "q": "सरकारी जमीन पर अतिक्रमण की शिकायत कैसे करें?",
+        "a": "धारा 248 के अंतर्गत तहसीलदार को लिखित शिकायत दें, साथ में खसरा और मौके की फोटो।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 50, 168, 248, 250 (मध्य प्रदेश भू-राजस्व संहिता (संशोधन) अधिनियम, 2018 सहित)",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      },
+      {
+        "label": "विशिष्ट अनुतोष अधिनियम, 1963: धारा 5, 6"
+      },
+      {
+        "label": "भारतीय न्याय संहिता, 2023: धारा 329"
+      },
+      {
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 175(3)"
+      }
+    ]
+  },
+  {
+    "slug": "illegal-possession-land-section-250-mplrc",
+    "lang": "en",
+    "alternate": "zameen-avaidh-kabja-section-250-mplrc",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "title": "How to remove illegal possession of land: Section 250 MPLRC, civil suit and police complaint",
+    "seoTitle": "How to remove illegal possession of land: Section 250 MPLRC, civil suit and police complaint",
+    "short": "Illegal possession of land",
+    "coverHi": "Illegal Possession",
+    "description": "Someone has occupied your land? How to get possession back through the Tehsildar under Section 250 MPLRC, a suit under Section 6 Specific Relief Act, a criminal trespass complaint under Section 329 BNS, documents and process.",
+    "keywords": [
+      "illegal possession of land India",
+      "remove encroachment from private land",
+      "section 250 MPLRC",
+      "section 6 specific relief act",
+      "land encroachment complaint Madhya Pradesh",
+      "criminal trespass section 329 BNS"
+    ],
+    "about": [
+      "Illegal possession of land",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Section 250 MPLRC"
+    ],
+    "faqs": [
+      {
+        "q": "Can the Tehsildar remove possession from a house or plot?",
+        "a": "Section 250 is for a bhumiswami's land. For an urban house, flat or plot, the civil court is usually the route."
+      },
+      {
+        "q": "It has been more than six months. What now?",
+        "a": "You can still apply under Section 250, but interim orders and the Section 6 suit are limited to six months. A title-based suit for possession remains open."
+      },
+      {
+        "q": "Can the police remove the occupant?",
+        "a": "The police act on offences such as trespass or threats. Who is entitled to possession is decided by the revenue officer or the civil court."
+      },
+      {
+        "q": "The occupant says they bought the land. Then?",
+        "a": "A disputed question of title is for the civil court; a suit for declaration and possession fits."
+      },
+      {
+        "q": "Can I get compensation?",
+        "a": "Section 250 provides ₹10,000 per hectare per year. In a civil suit you can also claim mesne profits."
+      },
+      {
+        "q": "How do I report encroachment on government land?",
+        "a": "Give a written complaint to the Tehsildar under Section 248 with the khasra and photos."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 50, 168, 248, 250 (as amended by the MP Land Revenue Code (Amendment) Act, 2018)",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      },
+      {
+        "label": "Specific Relief Act, 1963: Sections 5, 6"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Section 329"
+      },
+      {
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Section 175(3)"
+      }
+    ]
+  },
+  {
+    "slug": "fir-quashing-radd-section-528-bnss",
+    "lang": "hi",
+    "alternate": "fir-quashing-section-528-bnss",
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "title": "FIR रद्द (Quash) कैसे कराएँ? BNSS धारा 528: आधार, समझौते से FIR रद्द और प्रक्रिया",
+    "seoTitle": "FIR रद्द (Quash) कैसे कराएँ? BNSS धारा 528 (पुरानी CrPC 482): आधार, समझौता और प्रक्रिया",
+    "short": "FIR रद्द (Quashing)",
+    "coverHi": "FIR रद्द",
+    "coverEn": "FIR Quashing",
+    "titleEn": "FIR quashing under Section 528 BNSS (old Section 482 CrPC): grounds, compromise and process",
+    "summaryEn": "How the High Court quashes a false or baseless FIR: Section 528 BNSS, the Bhajan Lal categories, quashing on compromise, Article 226, documents and leading Supreme Court judgments.",
+    "description": "झूठी या आधारहीन FIR को उच्च न्यायालय से रद्द कराने का तरीका: BNSS धारा 528, भजन लाल के 7 आधार, समझौते से FIR रद्द, अनुच्छेद 226, दस्तावेज़ और सुप्रीम कोर्ट के प्रमुख निर्णय।",
+    "keywords": [
+      "FIR रद्द कैसे करें",
+      "झूठी FIR को कैसे खत्म करें",
+      "FIR quash कैसे होती है",
+      "धारा 528 BNSS",
+      "482 CrPC new section",
+      "quashing of FIR on compromise"
+    ],
+    "about": [
+      "Quashing of FIR",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "Section 528 BNSS"
+    ],
+    "faqs": [
+      {
+        "q": "FIR रद्द करने की याचिका कहाँ दायर होती है?",
+        "a": "उस उच्च न्यायालय में जिसके क्षेत्राधिकार में FIR दर्ज हुई है।"
+      },
+      {
+        "q": "क्या आरोप-पत्र दाखिल होने के बाद भी FIR रद्द हो सकती है?",
+        "a": "हाँ। आरोप-पत्र दाखिल होने के बाद भी उच्च न्यायालय पूरी कार्यवाही रद्द कर सकता है।"
+      },
+      {
+        "q": "क्या समझौते से हर FIR रद्द हो जाती है?",
+        "a": "नहीं। निजी प्रकृति के विवादों में हो सकती है; हत्या, बलात्कार, डकैती जैसे गंभीर अपराधों और समाज के विरुद्ध अपराधों में नहीं।"
+      },
+      {
+        "q": "CrPC 482 और BNSS 528 में क्या अंतर है?",
+        "a": "प्रावधान का सार वही है; केवल धारा संख्या बदली है। CrPC 482 पर दिए गए निर्णय धारा 528 पर भी लागू होते हैं।"
+      },
+      {
+        "q": "क्या याचिका दायर करने से गिरफ्तारी रुक जाती है?",
+        "a": "अपने-आप नहीं। अंतरिम संरक्षण अलग से माँगना होता है, या अग्रिम जमानत का आवेदन करना होता है।"
+      },
+      {
+        "q": "उच्च न्यायालय याचिका निरस्त कर दे तो?",
+        "a": "सर्वोच्च न्यायालय में विशेष अनुमति याचिका दायर की जा सकती है, या ट्रायल में आरोप तय होने के स्तर पर उन्मोचन (discharge) का आवेदन दिया जा सकता है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 359, 482, 528"
+      },
+      {
+        "label": "भारत का संविधान: अनुच्छेद 226"
+      },
+      {
+        "label": "हरियाणा राज्य बनाम भजन लाल, 1992 Supp (1) SCC 335"
+      },
+      {
+        "label": "ज्ञान सिंह बनाम पंजाब राज्य, (2012) 10 SCC 303"
+      },
+      {
+        "label": "नरिंदर सिंह बनाम पंजाब राज्य, (2014) 6 SCC 466"
+      },
+      {
+        "label": "परबतभाई आहिर बनाम गुजरात राज्य, (2017) 9 SCC 641"
+      },
+      {
+        "label": "नीहारिका इन्फ्रास्ट्रक्चर प्रा. लि. बनाम महाराष्ट्र राज्य, (2021) 19 SCC 401"
+      },
+      {
+        "label": "मोहम्मद वाजिद बनाम उत्तर प्रदेश राज्य, 2023 SCC OnLine SC 951"
+      }
+    ]
+  },
+  {
+    "slug": "fir-quashing-section-528-bnss",
+    "lang": "en",
+    "alternate": "fir-quashing-radd-section-528-bnss",
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "title": "FIR quashing under Section 528 BNSS (old Section 482 CrPC): grounds, compromise and process",
+    "seoTitle": "FIR quashing under Section 528 BNSS (old 482 CrPC): grounds, compromise and process",
+    "short": "FIR quashing",
+    "coverHi": "FIR Quashing",
+    "description": "How the High Court quashes a false or baseless FIR: Section 528 BNSS, the Bhajan Lal categories, quashing on compromise, Article 226, documents and leading Supreme Court judgments.",
+    "keywords": [
+      "FIR quashing High Court",
+      "section 528 BNSS",
+      "482 CrPC new section",
+      "quashing of FIR on compromise",
+      "Bhajan Lal guidelines",
+      "how to quash a false FIR"
+    ],
+    "about": [
+      "Quashing of FIR",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "Section 528 BNSS"
+    ],
+    "faqs": [
+      {
+        "q": "Where is a quashing petition filed?",
+        "a": "In the High Court within whose jurisdiction the FIR was registered."
+      },
+      {
+        "q": "Can an FIR be quashed after the charge-sheet?",
+        "a": "Yes. The High Court can quash the entire proceeding even after the charge-sheet is filed."
+      },
+      {
+        "q": "Does every compromise lead to quashing?",
+        "a": "No. It can for private disputes; not for grave offences such as murder, rape or dacoity, or offences against society."
+      },
+      {
+        "q": "What is the difference between Section 482 CrPC and Section 528 BNSS?",
+        "a": "The substance is the same; only the section number changed. Judgments under Section 482 CrPC apply to Section 528."
+      },
+      {
+        "q": "Does filing the petition stop arrest?",
+        "a": "Not by itself. Interim protection must be sought, or anticipatory bail applied for."
+      },
+      {
+        "q": "What if the High Court dismisses the petition?",
+        "a": "A special leave petition can be filed in the Supreme Court, or a discharge application can be made at the stage of framing charges."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 359, 482, 528"
+      },
+      {
+        "label": "Constitution of India: Article 226"
+      },
+      {
+        "label": "State of Haryana v. Bhajan Lal, 1992 Supp (1) SCC 335"
+      },
+      {
+        "label": "Gian Singh v. State of Punjab, (2012) 10 SCC 303"
+      },
+      {
+        "label": "Narinder Singh v. State of Punjab, (2014) 6 SCC 466"
+      },
+      {
+        "label": "Parbatbhai Aahir v. State of Gujarat, (2017) 9 SCC 641"
+      },
+      {
+        "label": "Neeharika Infrastructure Pvt. Ltd. v. State of Maharashtra, (2021) 19 SCC 401"
+      },
+      {
+        "label": "Mohammad Wajid v. State of U.P., 2023 SCC OnLine SC 951"
+      }
+    ]
+  },
+  {
     "slug": "namantaran-mutation-process-madhya-pradesh",
     "lang": "hi",
     "alternate": "land-mutation-process-madhya-pradesh",
