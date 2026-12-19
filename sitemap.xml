@@ -2,21 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://legalhouselawfirm.com/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://legalhouselawfirm.com/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://legalhouselawfirm.com/blog/"/>
   </url>
   <url>
     <loc>https://legalhouselawfirm.com/blog/hi/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://legalhouselawfirm.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/zameen-avaidh-kabja-section-250-mplrc/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/zameen-avaidh-kabja-section-250-mplrc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/illegal-possession-land-section-250-mplrc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://legalhouselawfirm.com/blog/illegal-possession-land-section-250-mplrc/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/illegal-possession-land-section-250-mplrc/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/illegal-possession-land-section-250-mplrc/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/zameen-avaidh-kabja-section-250-mplrc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://legalhouselawfirm.com/blog/illegal-possession-land-section-250-mplrc/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/fir-quashing-radd-section-528-bnss/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/fir-quashing-radd-section-528-bnss/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/fir-quashing-section-528-bnss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://legalhouselawfirm.com/blog/fir-quashing-section-528-bnss/"/>
+  </url>
+  <url>
+    <loc>https://legalhouselawfirm.com/blog/fir-quashing-section-528-bnss/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://legalhouselawfirm.com/blog/fir-quashing-section-528-bnss/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://legalhouselawfirm.com/blog/fir-quashing-radd-section-528-bnss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://legalhouselawfirm.com/blog/fir-quashing-section-528-bnss/"/>
   </url>
   <url>
     <loc>https://legalhouselawfirm.com/blog/zameen-bantwara-partition-section-178-mplrc/</loc>
