@@ -15,7 +15,7 @@ const contactInfo = {
   ],
   social: {
     instagram: 'https://www.instagram.com/legalhouselawfirm/',
-    linkedin: 'https://www.linkedin.com/company/legalhouselawfirm/?viewAsMember=true',
+    linkedin: 'https://www.linkedin.com/company/legalhouselawfirm/',
     facebook: 'https://www.facebook.com/profile.php?id=61575837667220',
   },
   handle: '@legalhouselawfirm',
@@ -76,7 +76,7 @@ const navLinks = [
   { name: 'About', href: '#about' },
   { name: 'Area of Expertise', href: '#expertise' },
   { name: 'Our Team', href: '#team' },
-  { name: 'Our Work', href: '#testimonials' },
+  { name: 'Our Work', href: '#insights' },
   { name: 'Internship', href: '#internship' },
   { name: 'Blogs', href: '/blog/' },
 ];

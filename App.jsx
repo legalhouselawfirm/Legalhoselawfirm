@@ -141,7 +141,7 @@ function App() {
           <LHAssociatesTeaser />
           <LHExpertiseSection onOpenArea={(area) => openPage('practice-area', area)} />
           <LHEngagementSection onOpenInquiry={() => openPage('corporate-inquiry')} />
-          <LHTestimonialsSection />
+          {/* Testimonials hidden: Bar Council Rule 36 and BCI social-media circular of 17 Jul 2026. To restore, replace this comment with <LHTestimonialsSection /> */}
           <LHInsightsSection />
           <LHInternshipSection onOpenForm={() => openPage('internship-form')} />
           <LHFooter />
