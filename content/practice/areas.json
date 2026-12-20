@@ -1,0 +1,144 @@
+[
+  {
+    "key": "property-land",
+    "slug": "property-land-law",
+    "category": "property-land",
+    "en": {
+      "title": "Property & Land Law",
+      "seoTitle": "Property & Land Law: title, partition, possession, mutation and inheritance",
+      "short": "Property & Land Law",
+      "description": "Legal House acts in property and land matters across India: title and partition suits, possession and encroachment, mutation, demarcation and revenue appeals, inheritance, land acquisition compensation and property documents.",
+      "intro": [
+        "Property and land matters are a core part of the practice at Legal House. We act for individuals, families and businesses in civil courts, before revenue authorities, in the Madhya Pradesh High Court and in the Supreme Court of India, from our offices in Indore and New Delhi.",
+        "A land dispute often runs on two tracks at once: the revenue record (mutation, demarcation, partition of agricultural land) and the civil question of title and possession. We look at both from the start, so that the right forum is chosen and no time limit is missed."
+      ],
+      "services": [
+        { "title": "Title and partition suits", "desc": "Suits for declaration of title, partition of joint family and co-owned property, and cancellation of documents, before civil courts." },
+        { "title": "Possession, eviction and encroachment", "desc": "Restoration of possession under Section 250 of the MP Land Revenue Code, suits under Section 6 of the Specific Relief Act, and eviction and tenancy disputes." },
+        { "title": "Injunctions and interim relief", "desc": "Urgent temporary injunctions to stop construction, sale or dispossession while a dispute is decided." },
+        { "title": "Mutation, demarcation and revenue appeals", "desc": "Mutation under Sections 109-110, demarcation under Section 129 and partition under Section 178 of the MP Land Revenue Code, with appeals and revisions before revenue authorities." },
+        { "title": "Inheritance and succession", "desc": "Shares of sons, daughters and widows under the Hindu Succession Act, wills, relinquishment deeds and family settlements." },
+        { "title": "Land acquisition compensation", "desc": "Claims for fair compensation and enhancement where land is acquired for roads, railways and other public projects." },
+        { "title": "Writ petitions in land matters", "desc": "Petitions in the High Court against revenue orders passed without jurisdiction or a hearing, and for early disposal of long-pending cases." },
+        { "title": "Property documents and title checks", "desc": "Drafting and vetting sale deeds, leases, gift and relinquishment deeds, and checking the chain of title before a purchase." }
+      ],
+      "forums": [
+        "Civil courts and District Courts",
+        "Revenue authorities: Tehsildar, SDO, Collector, Commissioner and the Board of Revenue",
+        "High Court of Madhya Pradesh",
+        "Supreme Court of India"
+      ],
+      "faqs": [
+        { "q": "In Madhya Pradesh, does a land dispute go to the revenue court or the civil court?", "a": "Matters of the land record, such as mutation, demarcation, partition of agricultural land and restoration of possession to a bhumiswami under Section 250, go to revenue authorities. A disputed question of title, declaration or injunction goes to the civil court." },
+        { "q": "Can I get an urgent injunction to stop construction on disputed land?", "a": "Yes, courts can grant an ad-interim injunction where there is a prima facie case, the balance of convenience favours it and there is a risk of irreparable harm." },
+        { "q": "How long does a partition suit usually take?", "a": "It depends on how complex the matter is, how many shares are contested and whether there are appeals. Interim orders to protect the property can often be sought much earlier." },
+        { "q": "Is registration mandatory for property documents?", "a": "Sale deeds, gift deeds, relinquishment deeds of immovable property and leases for more than a year generally need registration to be valid and admissible as evidence." },
+        { "q": "Do you take property matters outside Madhya Pradesh?", "a": "Yes. Legal House works across India and appears before the Supreme Court as well as courts and authorities outside Madhya Pradesh." }
+      ]
+    },
+    "hi": {
+      "title": "भूमि एवं संपत्ति कानून",
+      "seoTitle": "भूमि एवं संपत्ति कानून: स्वत्व, बँटवारा, कब्जा, नामांतरण और उत्तराधिकार",
+      "short": "भूमि एवं संपत्ति कानून",
+      "description": "Legal House पूरे भारत में भूमि और संपत्ति के मामलों में कार्य करता है: स्वत्व और बँटवारे के वाद, कब्जा और अतिक्रमण, नामांतरण, सीमांकन और राजस्व अपील, उत्तराधिकार, भूमि अधिग्रहण का मुआवज़ा और संपत्ति दस्तावेज़।",
+      "intro": [
+        "भूमि और संपत्ति के मामले Legal House की प्रैक्टिस का प्रमुख हिस्सा हैं। हम व्यक्तियों, परिवारों और व्यवसायों की ओर से सिविल न्यायालयों, राजस्व अधिकारियों, मध्य प्रदेश उच्च न्यायालय और सर्वोच्च न्यायालय में, इंदौर और नई दिल्ली के अपने कार्यालयों से कार्य करते हैं।",
+        "जमीन का विवाद अक्सर दो रास्तों पर एक साथ चलता है: राजस्व अभिलेख (नामांतरण, सीमांकन, खेती की जमीन का बँटवारा) और स्वत्व व कब्जे का दीवानी प्रश्न। हम शुरुआत से दोनों को देखते हैं, ताकि सही मंच चुना जाए और कोई समय-सीमा न छूटे।"
+      ],
+      "services": [
+        { "title": "स्वत्व और बँटवारे के वाद", "desc": "स्वत्व की घोषणा, संयुक्त परिवार और सह-स्वामित्व की संपत्ति के बँटवारे और दस्तावेज़ निरस्ती के वाद, सिविल न्यायालयों में।" },
+        { "title": "कब्जा, बेदखली और अतिक्रमण", "desc": "म.प्र. भू-राजस्व संहिता धारा 250 के अंतर्गत कब्जा वापसी, विशिष्ट अनुतोष अधिनियम धारा 6 के वाद, और बेदखली व किरायेदारी के विवाद।" },
+        { "title": "निषेधाज्ञा और अंतरिम राहत", "desc": "विवाद के निर्णय तक निर्माण, बिक्री या बेदखली रोकने के लिए तत्काल अस्थायी निषेधाज्ञा।" },
+        { "title": "नामांतरण, सीमांकन और राजस्व अपील", "desc": "म.प्र. भू-राजस्व संहिता की धारा 109-110 में नामांतरण, धारा 129 में सीमांकन और धारा 178 में बँटवारा, राजस्व अधिकारियों के समक्ष अपील और पुनरीक्षण सहित।" },
+        { "title": "उत्तराधिकार", "desc": "हिंदू उत्तराधिकार अधिनियम में बेटों, बेटियों और विधवा के हिस्से, वसीयत, हक त्याग विलेख और पारिवारिक समझौते।" },
+        { "title": "भूमि अधिग्रहण का मुआवज़ा", "desc": "सड़क, रेल और अन्य सार्वजनिक परियोजनाओं के लिए अधिग्रहित जमीन के उचित मुआवज़े और उसकी वृद्धि के दावे।" },
+        { "title": "भूमि मामलों में रिट याचिका", "desc": "बिना क्षेत्राधिकार या बिना सुनवाई के पारित राजस्व आदेशों के विरुद्ध, और लंबे समय से लंबित मामलों के शीघ्र निराकरण के लिए उच्च न्यायालय में याचिका।" },
+        { "title": "संपत्ति दस्तावेज़ और स्वत्व जाँच", "desc": "विक्रय विलेख, लीज़, दान और हक त्याग विलेख का प्रारूपण व जाँच, और खरीद से पहले स्वत्व की श्रृंखला की जाँच।" }
+      ],
+      "forums": [
+        "सिविल और जिला न्यायालय",
+        "राजस्व अधिकारी: तहसीलदार, अनुविभागीय अधिकारी, कलेक्टर, आयुक्त और राजस्व मंडल",
+        "मध्य प्रदेश उच्च न्यायालय",
+        "भारत का सर्वोच्च न्यायालय"
+      ],
+      "faqs": [
+        { "q": "मध्य प्रदेश में जमीन का विवाद राजस्व न्यायालय में जाता है या सिविल न्यायालय में?", "a": "भू-अभिलेख से जुड़े मामले, जैसे नामांतरण, सीमांकन, खेती की जमीन का बँटवारा और धारा 250 में भूमिस्वामी को कब्जा वापसी, राजस्व अधिकारियों के पास जाते हैं। स्वत्व, घोषणा या निषेधाज्ञा का विवादित प्रश्न सिविल न्यायालय तय करता है।" },
+        { "q": "क्या विवादित जमीन पर निर्माण रोकने के लिए तत्काल निषेधाज्ञा मिल सकती है?", "a": "हाँ, जहाँ प्रथम दृष्टया मामला हो, सुविधा का संतुलन पक्ष में हो और अपूरणीय क्षति का खतरा हो, वहाँ न्यायालय अंतरिम निषेधाज्ञा दे सकता है।" },
+        { "q": "बँटवारे का वाद आमतौर पर कितना समय लेता है?", "a": "यह मामले की जटिलता, विवादित हिस्सों की संख्या और अपीलों पर निर्भर करता है। संपत्ति की सुरक्षा के लिए अंतरिम आदेश अक्सर काफी पहले माँगे जा सकते हैं।" },
+        { "q": "क्या संपत्ति दस्तावेज़ों का पंजीयन अनिवार्य है?", "a": "अचल संपत्ति के विक्रय विलेख, दान विलेख, हक त्याग विलेख और एक वर्ष से अधिक की लीज़ को वैध और साक्ष्य में ग्राह्य होने के लिए सामान्यतः पंजीयन चाहिए।" },
+        { "q": "क्या आप मध्य प्रदेश के बाहर के संपत्ति मामले भी लेते हैं?", "a": "हाँ। Legal House पूरे भारत में कार्य करता है और सर्वोच्च न्यायालय तथा मध्य प्रदेश के बाहर के न्यायालयों और अधिकारियों के समक्ष उपस्थित होता है।" }
+      ]
+    }
+  },
+  {
+    "key": "criminal",
+    "slug": "criminal-law",
+    "category": "criminal",
+    "en": {
+      "title": "Criminal Law",
+      "seoTitle": "Criminal Law: bail, anticipatory bail, FIR quashing, trial, appeals and cheque bounce",
+      "short": "Criminal Law",
+      "description": "Legal House acts in criminal matters across India: regular and anticipatory bail, FIR quashing, trial defence, appeals and revisions, cheque bounce cases, economic and cyber offences, and complainants' cases.",
+      "intro": [
+        "Legal House represents individuals and businesses at every stage of a criminal case, from the first notice or FIR to trial and appeal. We appear before Magistrates and Sessions Courts, the Madhya Pradesh High Court and the Supreme Court of India, from our offices in Indore and New Delhi.",
+        "Criminal procedure changed on 1 July 2024, when the Bharatiya Nagarik Suraksha Sanhita and the Bharatiya Nyaya Sanhita replaced the CrPC and the IPC. Our work and our guides follow the new law, along with the earlier judgments that still apply to it."
+      ],
+      "services": [
+        { "title": "Bail and anticipatory bail", "desc": "Regular, anticipatory and interim bail under the BNSS, before Sessions Courts, the High Court and the Supreme Court." },
+        { "title": "FIR quashing", "desc": "Petitions in the High Court under Section 528 BNSS (old Section 482 CrPC) and Article 226, including quashing on compromise." },
+        { "title": "Trial defence", "desc": "Representation through investigation, charge and trial, including discharge applications and cross-examination." },
+        { "title": "Appeals and revisions", "desc": "Criminal appeals and revisions before Sessions Courts, the High Court and the Supreme Court, and suspension of sentence." },
+        { "title": "Cheque bounce cases", "desc": "Complaints and defence under Section 138 of the Negotiable Instruments Act, from the legal notice to compounding." },
+        { "title": "Economic and white-collar offences", "desc": "Defence in cheating, breach of trust and other economic offences, including EOW matters." },
+        { "title": "Cyber crime", "desc": "Complaints and defence in online fraud and offences under the Information Technology Act." },
+        { "title": "Complainants and victims", "desc": "Help with getting an FIR registered, complaints before the Magistrate under Section 175(3) BNSS, and representation of victims." }
+      ],
+      "forums": [
+        "Courts of Judicial Magistrates and Sessions Courts",
+        "High Court of Madhya Pradesh",
+        "Supreme Court of India",
+        "Special courts and police authorities, where a matter needs it"
+      ],
+      "faqs": [
+        { "q": "What is the difference between bail and anticipatory bail?", "a": "Regular bail is sought after arrest. Anticipatory bail, now under Section 482 BNSS, is sought before arrest by a person who reasonably fears arrest in a non-bailable offence, and directs release on bail if an arrest is made." },
+        { "q": "How quickly can a bail application be filed?", "a": "An urgent bail application, including anticipatory bail, can usually be filed within a day or two of receiving the case papers." },
+        { "q": "Can an FIR be quashed after the parties settle?", "a": "In disputes of a mainly private nature, the High Court can quash proceedings on a genuine settlement, even for non-compoundable offences. Grave offences and offences against society are not quashed merely on compromise." },
+        { "q": "Is a cheque bounce case a criminal case?", "a": "Yes. Dishonour of a cheque under Section 138 of the NI Act is an offence tried on a written complaint before the Magistrate, after a legal notice and a 15-day period to pay." },
+        { "q": "Do you take criminal matters outside Madhya Pradesh?", "a": "Yes. Legal House works across India and appears before the Supreme Court as well as courts outside Madhya Pradesh." }
+      ]
+    },
+    "hi": {
+      "title": "आपराधिक कानून",
+      "seoTitle": "आपराधिक कानून: जमानत, अग्रिम जमानत, FIR रद्द, विचारण, अपील और चेक बाउंस",
+      "short": "आपराधिक कानून",
+      "description": "Legal House पूरे भारत में आपराधिक मामलों में कार्य करता है: नियमित और अग्रिम जमानत, FIR रद्द, विचारण में बचाव, अपील और पुनरीक्षण, चेक बाउंस, आर्थिक और साइबर अपराध, और शिकायतकर्ताओं के मामले।",
+      "intro": [
+        "Legal House व्यक्तियों और व्यवसायों का आपराधिक मामले के हर चरण में प्रतिनिधित्व करता है, पहले नोटिस या FIR से लेकर विचारण और अपील तक। हम मजिस्ट्रेट और सत्र न्यायालयों, मध्य प्रदेश उच्च न्यायालय और सर्वोच्च न्यायालय में, इंदौर और नई दिल्ली के अपने कार्यालयों से उपस्थित होते हैं।",
+        "1 जुलाई 2024 से भारतीय नागरिक सुरक्षा संहिता और भारतीय न्याय संहिता ने CrPC और IPC का स्थान लिया। हमारा कार्य और हमारे लेख नए कानून के साथ, उन पुराने निर्णयों के अनुसार चलते हैं जो आज भी लागू हैं।"
+      ],
+      "services": [
+        { "title": "जमानत और अग्रिम जमानत", "desc": "BNSS के अंतर्गत नियमित, अग्रिम और अंतरिम जमानत, सत्र न्यायालय, उच्च न्यायालय और सर्वोच्च न्यायालय में।" },
+        { "title": "FIR रद्द (Quashing)", "desc": "BNSS धारा 528 (पुरानी CrPC 482) और अनुच्छेद 226 के अंतर्गत उच्च न्यायालय में याचिका, समझौते के आधार पर FIR रद्द सहित।" },
+        { "title": "विचारण में बचाव", "desc": "जाँच, आरोप और विचारण में प्रतिनिधित्व, उन्मोचन आवेदन और प्रतिपरीक्षण सहित।" },
+        { "title": "अपील और पुनरीक्षण", "desc": "सत्र न्यायालय, उच्च न्यायालय और सर्वोच्च न्यायालय में आपराधिक अपील, पुनरीक्षण और सज़ा का निलंबन।" },
+        { "title": "चेक बाउंस के मामले", "desc": "परक्राम्य लिखत अधिनियम धारा 138 में शिकायत और बचाव, लीगल नोटिस से समझौते तक।" },
+        { "title": "आर्थिक अपराध", "desc": "धोखाधड़ी, आपराधिक न्यासभंग और अन्य आर्थिक अपराधों में बचाव, EOW मामलों सहित।" },
+        { "title": "साइबर अपराध", "desc": "ऑनलाइन धोखाधड़ी और सूचना प्रौद्योगिकी अधिनियम के अपराधों में शिकायत और बचाव।" },
+        { "title": "शिकायतकर्ता और पीड़ित", "desc": "FIR दर्ज कराने में सहायता, BNSS धारा 175(3) में मजिस्ट्रेट के समक्ष आवेदन, और पीड़ितों का प्रतिनिधित्व।" }
+      ],
+      "forums": [
+        "न्यायिक मजिस्ट्रेट और सत्र न्यायालय",
+        "मध्य प्रदेश उच्च न्यायालय",
+        "भारत का सर्वोच्च न्यायालय",
+        "आवश्यकता होने पर विशेष न्यायालय और पुलिस अधिकारी"
+      ],
+      "faqs": [
+        { "q": "जमानत और अग्रिम जमानत में क्या अंतर है?", "a": "नियमित जमानत गिरफ्तारी के बाद माँगी जाती है। अग्रिम जमानत, जो अब BNSS धारा 482 में है, गिरफ्तारी से पहले वह व्यक्ति माँगता है जिसे अजमानतीय अपराध में गिरफ्तारी की उचित आशंका हो; इसमें निर्देश होता है कि गिरफ्तारी होने पर उसे जमानत पर छोड़ा जाए।" },
+        { "q": "जमानत का आवेदन कितनी जल्दी दायर हो सकता है?", "a": "तत्काल जमानत का आवेदन, अग्रिम जमानत सहित, सामान्यतः केस के कागज़ मिलने के एक-दो दिन के भीतर दायर किया जा सकता है।" },
+        { "q": "क्या पक्षकारों में समझौते के बाद FIR रद्द हो सकती है?", "a": "मुख्यतः निजी प्रकृति के विवादों में वास्तविक समझौते पर उच्च न्यायालय कार्यवाही रद्द कर सकता है, अशमनीय अपराधों में भी। गंभीर अपराध और समाज के विरुद्ध अपराध केवल समझौते के आधार पर रद्द नहीं होते।" },
+        { "q": "क्या चेक बाउंस आपराधिक मामला है?", "a": "हाँ। NI Act धारा 138 में चेक अनादरण अपराध है, जिसका विचारण लीगल नोटिस और भुगतान के 15 दिन के बाद मजिस्ट्रेट के समक्ष लिखित शिकायत पर होता है।" },
+        { "q": "क्या आप मध्य प्रदेश के बाहर के आपराधिक मामले भी लेते हैं?", "a": "हाँ। Legal House पूरे भारत में कार्य करता है और सर्वोच्च न्यायालय तथा मध्य प्रदेश के बाहर के न्यायालयों में उपस्थित होता है।" }
+      ]
+    }
+  }
+]
