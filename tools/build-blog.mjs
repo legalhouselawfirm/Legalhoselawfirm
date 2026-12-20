@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '4';
+const CSS_VERSION = '5';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
@@ -31,6 +31,10 @@ const LISTING = { en: '/blog/', hi: '/blog/hi/' };
 const altOf = (p) => (p.alternate ? posts.find((o) => o.slug === p.alternate) : null);
 const authors = JSON.parse(readFileSync(join(ROOT, 'content/blog/authors.json'), 'utf8'));
 const categories = JSON.parse(readFileSync(join(ROOT, 'content/blog/categories.json'), 'utf8'));
+// Practice-area pages: one static page per area and language, at its own URL.
+const practiceAreas = JSON.parse(readFileSync(join(ROOT, 'content/practice/areas.json'), 'utf8'));
+const practicePath = (a, lang) => (lang === 'hi' ? `/practice-areas/hi/${a.slug}/` : `/practice-areas/${a.slug}/`);
+const practiceFor = (category) => practiceAreas.find((a) => a.category === category);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const stripTags = (s) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -79,6 +83,12 @@ const U = {
   },
 };
 
+// Practice-page labels, in the page's language.
+const P = {
+  en: { areas: 'Practice areas', eyebrow: 'Practice Area', expertise: 'Area of Expertise', handle: 'What we handle', forums: 'Courts and forums', guides: 'Guides from our Blogs', faq: 'Frequently asked questions', other: 'Other practice areas', area: 'Practice area', areaLink: 'How Legal House handles these matters', begin: 'How a matter begins', beginText: 'A first consultation covers the facts, the papers you have and the time limits that apply. We then advise on the right forum and the next step, in writing where it helps.', disclaimer: 'This page describes the areas of law in which Legal House practises. It is general information, not legal advice or a solicitation of work.' },
+  hi: { areas: 'प्रैक्टिस क्षेत्र', eyebrow: 'प्रैक्टिस क्षेत्र', expertise: 'Area of Expertise', handle: 'हम किन मामलों में कार्य करते हैं', forums: 'न्यायालय और मंच', guides: 'हमारे Blogs से मार्गदर्शन', faq: 'अक्सर पूछे जाने वाले प्रश्न', other: 'अन्य प्रैक्टिस क्षेत्र', area: 'प्रैक्टिस क्षेत्र', areaLink: 'Legal House ऐसे मामलों में कैसे कार्य करता है', begin: 'मामला कैसे शुरू होता है', beginText: 'पहले परामर्श में तथ्यों, आपके पास उपलब्ध कागज़ों और लागू समय-सीमाओं को देखा जाता है। फिर हम सही मंच और अगले कदम पर सलाह देते हैं, जहाँ उपयोगी हो वहाँ लिखित में।', disclaimer: 'यह पृष्ठ उन कानूनी क्षेत्रों का विवरण है जिनमें Legal House प्रैक्टिस करता है। यह सामान्य जानकारी है, कानूनी सलाह या कार्य का आग्रह नहीं।' },
+};
+
 const PHONES = ['+91 93431 38491', '+91 9893555578'];
 const OFFICE_PHONE = '0731 4072188';
 const BOOKING = '9893555578';
@@ -97,10 +107,10 @@ const OFFICES = [
 const NAV = [
   { name: 'Home', href: '/' },
   { name: 'About', href: '/#about' },
-  { name: 'Area of Expertise', href: '/#expertise' },
+  { name: 'Area of Expertise', href: '/#expertise', expertise: true },
   { name: 'Our Team', href: '/#team' },
   { name: 'Our Work', href: '/#testimonials' },
-  { name: BLOG_NAME, href: '/blog/', current: true, blog: true },
+  { name: BLOG_NAME, href: '/blog/', blog: true },
   { name: 'Contact', href: '/#location' },
 ];
 
@@ -131,8 +141,9 @@ function langSwitch(lang, hrefs, cls = '') {
     : hrefs[l] ? `<a href="${hrefs[l]}" hreflang="${l}" lang="${l}" data-lang="${l}">${NATIVE[l]}</a>` : '')).join('')}</div>`;
 }
 
-function header(lang, hrefs) {
-  const links = NAV.map((l) => `<a href="${l.blog ? LISTING[lang] : l.href}"${l.current ? ' aria-current="page"' : ''}>${l.name}</a>`).join('');
+function header(lang, hrefs, current = 'blog') {
+  const isCur = (l) => (current === 'blog' ? l.blog : current === 'practice' ? l.expertise : false);
+  const links = NAV.map((l) => `<a href="${l.blog ? LISTING[lang] : l.href}"${isCur(l) ? ' aria-current="page"' : ''}>${l.name}</a>`).join('');
   return `<a class="skip" href="#main">Skip to content</a>
 <div class="lh-chrome" lang="en">
 <div class="lh-top"><div class="wrap"><span class="appt"><span class="lbl">Request Appointment -</span><a href="tel:${PHONES[0].replace(/\s/g, '')}">${PHONES[0]}</a><span class="sep">;</span><a class="p2" href="tel:${PHONES[1].replace(/\s/g, '')}">${PHONES[1]}</a></span></div></div>
@@ -260,6 +271,7 @@ function buildPost(p) {
   const others = listedIn(lang).filter((o) => o.slug !== p.slug && o.slug !== p.alternate);
   const related = [...others.filter((o) => o.category === p.category), ...others.filter((o) => o.category !== p.category)].slice(0, 3);
   const alt = altOf(p);
+  const pa = practiceFor(p.category);
   const hrefs = { [lang]: `/blog/${p.slug}/` };
   if (alt) hrefs[alt.lang] = `/blog/${alt.slug}/`;
 
@@ -312,7 +324,7 @@ ${header(lang, hrefs)}
 <main id="main">
   <div class="post-hero"><div class="wrap">
     <div class="hero-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><a href="${LISTING[lang]}">${u.blog}</a><span>›</span><span aria-current="page">${esc(cat[lang])}</span></nav>${alt ? langSwitch(lang, hrefs, 'hero') : ''}</div>
-    <div class="post-tags"><span class="pill">${esc(cat[lang])}</span><span>${minutes} ${u.min}</span><span>${u.updated} ${fmtDate(p.updated || p.published, lang)}</span></div>
+    <div class="post-tags">${pa ? `<a class="pill" href="${practicePath(pa, lang)}">${esc(cat[lang])}</a>` : `<span class="pill">${esc(cat[lang])}</span>`}<span>${minutes} ${u.min}</span><span>${u.updated} ${fmtDate(p.updated || p.published, lang)}</span></div>
     <h1>${esc(p.title)}</h1>
   </div></div>
   <div class="wrap post-layout">
@@ -327,6 +339,7 @@ ${body}
       </div>
       ${faqHtml}
       ${srcHtml}
+      ${pa ? `<a class="practice-link" href="${practicePath(pa, lang)}"><span class="pl-k">${P[lang].area}</span><span class="pl-t">${esc(pa[lang].title)}</span><span class="pl-d">${P[lang].areaLink} ${ICON.arrow}</span></a>` : ''}
       <section class="author-box">
         <span class="ab-mono" aria-hidden="true">${esc((author.nameEn || 'LH').split(' ').map((w) => w[0]).slice(0, 2).join(''))}</span>
         <div><p class="ab-name">${esc(lang === 'hi' ? author.nameHi : author.nameEn)}</p><p>${esc(lang === 'hi' ? author.bioHi : author.bioEn)}</p></div>
@@ -338,7 +351,7 @@ ${body}
     <aside class="side">
       ${toc ? `<nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       ${share}
-      <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a><a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>
+      <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>
     </aside>
   </div>
   ${relHtml}
@@ -394,8 +407,83 @@ ${header(lang, hrefs)}
     ${rest.length ? `<div class="cards">${rest.map((p) => card(p, lang)).join('')}</div>` : ''}
     <p class="empty" hidden>${u.empty}</p>
     <div class="index-cta"><div><p class="eyebrow">${u.ctaEy}</p><p class="cta-h">${u.ctaH}</p></div><div class="cta-btns"><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a><a class="btn-line light" href="/#location">${u.contact} ${ICON.arrow}</a></div></div>
+    <p class="practice-row"><span>${P[lang].areas}:</span>${practiceAreas.map((a) => `<a href="${practicePath(a, lang)}">${esc(a[lang].title)} ${ICON.arrow}</a>`).join('')}</p>
     <p class="disclaimer">${u.disclaimer}</p>
   </div></section>
+</main>
+${footer()}
+${SCRIPT}
+</body>
+</html>
+`;
+}
+
+function buildPractice(area, lang) {
+  const d = area[lang];
+  const pl = P[lang];
+  const u = U[lang];
+  const canonical = `${SITE}${practicePath(area, lang)}`;
+  const hrefs = { en: practicePath(area, 'en'), hi: practicePath(area, 'hi') };
+  const guides = posts.filter((p) => p.category === area.category && p.lang === lang);
+  const others = practiceAreas.filter((a) => a.key !== area.key);
+  const cat = categories[area.category];
+  const ld = [
+    jsonLd({
+      '@context': 'https://schema.org', '@type': 'Service', '@id': `${canonical}#service`, name: d.title, serviceType: cat.en,
+      description: d.description, url: canonical, inLanguage: lang, provider: { ...publisher(), telephone: '+91-98935-55578', email: EMAIL,
+        address: { '@type': 'PostalAddress', streetAddress: '303, City Centre, MG Road, Opposite High Court', addressLocality: 'Indore', addressRegion: 'Madhya Pradesh', postalCode: '452001', addressCountry: 'IN' } },
+      areaServed: { '@type': 'Country', name: 'India' },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: d.title, itemListElement: d.services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.desc } })) },
+    }),
+    jsonLd({
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: u.home, item: `${SITE}/` },
+        { '@type': 'ListItem', position: 2, name: pl.expertise, item: `${SITE}/#expertise` },
+        { '@type': 'ListItem', position: 3, name: d.title, item: canonical },
+      ],
+    }),
+    jsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }),
+  ];
+  const extra = [
+    `<link rel="alternate" hreflang="en" href="${SITE}${hrefs.en}">`,
+    `<link rel="alternate" hreflang="hi" href="${SITE}${hrefs.hi}">`,
+    `<link rel="alternate" hreflang="x-default" href="${SITE}${hrefs.en}">`,
+    ...ld,
+  ].join('\n');
+  const toc = [['handle', pl.handle], ['forums', pl.forums], ['begin', pl.begin], ...(guides.length ? [['guides', pl.guides]] : []), ['faq', pl.faq]]
+    .map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('');
+  return `${head({ lang, title: `${d.seoTitle} | Legal House`, description: d.description, canonical, type: 'website', extra })}
+<body class="is-post is-practice">
+${header(lang, hrefs, 'practice')}
+<main id="main">
+  <div class="post-hero"><div class="wrap">
+    <div class="hero-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><a href="/#expertise">${pl.expertise}</a><span>›</span><span aria-current="page">${esc(d.short)}</span></nav>${langSwitch(lang, hrefs, 'hero')}</div>
+    <p class="eyebrow">${pl.eyebrow}</p>
+    <h1>${esc(d.title)}</h1>
+  </div></div>
+  <div class="wrap post-layout">
+    <article>
+      <header class="post-head"><p class="dek">${esc(d.description)}</p></header>
+      <nav class="toc toc-inline" aria-label="${u.inArticle}"><p>${u.inArticle}</p><ol>${toc}</ol></nav>
+      <div class="prose">
+        ${d.intro.map((t) => `<p>${esc(t)}</p>`).join('\n        ')}
+        <h2 id="handle">${pl.handle}</h2>
+        <ul class="svc-grid">${d.services.map((s) => `<li><h3>${esc(s.title)}</h3><p>${esc(s.desc)}</p></li>`).join('')}</ul>
+        <h2 id="forums">${pl.forums}</h2>
+        <ul>${d.forums.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+        <h2 id="begin">${pl.begin}</h2>
+        <p>${pl.beginText}</p>
+      </div>
+      ${guides.length ? `<section class="guides" aria-labelledby="guides"><h2 id="guides">${pl.guides}</h2><div class="cards">${guides.map((g) => card(g, lang)).join('')}</div></section>` : ''}
+      <section class="faq" aria-labelledby="faq"><h2 id="faq">${pl.faq}</h2>${d.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>
+      <div class="index-cta"><div><p class="eyebrow">${u.ctaEy}</p><p class="cta-h">${u.ctaH}</p></div><div class="cta-btns"><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a><a class="btn-line light" href="/#location">${u.contact} ${ICON.arrow}</a></div></div>
+      <p class="disclaimer">${pl.disclaimer}</p>
+    </article>
+    <aside class="side">
+      <nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>
+      <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${others.map((a) => `<a class="side-link" href="${practicePath(a, lang)}">${esc(a[lang].title)} ${ICON.arrow}</a>`).join('')}<a class="side-link" href="${LISTING[lang]}">${u.blog} ${ICON.arrow}</a><a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>
+    </aside>
+  </div>
 </main>
 ${footer()}
 ${SCRIPT}
@@ -420,6 +508,7 @@ function buildSitemap() {
   const entries = [
     { loc: `${SITE}/`, lastmod: today },
     ...['en', 'hi'].map((l) => ({ loc: `${SITE}${LISTING[l]}`, lastmod: latest, alts: [['en', `${SITE}${LISTING.en}`], ['hi', `${SITE}${LISTING.hi}`], ['x-default', `${SITE}${LISTING.en}`]] })),
+    ...practiceAreas.flatMap((a) => ['en', 'hi'].map((l) => ({ loc: `${SITE}${practicePath(a, l)}`, lastmod: latest, alts: [['en', `${SITE}${practicePath(a, 'en')}`], ['hi', `${SITE}${practicePath(a, 'hi')}`], ['x-default', `${SITE}${practicePath(a, 'en')}`]] }))),
     ...posts.map((p) => {
       const alt = altOf(p);
       const en = p.lang === 'en' ? p : alt;
@@ -443,5 +532,12 @@ writeFileSync(join(ROOT, 'blog/index.html'), buildIndex('en'));
 writeFileSync(join(ROOT, 'blog/hi/index.html'), buildIndex('hi'));
 writeFileSync(join(ROOT, 'blog/feed.xml'), buildFeed('en'));
 writeFileSync(join(ROOT, 'blog/hi/feed.xml'), buildFeed('hi'));
+for (const a of practiceAreas) {
+  for (const l of ['en', 'hi']) {
+    const dir = join(ROOT, practicePath(a, l));
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, 'index.html'), buildPractice(a, l));
+  }
+}
 writeFileSync(join(ROOT, 'sitemap.xml'), buildSitemap());
-console.log(`Built ${posts.length} post(s), English and Hindi listings, feeds and sitemap.`);
+console.log(`Built ${posts.length} post(s), ${practiceAreas.length * 2} practice page(s), English and Hindi listings, feeds and sitemap.`);
