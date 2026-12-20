@@ -1,3 +1,9 @@
+// Practice areas that have their own page under /practice-areas/.
+const PRACTICE_PAGES = {
+  'property-disputes': '/practice-areas/property-land-law/',
+  'criminal-litigation': '/practice-areas/criminal-law/',
+};
+
 function ExpertiseSection({ onOpenArea }) {
   const { expertiseAreas } = window.LHMockData;
   const [activeTab, setActiveTab] = React.useState('litigation');
@@ -54,9 +60,13 @@ function ExpertiseSection({ onOpenArea }) {
           <div style={{ flex: 1, minWidth: 320, display: 'flex', flexDirection: 'column', gap: 10 }}>
             {expertiseAreas[activeTab].map((area, i) => {
               const detail = window.LHMockData.practiceAreaDetails[area.slug];
+              // Areas with their own crawlable page open it; the rest open in-app.
+              const href = PRACTICE_PAGES[area.slug];
+              const Row = href ? 'a' : 'button';
+              const rowProps = href ? { href } : { onClick: () => onOpenArea(area) };
               return (
-                <button key={i} onClick={() => onOpenArea(area)} className="lh-expertise-row" style={{
-                  width: '100%', display: 'block', padding: '12px 16px',
+                <Row key={i} {...rowProps} className="lh-expertise-row" style={{
+                  width: '100%', display: 'block', padding: '12px 16px', boxSizing: 'border-box', textDecoration: 'none', color: 'inherit',
                   background: '#fff', border: '1px solid rgba(180,150,48,0.35)', borderRadius: 10, cursor: 'pointer', textAlign: 'left', fontFamily: 'var(--font-sans)',
                 }}>
                   <span style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
@@ -71,7 +81,7 @@ function ExpertiseSection({ onOpenArea }) {
                   {detail && (
                     <span className="lh-expertise-summary" style={{ display: 'block', paddingLeft: 50, color: 'rgba(15,12,2,0.65)', fontSize: 14, lineHeight: 1.5 }}>{detail.intro}</span>
                   )}
-                </button>
+                </Row>
               );
             })}
           </div>
