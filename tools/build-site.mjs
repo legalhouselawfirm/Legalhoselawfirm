@@ -127,4 +127,21 @@ try {
 html = html.replace(/<html(?![^>]*\blang=)([^>]*)>/i, '<html lang="en"$1>');
 
 writeFileSync(join(OUT, 'index.html'), html);
+
+// 5. Vercel Web Analytics on every published page (cookie-free, so no consent banner needed).
+const ANALYTICS = '<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>\n<script defer src="/_vercel/insights/script.js"></script>\n';
+let tagged = 0;
+const walk = (dir) => {
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    if (statSync(p).isDirectory()) { walk(p); continue; }
+    if (!name.endsWith('.html') || name.startsWith('index-print')) continue;
+    const page = readFileSync(p, 'utf8');
+    if (page.includes('/_vercel/insights/script.js') || !page.includes('</head>')) continue;
+    writeFileSync(p, page.replace('</head>', `${ANALYTICS}</head>`));
+    tagged++;
+  }
+};
+walk(OUT);
+console.log(`Analytics added to ${tagged} page(s).`);
 console.log(`Compiled ${compiled.length} script(s); production React in place; output in ${relative(ROOT, OUT)}/.`);
