@@ -49,6 +49,16 @@ for (const [pkg, file] of [['react', 'umd/react.production.min.js'], ['react-dom
   vendor[pkg] = { src, url: `/${APP}/${name}?v=${hash(src)}` };
 }
 
+// 2b. Icons: self-host the Lucide set instead of fetching each one from unpkg "@latest".
+let iconBase = null;
+try {
+  const iconsDir = join(dirname(require.resolve('lucide-static/package.json')), 'icons');
+  cpSync(iconsDir, join(OUT, APP, 'icons'), { recursive: true });
+  iconBase = `/${APP}/icons/`;
+} catch (err) {
+  console.warn(`Icons stay on the CDN (lucide-static not installed): ${err.message}`);
+}
+
 // 3. Compile the Babel scripts exactly as @babel/standalone does in the browser
 //    (presets react + env, the same three plugins).
 const Babel = require('@babel/standalone');
@@ -62,7 +72,8 @@ const compiled = []; // { file, code } in page order
 
 html = html.replace(/<script\s+type="text\/babel"\s+src="([^"]+)"\s*>\s*<\/script>/g, (tag, src) => {
   const file = src.split('?')[0];
-  const code = Babel.transform(readFileSync(join(ROOT, file), 'utf8'), { ...BABEL_OPTS, filename: file }).code;
+  let code = Babel.transform(readFileSync(join(ROOT, file), 'utf8'), { ...BABEL_OPTS, filename: file }).code;
+  if (iconBase) code = code.replace(/https:\/\/unpkg\.com\/lucide-static@[^/]+\/icons\//g, iconBase);
   const outName = file.replace(/\.jsx?$/, '') + '.js';
   writeFileSync(join(OUT, APP, outName), code);
   compiled.push({ file, code });
