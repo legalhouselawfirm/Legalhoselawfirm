@@ -1,5 +1,271 @@
 [
   {
+    "slug": "beti-ka-haq-pita-ki-sampatti-hindu-uttaradhikar",
+    "lang": "hi",
+    "alternate": "daughter-right-father-property-hindu-succession-act",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-20",
+    "updated": "2026-12-20",
+    "title": "पिता की संपत्ति में बेटी का हक: पैतृक और स्व-अर्जित संपत्ति, शादीशुदा बेटी और खेती की जमीन",
+    "seoTitle": "पिता की संपत्ति में बेटी का हक: हिंदू उत्तराधिकार अधिनियम धारा 6 और 8, शादीशुदा बेटी, खेती की जमीन",
+    "short": "पिता की संपत्ति में बेटी का हक",
+    "coverHi": "बेटी का हक",
+    "coverEn": "Daughter's Right",
+    "titleEn": "Daughter's right in father's property: ancestral and self-acquired property, married daughters and farmland",
+    "summaryEn": "Does a married daughter get a share in her father's property? Ancestral vs self-acquired property, the 2005 amendment, Vineeta Sharma, mutation and partition of farmland, relinquishment deeds and limitation.",
+    "description": "क्या शादीशुदा बेटी को पिता की संपत्ति में हिस्सा मिलता है? पैतृक और स्व-अर्जित संपत्ति का अंतर, 2005 संशोधन, विनीता शर्मा निर्णय, खेती की जमीन पर नामांतरण और बँटवारा, हक त्याग और समय-सीमा।",
+    "keywords": [
+      "पिता की संपत्ति में बेटी का हक",
+      "शादीशुदा बेटी का पैतृक संपत्ति में अधिकार",
+      "बेटी का जमीन में हिस्सा",
+      "हिंदू उत्तराधिकार अधिनियम धारा 6",
+      "daughter coparcener",
+      "Vineeta Sharma judgment"
+    ],
+    "about": [
+      "Daughter's right in ancestral property",
+      "Hindu Succession Act, 1956",
+      "Section 6 Hindu Succession Act"
+    ],
+    "faqs": [
+      {
+        "q": "क्या पिता अपनी स्व-अर्जित संपत्ति बेटी को दिए बिना वसीयत कर सकते हैं?",
+        "a": "हाँ। स्व-अर्जित संपत्ति की वसीयत पिता अपनी इच्छा से कर सकते हैं। वसीयत की वैधता पर विवाद हो तो सिविल न्यायालय तय करता है।"
+      },
+      {
+        "q": "पिता की मृत्यु 2005 से पहले हुई थी, क्या बेटी को हिस्सा मिलेगा?",
+        "a": "पैतृक संपत्ति में बेटी जन्म से सहदायिक मानी जाती है, यदि 20 दिसंबर 2004 से पहले पंजीकृत या डिक्री से बँटवारा नहीं हुआ। पिता के अपने हिस्से में बेटी धारा 8 के अंतर्गत वारिस भी है।"
+      },
+      {
+        "q": "क्या माँ के जीवित रहते बेटी हिस्सा माँग सकती है?",
+        "a": "हाँ। पिता की स्व-अर्जित संपत्ति में माँ, बेटे और बेटियाँ सभी प्रथम श्रेणी वारिस हैं और बराबर हिस्सा पाते हैं।"
+      },
+      {
+        "q": "क्या यह नियम मुस्लिम या ईसाई परिवारों पर लागू है?",
+        "a": "नहीं। यह लेख हिंदू, सिख, जैन और बौद्ध परिवारों के लिए है। अन्य समुदायों पर उनके अपने उत्तराधिकार कानून लागू होते हैं।"
+      },
+      {
+        "q": "बेटी अपने हिस्से की जमीन बेच सकती है?",
+        "a": "हाँ, बँटवारे के बाद या संयुक्त हिस्से के रूप में, कानून के अनुसार। खरीदार को बँटवारे की कार्यवाही से गुज़रना पड़ सकता है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "हिंदू उत्तराधिकार अधिनियम, 1956: धारा 4, 6, 8, 30 (हिंदू उत्तराधिकार (संशोधन) अधिनियम, 2005 सहित)"
+      },
+      {
+        "label": "विनीता शर्मा बनाम राकेश शर्मा, (2020) 9 SCC 1"
+      },
+      {
+        "label": "बी.एस. ललिता बनाम भुवनेश, 2026 INSC 499"
+      },
+      {
+        "label": "परिसीमा अधिनियम, 1963: अनुच्छेद 110"
+      },
+      {
+        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 109, 110, 178",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      }
+    ]
+  },
+  {
+    "slug": "daughter-right-father-property-hindu-succession-act",
+    "lang": "en",
+    "alternate": "beti-ka-haq-pita-ki-sampatti-hindu-uttaradhikar",
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-20",
+    "updated": "2026-12-20",
+    "title": "Daughter's right in father's property: ancestral and self-acquired property, married daughters and farmland",
+    "seoTitle": "Daughter's right in father's property: Sections 6 and 8 Hindu Succession Act, married daughters, farmland",
+    "short": "Daughter's right in father's property",
+    "coverHi": "Daughter's Right",
+    "description": "Does a married daughter get a share in her father's property? Ancestral vs self-acquired property, the 2005 amendment, Vineeta Sharma, mutation and partition of farmland, relinquishment deeds and limitation.",
+    "keywords": [
+      "daughter right in father property",
+      "married daughter share in ancestral property",
+      "daughter coparcener",
+      "Vineeta Sharma judgment",
+      "section 6 Hindu Succession Act",
+      "daughter share in agricultural land"
+    ],
+    "about": [
+      "Daughter's right in ancestral property",
+      "Hindu Succession Act, 1956",
+      "Section 6 Hindu Succession Act"
+    ],
+    "faqs": [
+      {
+        "q": "Can a father will away his self-acquired property without giving his daughter anything?",
+        "a": "Yes. He can will his self-acquired property as he wishes. Disputes over a will's validity are decided by the civil court."
+      },
+      {
+        "q": "The father died before 2005. Does the daughter get a share?",
+        "a": "In ancestral property she is a coparcener by birth, unless a registered or decreed partition happened before 20 December 2004. She is also an heir to her father's own share under Section 8."
+      },
+      {
+        "q": "Can a daughter claim a share while her mother is alive?",
+        "a": "Yes. In the father's self-acquired property, the mother, sons and daughters are all Class I heirs with equal shares."
+      },
+      {
+        "q": "Do these rules apply to Muslim or Christian families?",
+        "a": "No. This article covers Hindu, Sikh, Jain and Buddhist families. Other communities follow their own succession laws."
+      },
+      {
+        "q": "Can a daughter sell her share of land?",
+        "a": "Yes, after partition or as an undivided share, as the law allows. The buyer may have to go through partition proceedings."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hindu Succession Act, 1956: Sections 4, 6, 8, 30 (as amended by the Hindu Succession (Amendment) Act, 2005)"
+      },
+      {
+        "label": "Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1"
+      },
+      {
+        "label": "B.S. Lalitha v. Bhuvanesh, 2026 INSC 499"
+      },
+      {
+        "label": "Limitation Act, 1963: Article 110"
+      },
+      {
+        "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 109, 110, 178",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      }
+    ]
+  },
+  {
+    "slug": "cheque-bounce-case-dhara-138",
+    "lang": "hi",
+    "alternate": "cheque-bounce-case-section-138-ni-act",
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-20",
+    "updated": "2026-12-20",
+    "title": "चेक बाउंस केस: धारा 138 NI Act में नोटिस से फैसले तक पूरी प्रक्रिया",
+    "seoTitle": "चेक बाउंस केस: धारा 138 NI Act, नोटिस की समय-सीमा, कहाँ केस करें, सज़ा और समझौता",
+    "short": "चेक बाउंस केस (धारा 138)",
+    "coverHi": "चेक बाउंस",
+    "coverEn": "Cheque Bounce",
+    "titleEn": "Cheque bounce case under Section 138 NI Act: notice deadlines, where to file, punishment and settlement",
+    "summaryEn": "Cheque bounced? The 30-day legal notice, 15 days to pay, one month to file, which court, up to 2 years' punishment, interim compensation and the Supreme Court's 2025 guidelines.",
+    "description": "चेक बाउंस हुआ? 30 दिन में लीगल नोटिस, 15 दिन भुगतान का समय, एक माह में शिकायत, क्षेत्राधिकार, 2 साल तक सज़ा, अंतरिम मुआवज़ा और सर्वोच्च न्यायालय के 2025 दिशानिर्देश।",
+    "keywords": [
+      "चेक बाउंस केस",
+      "चेक बाउंस नोटिस",
+      "धारा 138 एनआई एक्ट",
+      "चेक बाउंस की सज़ा",
+      "चेक बाउंस केस कैसे करें",
+      "cheque bounce compounding"
+    ],
+    "about": [
+      "Dishonour of cheque",
+      "Negotiable Instruments Act, 1881",
+      "Section 138 NI Act"
+    ],
+    "faqs": [
+      {
+        "q": "क्या चेक बाउंस पर FIR होती है?",
+        "a": "नहीं। धारा 138 में न्यायालय केवल लिखित शिकायत पर संज्ञान लेता है। धोखाधड़ी के अलग तथ्य हों, तो अलग बात है।"
+      },
+      {
+        "q": "नोटिस व्हाट्सऐप पर भेज सकते हैं?",
+        "a": "सुरक्षित तरीका रजिस्टर्ड डाक या स्पीड पोस्ट है। इलेक्ट्रॉनिक प्रति साथ में भेजना सहायक हो सकता है।"
+      },
+      {
+        "q": "सिक्योरिटी चेक बाउंस होने पर भी केस बनता है?",
+        "a": "यदि चेक लगाने की तारीख पर कर्ज़ बकाया और वसूली योग्य था, तो सामान्यतः हाँ। हर मामले के तथ्य देखे जाते हैं।"
+      },
+      {
+        "q": "केस में कितना समय लगता है?",
+        "a": "यह न्यायालय के कार्यभार पर निर्भर है। 2025 के दिशानिर्देशों का उद्देश्य संक्षिप्त विचारण और जल्दी समझौते से समय घटाना है।"
+      },
+      {
+        "q": "पोस्ट-डेटेड चेक की वैधता कब से गिनी जाती है?",
+        "a": "चेक पर लिखी तारीख से 3 माह।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "परक्राम्य लिखत अधिनियम, 1881: धारा 138, 139, 141, 142, 143A, 147, 148"
+      },
+      {
+        "label": "लक्ष्मी डाइकेम बनाम गुजरात राज्य, (2012) 13 SCC 375"
+      },
+      {
+        "label": "संजाबिज तारी बनाम किशोर एस. बोरकर, 2025 INSC 1158 (25 सितंबर 2025)"
+      },
+      {
+        "label": "सिविल प्रक्रिया संहिता, 1908: आदेश 37"
+      }
+    ]
+  },
+  {
+    "slug": "cheque-bounce-case-section-138-ni-act",
+    "lang": "en",
+    "alternate": "cheque-bounce-case-dhara-138",
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-20",
+    "updated": "2026-12-20",
+    "title": "Cheque bounce case under Section 138 NI Act: the full process from notice to judgment",
+    "seoTitle": "Cheque bounce case under Section 138 NI Act: notice deadlines, where to file, punishment and settlement",
+    "short": "Cheque bounce case (Section 138)",
+    "coverHi": "Cheque Bounce",
+    "description": "Cheque bounced? The 30-day legal notice, 15 days to pay, one month to file, which court, up to 2 years' punishment, interim compensation and the Supreme Court's 2025 guidelines.",
+    "keywords": [
+      "cheque bounce case procedure",
+      "section 138 NI Act notice",
+      "cheque bounce punishment",
+      "cheque bounce compounding",
+      "Sanjabij Tari guidelines",
+      "where to file cheque bounce case"
+    ],
+    "about": [
+      "Dishonour of cheque",
+      "Negotiable Instruments Act, 1881",
+      "Section 138 NI Act"
+    ],
+    "faqs": [
+      {
+        "q": "Is an FIR lodged for a bounced cheque?",
+        "a": "No. Under Section 138 the court acts only on a written complaint. Separate facts of cheating are a different matter."
+      },
+      {
+        "q": "Can the notice be sent on WhatsApp?",
+        "a": "The safe route is registered post or speed post. Sending an electronic copy as well can help."
+      },
+      {
+        "q": "Is there a case if a security cheque bounces?",
+        "a": "Generally yes, if the debt was due and enforceable on the date the cheque was presented. Each case turns on its facts."
+      },
+      {
+        "q": "How long does a case take?",
+        "a": "It depends on the court's workload. The 2025 guidelines aim to shorten it through summary trial and early settlement."
+      },
+      {
+        "q": "From when is a post-dated cheque's validity counted?",
+        "a": "Three months from the date written on the cheque."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Negotiable Instruments Act, 1881: Sections 138, 139, 141, 142, 143A, 147, 148"
+      },
+      {
+        "label": "Laxmi Dyechem v. State of Gujarat, (2012) 13 SCC 375"
+      },
+      {
+        "label": "Sanjabij Tari v. Kishore S. Borcar, 2025 INSC 1158 (25 September 2025)"
+      },
+      {
+        "label": "Code of Civil Procedure, 1908: Order XXXVII"
+      }
+    ]
+  },
+  {
     "slug": "zameen-avaidh-kabja-section-250-mplrc",
     "lang": "hi",
     "alternate": "illegal-possession-land-section-250-mplrc",

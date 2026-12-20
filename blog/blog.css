@@ -281,3 +281,25 @@ article { min-width: 0; font-size: 19px; line-height: 1.8; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
 @media print { .lh-chrome, .lh-foot, .share, .side, .more, .progress, .back, .share-end { display: none !important; } .post-hero { background: none; color: var(--ink); } .post-en { color: var(--ink-2); } }
+
+/* Practice-area pages and the links to them (v5) */
+.post-hero .eyebrow { color: var(--gold-bright); margin-top: 18px; }
+.svc-grid { list-style: none; margin: 18px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.svc-grid li { margin: 0; padding: 18px 20px; border: 1px solid rgba(180,150,48,.3); border-radius: 12px; background: #FCFAF4; }
+.svc-grid h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.35; color: var(--ink); }
+.svc-grid p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink-2); }
+.guides { margin: 44px 0 8px; }
+.guides h2 { margin: 0 0 20px; }
+.guides .cards { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.is-practice .index-cta { margin-top: 40px; }
+a.pill { text-decoration: none; }
+a.pill:hover { filter: brightness(1.08); }
+.practice-link { display: grid; gap: 2px; margin: 36px 0 0; padding: 18px 22px; border-radius: 12px; border: 1px solid rgba(180,150,48,.4); background: #FCFAF4; text-decoration: none; color: var(--ink); }
+.practice-link .pl-k { font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+.practice-link .pl-t { font-size: 19px; font-weight: 700; }
+.practice-link .pl-d { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; color: var(--gold); font-weight: 600; }
+.practice-link:hover { border-color: var(--gold); }
+.practice-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 28px 0 0; font-size: 15px; }
+.practice-row span { color: var(--muted); font-weight: 600; }
+.practice-row a { display: inline-flex; align-items: center; gap: 6px; color: var(--gold); font-weight: 600; text-decoration: none; }
+.practice-row a:hover { text-decoration: underline; }
