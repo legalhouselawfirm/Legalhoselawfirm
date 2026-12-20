@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '5';
+const CSS_VERSION = '6';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
@@ -47,8 +47,8 @@ const readMinutes = (p) => Math.max(3, Math.round(stripTags(readFileSync(join(RO
 
 // Article-language labels: these sit inside the article, so they follow its language.
 const A = {
-  hi: { faq: 'अक्सर पूछे जाने वाले प्रश्न', sources: 'स्रोत और संदर्भ', by: 'लेखक', disclaimer: 'यह लेख केवल सामान्य कानूनी जानकारी के लिए है। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें। कानून और नियम बदलते रहते हैं; ऊपर दी गई तिथि तक की स्थिति के अनुसार लिखा गया है।' },
-  en: { faq: 'Frequently asked questions', sources: 'Sources and references', by: 'By', disclaimer: 'This article is general legal information only. It is not legal advice and does not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter. Laws and rules change; this reflects the position as of the date shown above.' },
+  hi: { faq: 'अक्सर पूछे जाने वाले प्रश्न', sources: 'स्रोत और संदर्भ', by: 'लेखक', quick: 'संक्षिप्त उत्तर', published: 'प्रकाशित', updated: 'अद्यतन', profile: 'पूरी प्रोफ़ाइल देखें', enrol: 'नामांकन', enrolTbd: 'नामांकन संख्या यहाँ जोड़ी जाएगी', bars: 'बार सदस्यता', barsTbd: 'बार सदस्यता यहाँ जोड़ी जाएगी', courts: 'न्यायालय', judgment: 'निर्णय पढ़ें', judgmentOpen: 'निर्णय खोलें (PDF)', call: 'कॉल करें', wa: 'WhatsApp पर संदेश', waText: 'नमस्ते Legal House, मैंने आपका यह लेख पढ़ा है और अपने मामले पर बात करनी है:', disclaimer: 'यह लेख केवल सामान्य कानूनी जानकारी के लिए है। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें। कानून और नियम बदलते रहते हैं; ऊपर दी गई तिथि तक की स्थिति के अनुसार लिखा गया है।' },
+  en: { faq: 'Frequently asked questions', sources: 'Sources and references', by: 'By', quick: 'Quick answer', published: 'Published', updated: 'Updated', profile: 'View full profile', enrol: 'Enrolment', enrolTbd: 'Enrolment number to be added', bars: 'Bar memberships', barsTbd: 'Bar memberships to be added', courts: 'Courts', judgment: 'Read the judgment', judgmentOpen: 'Open the judgment (PDF)', call: 'Call', wa: 'Message on WhatsApp', waText: 'Hello Legal House, I read your article and would like to discuss my matter:', disclaimer: 'This article is general legal information only. It is not legal advice and does not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter. Laws and rules change; this reflects the position as of the date shown above.' },
 };
 
 // Blog labels, in the page's language.
@@ -85,13 +85,17 @@ const U = {
 
 // Practice-page labels, in the page's language.
 const P = {
-  en: { areas: 'Practice areas', eyebrow: 'Practice Area', expertise: 'Area of Expertise', handle: 'What we handle', forums: 'Courts and forums', guides: 'Guides from our Blogs', faq: 'Frequently asked questions', other: 'Other practice areas', area: 'Practice area', areaLink: 'How Legal House handles these matters', begin: 'How a matter begins', beginText: 'A first consultation covers the facts, the papers you have and the time limits that apply. We then advise on the right forum and the next step, in writing where it helps.', disclaimer: 'This page describes the areas of law in which Legal House practises. It is general information, not legal advice or a solicitation of work.' },
-  hi: { areas: 'प्रैक्टिस क्षेत्र', eyebrow: 'प्रैक्टिस क्षेत्र', expertise: 'Area of Expertise', handle: 'हम किन मामलों में कार्य करते हैं', forums: 'न्यायालय और मंच', guides: 'हमारे Blogs से मार्गदर्शन', faq: 'अक्सर पूछे जाने वाले प्रश्न', other: 'अन्य प्रैक्टिस क्षेत्र', area: 'प्रैक्टिस क्षेत्र', areaLink: 'Legal House ऐसे मामलों में कैसे कार्य करता है', begin: 'मामला कैसे शुरू होता है', beginText: 'पहले परामर्श में तथ्यों, आपके पास उपलब्ध कागज़ों और लागू समय-सीमाओं को देखा जाता है। फिर हम सही मंच और अगले कदम पर सलाह देते हैं, जहाँ उपयोगी हो वहाँ लिखित में।', disclaimer: 'यह पृष्ठ उन कानूनी क्षेत्रों का विवरण है जिनमें Legal House प्रैक्टिस करता है। यह सामान्य जानकारी है, कानूनी सलाह या कार्य का आग्रह नहीं।' },
+  en: { onPage: 'On this page', areas: 'Practice areas', eyebrow: 'Practice Area', expertise: 'Area of Expertise', handle: 'What we handle', forums: 'Courts and forums', guides: 'Guides from our Blogs', faq: 'Frequently asked questions', other: 'Other practice areas', area: 'Practice area', areaLink: 'How Legal House handles these matters', begin: 'How a matter begins', beginText: 'A first consultation covers the facts, the papers you have and the time limits that apply. We then advise on the right forum and the next step, in writing where it helps.', disclaimer: 'This page describes the areas of law in which Legal House practises. It is general information, not legal advice or a solicitation of work.' },
+  hi: { onPage: 'इस पृष्ठ पर', areas: 'प्रैक्टिस क्षेत्र', eyebrow: 'प्रैक्टिस क्षेत्र', expertise: 'Area of Expertise', handle: 'हम किन मामलों में कार्य करते हैं', forums: 'न्यायालय और मंच', guides: 'हमारे Blogs से मार्गदर्शन', faq: 'अक्सर पूछे जाने वाले प्रश्न', other: 'अन्य प्रैक्टिस क्षेत्र', area: 'प्रैक्टिस क्षेत्र', areaLink: 'Legal House ऐसे मामलों में कैसे कार्य करता है', begin: 'मामला कैसे शुरू होता है', beginText: 'पहले परामर्श में तथ्यों, आपके पास उपलब्ध कागज़ों और लागू समय-सीमाओं को देखा जाता है। फिर हम सही मंच और अगले कदम पर सलाह देते हैं, जहाँ उपयोगी हो वहाँ लिखित में।', disclaimer: 'यह पृष्ठ उन कानूनी क्षेत्रों का विवरण है जिनमें Legal House प्रैक्टिस करता है। यह सामान्य जानकारी है, कानूनी सलाह या कार्य का आग्रह नहीं।' },
 };
 
 const PHONES = ['+91 93431 38491', '+91 9893555578'];
 const OFFICE_PHONE = '0731 4072188';
 const BOOKING = '9893555578';
+const WHATSAPP = '919893555578';
+const BOOKING_SHOW = '+91 98935 55578';
+// PREVIEW=1 shows where details are still missing (enrolment, bar memberships).
+const PREVIEW = process.env.PREVIEW === '1';
 const EMAIL = 'legalhouselawfirm@gmail.com';
 const SOCIAL = {
   instagram: 'https://www.instagram.com/legalhouselawfirm/',
@@ -127,6 +131,7 @@ const ICON = {
   whatsapp: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98 1-3.63-.24-.37A9.8 9.8 0 0 1 2.2 12C2.2 6.58 6.6 2.2 12.04 2.2c2.63 0 5.1 1.03 6.96 2.89a9.77 9.77 0 0 1 2.88 6.96c0 5.43-4.41 9.75-9.84 9.75zm8.38-18.13A11.8 11.8 0 0 0 12.04 0C5.5 0 .17 5.33.17 11.88c0 2.09.55 4.14 1.59 5.94L.07 24l6.33-1.66a11.86 11.86 0 0 0 5.63 1.43h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.5-8.4z"/></svg>',
   instagram: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
   facebook: '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14 8V6c0-.9.6-1 1-1h3V1h-4c-4 0-5 3-5 5v2H6v4h3v11h5V12h3.5l.5-4z"/></svg>',
+  doc: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>',
   link: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>',
 };
 
@@ -231,7 +236,36 @@ function publisher() {
 }
 
 function personLd(a) {
-  return { '@type': 'Person', '@id': `${SITE}/#${a.id}`, name: a.nameEn, alternateName: a.nameHi, jobTitle: a.jobTitleEn, worksFor: { '@id': `${SITE}/#firm` }, sameAs: a.sameAs || [] };
+  const o = { '@type': 'Person', '@id': `${SITE}/#${a.id}`, name: a.nameEn, alternateName: a.nameHi, jobTitle: a.jobTitleEn, worksFor: { '@id': `${SITE}/#firm` }, sameAs: a.sameAs || [] };
+  if (a.profileEn) o.url = `${SITE}${a.profileEn}`;
+  if (a.photo) o.image = `${SITE}${a.photo}`;
+  if (a.areasEn) o.knowsAbout = a.areasEn;
+  return o;
+}
+
+const authorName = (a, lang) => (lang === 'hi' ? a.nameHi : a.nameEn);
+const authorPhoto = (a, size, cls) => (a.photo ? `<img class="${cls}" src="${a.photo}" alt="${esc(a.nameEn)}" width="${size}" height="${size}" loading="lazy">` : `<span class="${cls} ab-mono" aria-hidden="true">${esc(a.nameEn.replace(/^Adv\.\s*/, '').split(' ').map((w) => w[0]).slice(0, 2).join(''))}</span>`);
+const authorProfile = (a, lang) => (lang === 'hi' ? a.profileHi : a.profileEn);
+
+// The help box: what is urgent in this kind of matter, and how to reach an advocate.
+function helpBox(p, lang, cls = 'help-box') {
+  if (!p.help) return '';
+  const a = A[lang];
+  const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${a.waText} ${p.title}`)}`;
+  return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p><p>${esc(p.help.text)}</p><div class="hb-btns"><a class="btn-gold" href="tel:+${WHATSAPP}">${ICON.phone} ${a.call} ${BOOKING_SHOW}</a><a class="btn-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp} ${a.wa}</a></div></aside>`;
+}
+
+// Author details: enrolment and bar memberships, with placeholders only in a preview build.
+function authorFacts(au, lang) {
+  const a = A[lang];
+  const rows = [];
+  if (au.enrolment) rows.push(`<li><span>${a.enrol}</span> ${esc(au.enrolment)}</li>`);
+  else if (PREVIEW) rows.push(`<li class="tbd"><span>${a.enrol}</span> ${a.enrolTbd}</li>`);
+  const courts = lang === 'hi' ? au.courtsHi : au.courtsEn;
+  if (courts && courts.length) rows.push(`<li><span>${a.courts}</span> ${esc(courts.join(', '))}</li>`);
+  if (au.barMemberships && au.barMemberships.length) rows.push(`<li><span>${a.bars}</span> ${esc(au.barMemberships.join(', '))}</li>`);
+  else if (PREVIEW) rows.push(`<li class="tbd"><span>${a.bars}</span> ${a.barsTbd}</li>`);
+  return rows.length ? `<ul class="ab-facts">${rows.join('')}</ul>` : '';
 }
 
 // A typographic cover in the firm's navy and gold, since posts have no photos yet.
@@ -262,7 +296,7 @@ function buildPost(p) {
   const lang = p.lang || 'hi';
   const a = A[lang];
   const u = U[lang];
-  const body = readFileSync(join(ROOT, 'content/blog', `${p.slug}.html`), 'utf8');
+  const body = readFileSync(join(ROOT, 'content/blog', `${p.slug}.html`), 'utf8').replace(/<div class="keybox">\s*<p>[^<]*<\/p>/, `<div class="keybox"><p class="qa-h">${A[lang].quick}</p>`);
   const author = authors[p.author];
   const minutes = readMinutes(p);
   const headings = [...body.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)];
@@ -309,6 +343,7 @@ function buildPost(p) {
 
   const faqHtml = p.faqs && p.faqs.length ? `<section class="faq" aria-labelledby="faq"><h2 id="faq">${a.faq}</h2>${p.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : '';
   const srcHtml = p.sources && p.sources.length ? `<section class="sources" aria-labelledby="sources"><h2 id="sources">${a.sources}</h2><ol>${p.sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.label)}</a>` : esc(s.label)}</li>`).join('')}</ol></section>` : '';
+  const judgHtml = p.judgments && p.judgments.length ? p.judgments.map((j) => `<a class="judgment" href="${esc(j.url)}" rel="noopener" target="_blank"><span class="jd-icon">${ICON.doc}</span><span><span class="jd-k">${a.judgment}</span><span class="jd-t">${esc(j.label)}</span><span class="jd-o">${a.judgmentOpen} ${ICON.arrow}</span></span></a>`).join('') : '';
   const shareText = encodeURIComponent(`${p.title} ${url(p)}`);
   const share = `<div class="share" lang="${lang}"><p class="side-h">${u.share}</p><div class="share-row">
     <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url(p))}" rel="noopener" target="_blank" aria-label="Share on LinkedIn">${ICON.linkedin}<span class="lbl">LinkedIn</span></a>
@@ -324,25 +359,27 @@ ${header(lang, hrefs)}
 <main id="main">
   <div class="post-hero"><div class="wrap">
     <div class="hero-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><a href="${LISTING[lang]}">${u.blog}</a><span>›</span><span aria-current="page">${esc(cat[lang])}</span></nav>${alt ? langSwitch(lang, hrefs, 'hero') : ''}</div>
-    <div class="post-tags">${pa ? `<a class="pill" href="${practicePath(pa, lang)}">${esc(cat[lang])}</a>` : `<span class="pill">${esc(cat[lang])}</span>`}<span>${minutes} ${u.min}</span><span>${u.updated} ${fmtDate(p.updated || p.published, lang)}</span></div>
+    <div class="post-tags">${pa ? `<a class="pill" href="${practicePath(pa, lang)}">${esc(cat[lang])}</a>` : `<span class="pill">${esc(cat[lang])}</span>`}<span>${minutes} ${u.min}</span></div>
     <h1>${esc(p.title)}</h1>
   </div></div>
   <div class="wrap post-layout">
     <article>
       <header class="post-head">
         <p class="dek">${esc(p.description)}</p>
-        <p class="meta">${a.by} <strong>${esc(lang === 'hi' ? author.nameHi : author.nameEn)}</strong>, ${esc(lang === 'hi' ? author.jobTitleHi : author.jobTitleEn)}${alt ? ` · <a href="/blog/${alt.slug}/" hreflang="${alt.lang}" lang="en">Read in ${LANG_NAME[alt.lang]}</a>` : ''}</p>
+        <div class="byline">${authorPhoto(author, 44, 'bl-photo')}<div><p class="bl-name">${a.by} ${authorProfile(author, lang) ? `<a href="${authorProfile(author, lang)}" rel="author">${esc(authorName(author, lang))}</a>` : `<strong>${esc(authorName(author, lang))}</strong>`}</p><p class="bl-dates">${a.published} <time datetime="${p.published}">${fmtDate(p.published, lang)}</time>${p.updated && p.updated !== p.published ? ` · ${a.updated} <time datetime="${p.updated}">${fmtDate(p.updated, lang)}</time>` : ` · ${a.updated} <time datetime="${p.published}">${fmtDate(p.published, lang)}</time>`}${alt ? ` · <a href="/blog/${alt.slug}/" hreflang="${alt.lang}" lang="en">Read in ${LANG_NAME[alt.lang]}</a>` : ''}</p></div></div>
       </header>
       ${toc ? `<nav class="toc toc-inline" aria-label="${u.inArticle}"><p>${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       <div class="prose">
 ${body}
       </div>
+      ${judgHtml}
+      ${helpBox(p, lang)}
       ${faqHtml}
       ${srcHtml}
       ${pa ? `<a class="practice-link" href="${practicePath(pa, lang)}"><span class="pl-k">${P[lang].area}</span><span class="pl-t">${esc(pa[lang].title)}</span><span class="pl-d">${P[lang].areaLink} ${ICON.arrow}</span></a>` : ''}
       <section class="author-box">
-        <span class="ab-mono" aria-hidden="true">${esc((author.nameEn || 'LH').split(' ').map((w) => w[0]).slice(0, 2).join(''))}</span>
-        <div><p class="ab-name">${esc(lang === 'hi' ? author.nameHi : author.nameEn)}</p><p>${esc(lang === 'hi' ? author.bioHi : author.bioEn)}</p></div>
+        ${authorPhoto(author, 96, 'ab-photo')}
+        <div><p class="ab-name">${authorProfile(author, lang) ? `<a href="${authorProfile(author, lang)}">${esc(authorName(author, lang))}</a>` : esc(authorName(author, lang))}</p><p class="ab-title">${esc(lang === 'hi' ? author.jobTitleHi : author.jobTitleEn)} · Legal House</p>${authorFacts(author, lang)}<p>${esc(lang === 'hi' ? author.bioHi : author.bioEn)}</p>${authorProfile(author, lang) ? `<a class="ab-more" href="${authorProfile(author, lang)}">${a.profile} ${ICON.arrow}</a>` : ''}</div>
       </section>
       <p class="disclaimer">${a.disclaimer}</p>
       <div class="share-end">${share}</div>
@@ -351,7 +388,7 @@ ${body}
     <aside class="side">
       ${toc ? `<nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       ${share}
-      <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>
+      ${p.help ? helpBox(p, lang, 'side-card help-side') : `<div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>`}
     </aside>
   </div>
   ${relHtml}
@@ -464,7 +501,7 @@ ${header(lang, hrefs, 'practice')}
   <div class="wrap post-layout">
     <article>
       <header class="post-head"><p class="dek">${esc(d.description)}</p></header>
-      <nav class="toc toc-inline" aria-label="${u.inArticle}"><p>${u.inArticle}</p><ol>${toc}</ol></nav>
+      <nav class="toc toc-inline" aria-label="${pl.onPage}"><p>${pl.onPage}</p><ol>${toc}</ol></nav>
       <div class="prose">
         ${d.intro.map((t) => `<p>${esc(t)}</p>`).join('\n        ')}
         <h2 id="handle">${pl.handle}</h2>
@@ -480,8 +517,80 @@ ${header(lang, hrefs, 'practice')}
       <p class="disclaimer">${pl.disclaimer}</p>
     </article>
     <aside class="side">
-      <nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>
+      <nav class="toc" aria-label="${pl.onPage}"><p class="side-h">${pl.onPage}</p><ol>${toc}</ol></nav>
       <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${others.map((a) => `<a class="side-link" href="${practicePath(a, lang)}">${esc(a[lang].title)} ${ICON.arrow}</a>`).join('')}<a class="side-link" href="${LISTING[lang]}">${u.blog} ${ICON.arrow}</a><a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>
+    </aside>
+  </div>
+</main>
+${footer()}
+${SCRIPT}
+</body>
+</html>
+`;
+}
+
+// Author profile page: who writes the articles, with the details readers and
+// search engines look for (photo, enrolment, courts, practice) and the articles.
+const AU = {
+  en: { about: 'About', crumb: 'Our Team', eyebrow: 'Author', practice: 'Practice', courts: 'Courts', offices: 'Offices', officesText: 'Indore and New Delhi; matters across India', articles: 'Articles by', follow: 'Profiles', disclaimer: 'This page gives information about an advocate of Legal House. It is not an advertisement or a solicitation of work.' },
+  hi: { about: 'परिचय', crumb: 'Our Team', eyebrow: 'लेखक', practice: 'प्रैक्टिस', courts: 'न्यायालय', offices: 'कार्यालय', officesText: 'इंदौर और नई दिल्ली; पूरे भारत के मामले', articles: 'लेख:', follow: 'प्रोफ़ाइल', disclaimer: 'यह पृष्ठ Legal House के एक अधिवक्ता की जानकारी देता है। यह विज्ञापन या कार्य का आग्रह नहीं है।' },
+};
+function buildAuthor(au, lang) {
+  const t = AU[lang];
+  const a = A[lang];
+  const u = U[lang];
+  const hrefs = { en: au.profileEn, hi: au.profileHi };
+  const canonical = `${SITE}${hrefs[lang]}`;
+  const name = authorName(au, lang);
+  const mine = posts.filter((p) => p.author === au.id && (p.lang || 'hi') === lang);
+  const ld = [
+    jsonLd({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: canonical, inLanguage: lang, mainEntity: personLd(au) }),
+    jsonLd({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: u.home, item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name: t.crumb, item: `${SITE}/#team` },
+      { '@type': 'ListItem', position: 3, name, item: canonical },
+    ] }),
+  ];
+  const extra = [
+    `<link rel="alternate" hreflang="en" href="${SITE}${hrefs.en}">`,
+    `<link rel="alternate" hreflang="hi" href="${SITE}${hrefs.hi}">`,
+    `<link rel="alternate" hreflang="x-default" href="${SITE}${hrefs.en}">`,
+    ...ld,
+  ].join('\n');
+  const bare = name.replace(/^(Adv\.|अधिवक्ता)\s*/, '');
+  const title = lang === 'hi' ? `${bare}, ${au.jobTitleHi}` : `${bare}, ${au.jobTitleEn}`;
+  const bio = lang === 'hi' ? au.aboutHi : au.aboutEn;
+  const areas = lang === 'hi' ? au.areasHi : au.areasEn;
+  const courts = lang === 'hi' ? au.courtsHi : au.courtsEn;
+  const facts = [
+    au.enrolment ? [a.enrol, esc(au.enrolment)] : PREVIEW ? [a.enrol, `<span class="tbd">${a.enrolTbd}</span>`] : null,
+    [t.courts, esc(courts.join(', '))],
+    [t.practice, esc(areas.join(', '))],
+    [t.offices, t.officesText],
+    au.barMemberships && au.barMemberships.length ? [a.bars, esc(au.barMemberships.join(', '))] : PREVIEW ? [a.bars, `<span class="tbd">${a.barsTbd}</span>`] : null,
+  ].filter(Boolean);
+  const links = (au.sameAs || []).map((h) => `<a href="${h}" rel="noopener me" target="_blank">${h.includes('linkedin') ? `${ICON.linkedin} LinkedIn` : h.includes('instagram') ? `${ICON.instagram} Instagram` : h}</a>`).join('');
+  return `${head({ lang, title: `${title} | Legal House`, description: bio[0], canonical, type: 'profile', extra })}
+<body class="is-post is-author">
+${header(lang, hrefs, 'about')}
+<main id="main">
+  <div class="post-hero"><div class="wrap">
+    <div class="hero-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><a href="/#team">${t.crumb}</a><span>›</span><span aria-current="page">${esc(name)}</span></nav>${langSwitch(lang, hrefs, 'hero')}</div>
+    <div class="au-hero">${authorPhoto(au, 140, 'au-photo')}<div><p class="eyebrow">${t.eyebrow}</p><h1>${esc(name)}</h1><p class="au-title">${esc(lang === 'hi' ? au.jobTitleHi : au.jobTitleEn)} · Legal House</p></div></div>
+  </div></div>
+  <div class="wrap post-layout">
+    <article>
+      <dl class="au-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+      <div class="prose">
+        <h2 id="about">${t.about}</h2>
+        ${bio.map((x) => `<p>${esc(x)}</p>`).join('\n        ')}
+      </div>
+      ${links ? `<div class="au-links"><p class="side-h">${t.follow}</p>${links}</div>` : ''}
+      ${mine.length ? `<section class="guides" aria-labelledby="articles"><h2 id="articles">${lang === 'hi' ? `${esc(name)} के ${t.articles.replace(':', '')}` : `${t.articles} ${esc(name)}`}</h2><div class="cards">${mine.map((g) => card(g, lang)).join('')}</div></section>` : ''}
+      <p class="disclaimer">${t.disclaimer}</p>
+    </article>
+    <aside class="side">
+      <div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${practiceAreas.map((x) => `<a class="side-link" href="${practicePath(x, lang)}">${esc(x[lang].title)} ${ICON.arrow}</a>`).join('')}<a class="side-link" href="${LISTING[lang]}">${u.blog} ${ICON.arrow}</a></div>
     </aside>
   </div>
 </main>
@@ -509,6 +618,7 @@ function buildSitemap() {
     { loc: `${SITE}/`, lastmod: today },
     ...['en', 'hi'].map((l) => ({ loc: `${SITE}${LISTING[l]}`, lastmod: latest, alts: [['en', `${SITE}${LISTING.en}`], ['hi', `${SITE}${LISTING.hi}`], ['x-default', `${SITE}${LISTING.en}`]] })),
     ...practiceAreas.flatMap((a) => ['en', 'hi'].map((l) => ({ loc: `${SITE}${practicePath(a, l)}`, lastmod: latest, alts: [['en', `${SITE}${practicePath(a, 'en')}`], ['hi', `${SITE}${practicePath(a, 'hi')}`], ['x-default', `${SITE}${practicePath(a, 'en')}`]] }))),
+    ...Object.values(authors).filter((au) => au.profileEn && au.profileHi).flatMap((au) => ['en', 'hi'].map((l) => ({ loc: `${SITE}${l === 'en' ? au.profileEn : au.profileHi}`, lastmod: latest, alts: [['en', `${SITE}${au.profileEn}`], ['hi', `${SITE}${au.profileHi}`], ['x-default', `${SITE}${au.profileEn}`]] }))),
     ...posts.map((p) => {
       const alt = altOf(p);
       const en = p.lang === 'en' ? p : alt;
@@ -537,6 +647,14 @@ for (const a of practiceAreas) {
     const dir = join(ROOT, practicePath(a, l));
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, 'index.html'), buildPractice(a, l));
+  }
+}
+for (const au of Object.values(authors)) {
+  if (!au.profileEn || !au.profileHi) continue;
+  for (const l of ['en', 'hi']) {
+    const dir = join(ROOT, l === 'en' ? au.profileEn : au.profileHi);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, 'index.html'), buildAuthor(au, l));
   }
 }
 writeFileSync(join(ROOT, 'sitemap.xml'), buildSitemap());
