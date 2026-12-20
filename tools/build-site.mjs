@@ -155,4 +155,32 @@ const walk = (dir) => {
 };
 walk(OUT);
 console.log(`Analytics added to ${tagged} page(s).`);
+
+// 6. IndexNow: on live deploys, tell Bing (also Yandex, Seznam, Naver) about pages
+//    added or changed in the last two days, so new blogs are crawled within minutes.
+const INDEXNOW_KEY = '535f57cc96623cf8ccfdd36d19e639eb';
+writeFileSync(join(OUT, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY);
+if (process.env.VERCEL_ENV === 'production') {
+  try {
+    const sitemap = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
+    const cutoff = Date.now() - 2 * 86400000;
+    const urls = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+      .map((m) => ({ loc: (m[1].match(/<loc>([^<]+)/) || [])[1], lastmod: (m[1].match(/<lastmod>([^<]+)/) || [])[1] }))
+      .filter((u) => u.loc && (!u.lastmod || Date.parse(u.lastmod) >= cutoff))
+      .map((u) => u.loc.trim());
+    if (urls.length) {
+      const res = await fetch('https://api.indexnow.org/indexnow', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify({ host: 'legalhouselawfirm.com', key: INDEXNOW_KEY, keyLocation: `https://legalhouselawfirm.com/${INDEXNOW_KEY}.txt`, urlList: urls.slice(0, 10000) }),
+        signal: AbortSignal.timeout(8000),
+      });
+      console.log(`IndexNow: notified ${urls.length} URL(s), response ${res.status}.`);
+    } else {
+      console.log('IndexNow: no recently changed URLs to notify.');
+    }
+  } catch (err) {
+    console.warn(`IndexNow ping skipped (site unaffected): ${err.message}`);
+  }
+}
 console.log(`Compiled ${compiled.length} script(s); production React in place; output in ${relative(ROOT, OUT)}/.`);
