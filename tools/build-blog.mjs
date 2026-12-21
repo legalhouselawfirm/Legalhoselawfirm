@@ -47,8 +47,8 @@ const readMinutes = (p) => Math.max(3, Math.round(stripTags(readFileSync(join(RO
 
 // Article-language labels: these sit inside the article, so they follow its language.
 const A = {
-  hi: { faq: 'अक्सर पूछे जाने वाले प्रश्न', sources: 'स्रोत और संदर्भ', by: 'लेखक', quick: 'संक्षिप्त उत्तर', published: 'प्रकाशित', updated: 'अद्यतन', profile: 'पूरी प्रोफ़ाइल देखें', enrol: 'नामांकन', enrolTbd: 'नामांकन संख्या यहाँ जोड़ी जाएगी', bars: 'बार सदस्यता', barsTbd: 'बार सदस्यता यहाँ जोड़ी जाएगी', courts: 'न्यायालय', judgment: 'निर्णय पढ़ें', judgmentOpen: 'निर्णय खोलें (PDF)', call: 'कॉल करें', wa: 'WhatsApp पर संदेश', waText: 'नमस्ते Legal House, मैंने आपका यह लेख पढ़ा है और अपने मामले पर बात करनी है:', disclaimer: 'यह लेख केवल सामान्य कानूनी जानकारी के लिए है। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें। कानून और नियम बदलते रहते हैं; ऊपर दी गई तिथि तक की स्थिति के अनुसार लिखा गया है।' },
-  en: { faq: 'Frequently asked questions', sources: 'Sources and references', by: 'By', quick: 'Quick answer', published: 'Published', updated: 'Updated', profile: 'View full profile', enrol: 'Enrolment', enrolTbd: 'Enrolment number to be added', bars: 'Bar memberships', barsTbd: 'Bar memberships to be added', courts: 'Courts', judgment: 'Read the judgment', judgmentOpen: 'Open the judgment (PDF)', call: 'Call', wa: 'Message on WhatsApp', waText: 'Hello Legal House, I read your article and would like to discuss my matter:', disclaimer: 'This article is general legal information only. It is not legal advice and does not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter. Laws and rules change; this reflects the position as of the date shown above.' },
+  hi: { faq: 'अक्सर पूछे जाने वाले प्रश्न', sources: 'स्रोत और संदर्भ', by: 'लेखक', quick: 'संक्षिप्त उत्तर', published: 'प्रकाशित', updated: 'अद्यतन', profile: 'पूरी प्रोफ़ाइल देखें', bars: 'बार सदस्यता', barsTbd: 'बार सदस्यता यहाँ जोड़ी जाएगी', courts: 'न्यायालय', judgment: 'निर्णय पढ़ें', judgmentOpen: 'निर्णय खोलें (PDF)', call: 'कॉल करें', wa: 'WhatsApp पर संदेश', waText: 'नमस्ते Legal House, मैंने आपका यह लेख पढ़ा है और अपने मामले पर बात करनी है:', disclaimer: 'यह लेख केवल सामान्य कानूनी जानकारी के लिए है। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें। कानून और नियम बदलते रहते हैं; ऊपर दी गई तिथि तक की स्थिति के अनुसार लिखा गया है।' },
+  en: { faq: 'Frequently asked questions', sources: 'Sources and references', by: 'By', quick: 'Quick answer', published: 'Published', updated: 'Updated', profile: 'View full profile', bars: 'Bar memberships', barsTbd: 'Bar memberships to be added', courts: 'Courts', judgment: 'Read the judgment', judgmentOpen: 'Open the judgment (PDF)', call: 'Call', wa: 'Message on WhatsApp', waText: 'Hello Legal House, I read your article and would like to discuss my matter:', disclaimer: 'This article is general legal information only. It is not legal advice and does not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter. Laws and rules change; this reflects the position as of the date shown above.' },
 };
 
 // Blog labels, in the page's language.
@@ -94,7 +94,7 @@ const OFFICE_PHONE = '0731 4072188';
 const BOOKING = '9893555578';
 const WHATSAPP = '919893555578';
 const BOOKING_SHOW = '+91 98935 55578';
-// PREVIEW=1 shows where details are still missing (enrolment, bar memberships).
+// PREVIEW=1 shows where details are still missing (bar memberships).
 const PREVIEW = process.env.PREVIEW === '1';
 const EMAIL = 'legalhouselawfirm@gmail.com';
 const SOCIAL = {
@@ -255,12 +255,10 @@ function helpBox(p, lang, cls = 'help-box') {
   return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p><p>${esc(p.help.text)}</p><div class="hb-btns"><a class="btn-gold" href="tel:+${WHATSAPP}">${ICON.phone} ${a.call} ${BOOKING_SHOW}</a><a class="btn-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp} ${a.wa}</a></div></aside>`;
 }
 
-// Author details: enrolment and bar memberships, with placeholders only in a preview build.
+// Author details: bar memberships, with a placeholder only in a preview build. The enrolment number is not shown (Jerry, 21 Dec 2026).
 function authorFacts(au, lang) {
   const a = A[lang];
   const rows = [];
-  if (au.enrolment) rows.push(`<li><span>${a.enrol}</span> ${esc(au.enrolment)}</li>`);
-  else if (PREVIEW) rows.push(`<li class="tbd"><span>${a.enrol}</span> ${a.enrolTbd}</li>`);
   const courts = lang === 'hi' ? au.courtsHi : au.courtsEn;
   if (courts && courts.length) rows.push(`<li><span>${a.courts}</span> ${esc(courts.join(', '))}</li>`);
   if (au.barMemberships && au.barMemberships.length) rows.push(`<li><span>${a.bars}</span> ${esc(au.barMemberships.join(', '))}</li>`);
@@ -530,7 +528,7 @@ ${SCRIPT}
 }
 
 // Author profile page: who writes the articles, with the details readers and
-// search engines look for (photo, enrolment, courts, practice) and the articles.
+// search engines look for (photo, courts, practice) and the articles.
 const AU = {
   en: { about: 'About', crumb: 'Our Team', eyebrow: 'Author', practice: 'Practice', courts: 'Courts', offices: 'Offices', officesText: 'Indore and New Delhi; matters across India', articles: 'Articles by', follow: 'Profiles', disclaimer: 'This page gives information about an advocate of Legal House. It is not an advertisement or a solicitation of work.' },
   hi: { about: 'परिचय', crumb: 'Our Team', eyebrow: 'लेखक', practice: 'प्रैक्टिस', courts: 'न्यायालय', offices: 'कार्यालय', officesText: 'इंदौर और नई दिल्ली; पूरे भारत के मामले', articles: 'लेख:', follow: 'प्रोफ़ाइल', disclaimer: 'यह पृष्ठ Legal House के एक अधिवक्ता की जानकारी देता है। यह विज्ञापन या कार्य का आग्रह नहीं है।' },
@@ -563,7 +561,6 @@ function buildAuthor(au, lang) {
   const areas = lang === 'hi' ? au.areasHi : au.areasEn;
   const courts = lang === 'hi' ? au.courtsHi : au.courtsEn;
   const facts = [
-    au.enrolment ? [a.enrol, esc(au.enrolment)] : PREVIEW ? [a.enrol, `<span class="tbd">${a.enrolTbd}</span>`] : null,
     [t.courts, esc(courts.join(', '))],
     [t.practice, esc(areas.join(', '))],
     [t.offices, t.officesText],
