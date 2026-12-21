@@ -1,5 +1,327 @@
 [
   {
+    "slug": "farji-registry-radd-kaise-karaye-dhara-31",
+    "lang": "hi",
+    "alternate": "fake-registry-land-cancel-sale-deed-section-31",
+    "help": {
+      "title": "क्या आपकी जमीन फर्जी रजिस्ट्री से बेची गई है?",
+      "text": "जानकारी मिलने के 3 साल के भीतर रद्दीकरण का वाद करें, और जमीन आगे बिकने से पहले निषेधाज्ञा लें। जल्द किसी अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "सत्य पाल आनंद बनाम मध्य प्रदेश राज्य, (2016) 10 SCC 767 (सर्वोच्च न्यायालय, 26 अक्टूबर 2016)",
+        "url": "https://api.sci.gov.in/jonew/judis/44270.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "title": "किसी ने आपकी जमीन की फर्जी रजिस्ट्री करा दी? रजिस्ट्री रद्द कैसे कराएँ?",
+    "seoTitle": "जमीन की फर्जी रजिस्ट्री? रजिस्ट्री रद्द कैसे कराएँ: धारा 31, विशिष्ट अनुतोष अधिनियम",
+    "short": "फर्जी रजिस्ट्री रद्द कैसे कराएँ",
+    "coverHi": "फर्जी रजिस्ट्री",
+    "coverEn": "Fake Registry",
+    "titleEn": "Someone sold your land with a fake registry? How do you get the sale deed cancelled?",
+    "summaryEn": "Your land sold by someone else on forged papers? The registrar can't cancel the deed. Civil suit for cancellation or declaration, the 3-year limit, objecting to mutation, and a forgery FIR under the BNS.",
+    "description": "आपकी जमीन किसी और ने फर्जी दस्तावेज से बेच दी? रजिस्ट्रार रजिस्ट्री रद्द नहीं कर सकता; सिविल कोर्ट में रद्दीकरण या घोषणा का वाद, 3 साल की समय-सीमा, नामांतरण पर आपत्ति और BNS में जालसाजी की FIR।",
+    "keywords": [
+      "फर्जी रजिस्ट्री कैसे रद्द करें",
+      "जमीन की फर्जी रजिस्ट्री",
+      "रजिस्ट्री निरस्त करने का वाद",
+      "धारा 31 विशिष्ट अनुतोष अधिनियम",
+      "fake registry of land",
+      "forged sale deed cancellation"
+    ],
+    "about": [
+      "Cancellation of a forged sale deed",
+      "Specific Relief Act, 1963",
+      "Section 31 Specific Relief Act"
+    ],
+    "faqs": [
+      {
+        "q": "फर्जी रजिस्ट्री से खरीदने वाले को क्या हक मिलता है?",
+        "a": "जिसके पास स्वामित्व नहीं था, वह बेहतर हक नहीं दे सकता। फर्जी दस्तावेज से खरीदार को असली मालिक के विरुद्ध स्वामित्व नहीं मिलता; उसका उपाय बेचने वाले के विरुद्ध है।"
+      },
+      {
+        "q": "क्या केवल FIR से रजिस्ट्री रद्द हो जाएगी?",
+        "a": "नहीं। आपराधिक केस दोषी को सजा देता है; विक्रय पत्र रद्द करने का आदेश सिविल कोर्ट देता है।"
+      },
+      {
+        "q": "कोर्ट फीस कितनी लगेगी?",
+        "a": "यह राज्य के कोर्ट फीस कानून और वाद के प्रकार पर निर्भर है; रद्दीकरण में अक्सर संपत्ति के मूल्य पर आधारित होती है।"
+      },
+      {
+        "q": "3 साल बीत गए तो क्या करें?",
+        "a": "देखें कि जानकारी वास्तव में कब मिली और क्या स्वामित्व के आधार पर कब्जे का वाद बनता है। हर मामले के तथ्य अलग होते हैं।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "विशिष्ट अनुतोष अधिनियम, 1963: धारा 31, 34",
+        "url": "https://indiacode.nic.in/handle/123456789/1583"
+      },
+      {
+        "label": "परिसीमा अधिनियम, 1963: अनुच्छेद 58, 59, 65",
+        "url": "https://indiacode.nic.in/handle/123456789/1565"
+      },
+      {
+        "label": "पंजीयन अधिनियम, 1908",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2190"
+      },
+      {
+        "label": "भारतीय न्याय संहिता, 2023: धारा 318, 319, 336, 338, 340",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+      },
+      {
+        "label": "सिविल प्रक्रिया संहिता, 1908: आदेश 39",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2191"
+      },
+      {
+        "label": "सत्य पाल आनंद बनाम मध्य प्रदेश राज्य, (2016) 10 SCC 767",
+        "url": "https://api.sci.gov.in/jonew/judis/44270.pdf"
+      },
+      {
+        "label": "सुहृद सिंह बनाम रणधीर सिंह, (2010) 12 SCC 112",
+        "url": "https://indiankanoon.org/doc/1188410/"
+      }
+    ]
+  },
+  {
+    "slug": "fake-registry-land-cancel-sale-deed-section-31",
+    "lang": "en",
+    "alternate": "farji-registry-radd-kaise-karaye-dhara-31",
+    "help": {
+      "title": "Has your land been sold on a fake registry?",
+      "text": "File for cancellation within 3 years of learning of the fraud, and seek an injunction before the land is resold. Speak with an advocate soon."
+    },
+    "judgments": [
+      {
+        "label": "Satya Pal Anand v. State of Madhya Pradesh, (2016) 10 SCC 767 (Supreme Court, 26 October 2016)",
+        "url": "https://api.sci.gov.in/jonew/judis/44270.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "anirudh-patwa",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "title": "Someone sold your land with a fake registry? How do you get the sale deed cancelled?",
+    "seoTitle": "Fake registry of your land? How to cancel a forged sale deed (Section 31, Specific Relief Act)",
+    "short": "Cancelling a fake registry",
+    "coverHi": "Fake Registry",
+    "description": "Your land sold by someone else on forged papers? The registrar can't cancel the deed. Civil suit for cancellation or declaration, the 3-year limit, objecting to mutation, and a forgery FIR under the BNS.",
+    "keywords": [
+      "fake registry of land",
+      "forged sale deed cancellation",
+      "how to cancel sale deed India",
+      "someone sold my land without permission",
+      "section 31 specific relief act",
+      "Satya Pal Anand judgment"
+    ],
+    "about": [
+      "Cancellation of a forged sale deed",
+      "Specific Relief Act, 1963",
+      "Section 31 Specific Relief Act"
+    ],
+    "faqs": [
+      {
+        "q": "Does the buyer under a fake registry get any right?",
+        "a": "A person without title can't pass a better title. A buyer under a forged deed gets no title against the true owner; their remedy lies against the seller."
+      },
+      {
+        "q": "Will an FIR alone cancel the registry?",
+        "a": "No. The criminal case punishes the wrongdoer; only the civil court orders the deed cancelled."
+      },
+      {
+        "q": "How much court fee is payable?",
+        "a": "It depends on the State's court-fee law and the type of suit; for cancellation it is often based on the property's value."
+      },
+      {
+        "q": "What if 3 years have passed?",
+        "a": "Check when you actually learnt of the fraud and whether a suit on title for possession lies. Each case turns on its facts."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Specific Relief Act, 1963: Sections 31, 34",
+        "url": "https://indiacode.nic.in/handle/123456789/1583"
+      },
+      {
+        "label": "Limitation Act, 1963: Articles 58, 59, 65",
+        "url": "https://indiacode.nic.in/handle/123456789/1565"
+      },
+      {
+        "label": "Registration Act, 1908",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2190"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Sections 318, 319, 336, 338, 340",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+      },
+      {
+        "label": "Code of Civil Procedure, 1908: Order XXXIX",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2191"
+      },
+      {
+        "label": "Satya Pal Anand v. State of Madhya Pradesh, (2016) 10 SCC 767",
+        "url": "https://api.sci.gov.in/jonew/judis/44270.pdf"
+      },
+      {
+        "label": "Suhrid Singh v. Randhir Singh, (2010) 12 SCC 112",
+        "url": "https://indiankanoon.org/doc/1188410/"
+      }
+    ]
+  },
+  {
+    "slug": "police-fir-nahi-likh-rahi-dhara-173-bnss",
+    "lang": "hi",
+    "alternate": "police-refusing-fir-section-173-bnss",
+    "help": {
+      "title": "क्या पुलिस आपकी FIR दर्ज नहीं कर रही?",
+      "text": "जितनी देर से FIR होगी, देरी पर उतने ही सवाल उठेंगे। SP को शिकायत भेजने के बाद लगभग दो हफ्ते कार्रवाई न दिखे तो मजिस्ट्रेट के पास जाने पर विचार करें।"
+    },
+    "judgments": [
+      {
+        "label": "ललिता कुमारी बनाम उत्तर प्रदेश सरकार, (2014) 2 SCC 1 (संविधान पीठ, 12 नवंबर 2013)",
+        "url": "https://indiankanoon.org/doc/10239019/"
+      }
+    ],
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "title": "पुलिस FIR नहीं लिख रही? थाने से मजिस्ट्रेट तक आपके 4 रास्ते क्या हैं?",
+    "seoTitle": "पुलिस FIR नहीं लिख रही? FIR दर्ज कराने के 4 रास्ते: धारा 173 BNSS",
+    "short": "पुलिस FIR न लिखे तो क्या करें",
+    "coverHi": "FIR दर्ज कराएँ",
+    "coverEn": "Refused FIR",
+    "titleEn": "Police refusing to register your FIR? What are your 4 routes from the station to the Magistrate?",
+    "summaryEn": "What to do when the police won't register your FIR: Zero FIR, e-FIR, complaint to the SP under Section 173(4), application to the Magistrate under Section 175(3), and the Lalita Kumari ruling, in plain words.",
+    "description": "थाना FIR दर्ज करने से मना करे तो क्या करें? जीरो FIR, ई-FIR, SP को शिकायत (धारा 173(4)), मजिस्ट्रेट को आवेदन (धारा 175(3)) और ललिता कुमारी निर्णय, आसान भाषा में।",
+    "keywords": [
+      "पुलिस FIR नहीं लिख रही क्या करें",
+      "FIR दर्ज न हो तो क्या करें",
+      "जीरो FIR",
+      "धारा 173 BNSS",
+      "175(3) BNSS",
+      "police not registering FIR"
+    ],
+    "about": [
+      "Registration of an FIR",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "Section 173 BNSS"
+    ],
+    "faqs": [
+      {
+        "q": "क्या FIR ऑनलाइन दर्ज हो सकती है?",
+        "a": "हाँ, ई-FIR दी जा सकती है, पर 3 दिन के भीतर हस्ताक्षर करने पर ही वह रिकॉर्ड पर ली जाती है। कई राज्यों में चोरी जैसे मामलों के लिए अलग पोर्टल भी हैं।"
+      },
+      {
+        "q": "क्या पुलिस समझौते का दबाव डाल सकती है?",
+        "a": "संज्ञेय अपराध की सूचना पर पुलिस का काम FIR दर्ज करना है। समझौता करना या न करना आपका निर्णय है।"
+      },
+      {
+        "q": "क्या सीधे हाई कोर्ट जा सकते हैं?",
+        "a": "सामान्यतः हाई कोर्ट पहले SP और मजिस्ट्रेट वाले रास्ते अपनाने को कहता है, क्योंकि कानून में ये उपाय उपलब्ध हैं।"
+      },
+      {
+        "q": "साइबर धोखाधड़ी में क्या करें?",
+        "a": "तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें, ताकि पैसा रोका जा सके; FIR उसके बाद भी होगी।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 173, 175",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
+      },
+      {
+        "label": "भारतीय न्याय संहिता, 2023: धारा 199",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+      },
+      {
+        "label": "ललिता कुमारी बनाम उत्तर प्रदेश सरकार, (2014) 2 SCC 1",
+        "url": "https://indiankanoon.org/doc/10239019/"
+      },
+      {
+        "label": "प्रियंका श्रीवास्तव बनाम उत्तर प्रदेश राज्य, (2015) 6 SCC 287",
+        "url": "https://indiankanoon.org/doc/163299097/"
+      }
+    ]
+  },
+  {
+    "slug": "police-refusing-fir-section-173-bnss",
+    "lang": "en",
+    "alternate": "police-fir-nahi-likh-rahi-dhara-173-bnss",
+    "help": {
+      "title": "Are the police refusing to register your FIR?",
+      "text": "The later the FIR, the more the delay is questioned. If about two weeks pass after your complaint to the SP with no action, consider going to the Magistrate."
+    },
+    "judgments": [
+      {
+        "label": "Lalita Kumari v. Government of U.P., (2014) 2 SCC 1 (Constitution Bench, 12 November 2013)",
+        "url": "https://indiankanoon.org/doc/10239019/"
+      }
+    ],
+    "category": "criminal",
+    "author": "anirudh-patwa",
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "title": "Police refusing to register your FIR? What are your 4 routes from the station to the Magistrate?",
+    "seoTitle": "Police refusing to register your FIR? 4 routes to get it registered (Section 173 BNSS)",
+    "short": "When police refuse an FIR",
+    "coverHi": "Refused FIR",
+    "description": "What to do when the police won't register your FIR: Zero FIR, e-FIR, complaint to the SP under Section 173(4), application to the Magistrate under Section 175(3), and the Lalita Kumari ruling, in plain words.",
+    "keywords": [
+      "police not registering FIR",
+      "how to file FIR if police refuse",
+      "zero FIR",
+      "complaint to SP for FIR",
+      "section 173 BNSS",
+      "section 175(3) BNSS"
+    ],
+    "about": [
+      "Registration of an FIR",
+      "Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "Section 173 BNSS"
+    ],
+    "faqs": [
+      {
+        "q": "Can an FIR be filed online?",
+        "a": "Yes, an e-FIR can be given, but it is taken on record only once you sign it within 3 days. Many States also have separate portals for matters like theft."
+      },
+      {
+        "q": "Can the police push me to compromise?",
+        "a": "On information about a cognizable offence, their job is to register the FIR. Whether to settle is your decision."
+      },
+      {
+        "q": "Can I go straight to the High Court?",
+        "a": "The High Court usually asks you to use the SP and Magistrate routes first, since the law provides them."
+      },
+      {
+        "q": "What about cyber fraud?",
+        "a": "Call the National Cyber Crime Helpline 1930 or complain at cybercrime.gov.in at once, so the money can be frozen; the FIR can follow."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 173, 175",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Section 199",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+      },
+      {
+        "label": "Lalita Kumari v. Government of U.P., (2014) 2 SCC 1",
+        "url": "https://indiankanoon.org/doc/10239019/"
+      },
+      {
+        "label": "Priyanka Srivastava v. State of U.P., (2015) 6 SCC 287",
+        "url": "https://indiankanoon.org/doc/163299097/"
+      }
+    ]
+  },
+  {
     "slug": "beti-ka-haq-pita-ki-sampatti-hindu-uttaradhikar",
     "lang": "hi",
     "alternate": "daughter-right-father-property-hindu-succession-act",
@@ -52,16 +374,20 @@
     ],
     "sources": [
       {
-        "label": "हिंदू उत्तराधिकार अधिनियम, 1956: धारा 4, 6, 8, 30 (हिंदू उत्तराधिकार (संशोधन) अधिनियम, 2005 सहित)"
+        "label": "हिंदू उत्तराधिकार अधिनियम, 1956: धारा 4, 6, 8, 30 (हिंदू उत्तराधिकार (संशोधन) अधिनियम, 2005 सहित)",
+        "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1713"
       },
       {
-        "label": "विनीता शर्मा बनाम राकेश शर्मा, (2020) 9 SCC 1"
+        "label": "विनीता शर्मा बनाम राकेश शर्मा, (2020) 9 SCC 1",
+        "url": "https://indiankanoon.org/doc/67965481/"
       },
       {
-        "label": "बी.एस. ललिता बनाम भुवनेश, 2026 INSC 499"
+        "label": "बी.एस. ललिता बनाम भुवनेश, 2026 INSC 499",
+        "url": "https://api.sci.gov.in/supremecourt/2024/44819/44819_2024_11_1502_71181_Judgement_15-May-2026.pdf"
       },
       {
-        "label": "परिसीमा अधिनियम, 1963: अनुच्छेद 110"
+        "label": "परिसीमा अधिनियम, 1963: अनुच्छेद 110",
+        "url": "https://indiacode.nic.in/handle/123456789/1565"
       },
       {
         "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 109, 110, 178",
@@ -119,16 +445,20 @@
     ],
     "sources": [
       {
-        "label": "Hindu Succession Act, 1956: Sections 4, 6, 8, 30 (as amended by the Hindu Succession (Amendment) Act, 2005)"
+        "label": "Hindu Succession Act, 1956: Sections 4, 6, 8, 30 (as amended by the Hindu Succession (Amendment) Act, 2005)",
+        "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1713"
       },
       {
-        "label": "Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1"
+        "label": "Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1",
+        "url": "https://indiankanoon.org/doc/67965481/"
       },
       {
-        "label": "B.S. Lalitha v. Bhuvanesh, 2026 INSC 499"
+        "label": "B.S. Lalitha v. Bhuvanesh, 2026 INSC 499",
+        "url": "https://api.sci.gov.in/supremecourt/2024/44819/44819_2024_11_1502_71181_Judgement_15-May-2026.pdf"
       },
       {
-        "label": "Limitation Act, 1963: Article 110"
+        "label": "Limitation Act, 1963: Article 110",
+        "url": "https://indiacode.nic.in/handle/123456789/1565"
       },
       {
         "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 109, 110, 178",
@@ -140,8 +470,16 @@
     "slug": "cheque-bounce-case-dhara-138",
     "lang": "hi",
     "alternate": "cheque-bounce-case-section-138-ni-act",
-    "help": {"title": "क्या आपको दिया गया चेक बाउंस हुआ है?", "text": "बैंक के रिटर्न मेमो से 30 दिन के भीतर लीगल नोटिस भेजना ज़रूरी है। यदि यह समय चल रहा है, तो जल्द किसी अधिवक्ता से बात करें।"},
-    "judgments": [{"label": "संजाबिज तारी बनाम किशोर एस. बोरकर, 2025 INSC 1158 (सर्वोच्च न्यायालय, 25 सितंबर 2025)", "url": "https://api.sci.gov.in/supremecourt/2009/31112/31112_2009_12_1501_64549_Judgement_25-Sep-2025.pdf"}],
+    "help": {
+      "title": "क्या आपको दिया गया चेक बाउंस हुआ है?",
+      "text": "बैंक के रिटर्न मेमो से 30 दिन के भीतर लीगल नोटिस भेजना ज़रूरी है। यदि यह समय चल रहा है, तो जल्द किसी अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "संजाबिज तारी बनाम किशोर एस. बोरकर, 2025 INSC 1158 (सर्वोच्च न्यायालय, 25 सितंबर 2025)",
+        "url": "https://api.sci.gov.in/supremecourt/2009/31112/31112_2009_12_1501_64549_Judgement_25-Sep-2025.pdf"
+      }
+    ],
     "category": "criminal",
     "author": "anirudh-patwa",
     "published": "2026-12-20",
@@ -203,7 +541,8 @@
         "url": "https://api.sci.gov.in/supremecourt/2009/31112/31112_2009_12_1501_64549_Judgement_25-Sep-2025.pdf"
       },
       {
-        "label": "सिविल प्रक्रिया संहिता, 1908: आदेश 37"
+        "label": "सिविल प्रक्रिया संहिता, 1908: आदेश 37",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2191"
       }
     ]
   },
@@ -211,8 +550,16 @@
     "slug": "cheque-bounce-case-section-138-ni-act",
     "lang": "en",
     "alternate": "cheque-bounce-case-dhara-138",
-    "help": {"title": "Has a cheque given to you bounced?", "text": "The legal notice must go out within 30 days of the bank's return memo. If that time is running, speak with an advocate soon."},
-    "judgments": [{"label": "Sanjabij Tari v. Kishore S. Borcar, 2025 INSC 1158 (Supreme Court, 25 September 2025)", "url": "https://api.sci.gov.in/supremecourt/2009/31112/31112_2009_12_1501_64549_Judgement_25-Sep-2025.pdf"}],
+    "help": {
+      "title": "Has a cheque given to you bounced?",
+      "text": "The legal notice must go out within 30 days of the bank's return memo. If that time is running, speak with an advocate soon."
+    },
+    "judgments": [
+      {
+        "label": "Sanjabij Tari v. Kishore S. Borcar, 2025 INSC 1158 (Supreme Court, 25 September 2025)",
+        "url": "https://api.sci.gov.in/supremecourt/2009/31112/31112_2009_12_1501_64549_Judgement_25-Sep-2025.pdf"
+      }
+    ],
     "category": "criminal",
     "author": "anirudh-patwa",
     "published": "2026-12-20",
@@ -271,7 +618,8 @@
         "url": "https://api.sci.gov.in/supremecourt/2009/31112/31112_2009_12_1501_64549_Judgement_25-Sep-2025.pdf"
       },
       {
-        "label": "Code of Civil Procedure, 1908: Order XXXVII"
+        "label": "Code of Civil Procedure, 1908: Order XXXVII",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2191"
       }
     ]
   },
@@ -336,13 +684,16 @@
         "url": "https://indiacode.nic.in/handle/123456789/4281"
       },
       {
-        "label": "विशिष्ट अनुतोष अधिनियम, 1963: धारा 5, 6"
+        "label": "विशिष्ट अनुतोष अधिनियम, 1963: धारा 5, 6",
+        "url": "https://indiacode.nic.in/handle/123456789/1583"
       },
       {
-        "label": "भारतीय न्याय संहिता, 2023: धारा 329"
+        "label": "भारतीय न्याय संहिता, 2023: धारा 329",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
       },
       {
-        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 175(3)"
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 175(3)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       }
     ]
   },
@@ -404,13 +755,16 @@
         "url": "https://indiacode.nic.in/handle/123456789/4281"
       },
       {
-        "label": "Specific Relief Act, 1963: Sections 5, 6"
+        "label": "Specific Relief Act, 1963: Sections 5, 6",
+        "url": "https://indiacode.nic.in/handle/123456789/1583"
       },
       {
-        "label": "Bharatiya Nyaya Sanhita, 2023: Section 329"
+        "label": "Bharatiya Nyaya Sanhita, 2023: Section 329",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
       },
       {
-        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Section 175(3)"
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Section 175(3)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       }
     ]
   },
@@ -471,28 +825,36 @@
     ],
     "sources": [
       {
-        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 359, 482, 528"
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 359, 482, 528",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       },
       {
-        "label": "भारत का संविधान: अनुच्छेद 226"
+        "label": "भारत का संविधान: अनुच्छेद 226",
+        "url": "https://www.indiacode.nic.in/handle/123456789/15240"
       },
       {
-        "label": "हरियाणा राज्य बनाम भजन लाल, 1992 Supp (1) SCC 335"
+        "label": "हरियाणा राज्य बनाम भजन लाल, 1992 Supp (1) SCC 335",
+        "url": "https://indiankanoon.org/doc/1033637/"
       },
       {
-        "label": "ज्ञान सिंह बनाम पंजाब राज्य, (2012) 10 SCC 303"
+        "label": "ज्ञान सिंह बनाम पंजाब राज्य, (2012) 10 SCC 303",
+        "url": "https://indiankanoon.org/doc/69949024/"
       },
       {
-        "label": "नरिंदर सिंह बनाम पंजाब राज्य, (2014) 6 SCC 466"
+        "label": "नरिंदर सिंह बनाम पंजाब राज्य, (2014) 6 SCC 466",
+        "url": "https://indiankanoon.org/doc/160278245/"
       },
       {
-        "label": "परबतभाई आहिर बनाम गुजरात राज्य, (2017) 9 SCC 641"
+        "label": "परबतभाई आहिर बनाम गुजरात राज्य, (2017) 9 SCC 641",
+        "url": "https://indiankanoon.org/doc/7293093/"
       },
       {
-        "label": "नीहारिका इन्फ्रास्ट्रक्चर प्रा. लि. बनाम महाराष्ट्र राज्य, (2021) 19 SCC 401"
+        "label": "नीहारिका इन्फ्रास्ट्रक्चर प्रा. लि. बनाम महाराष्ट्र राज्य, (2021) 19 SCC 401",
+        "url": "https://indiankanoon.org/doc/199473647/"
       },
       {
-        "label": "मोहम्मद वाजिद बनाम उत्तर प्रदेश राज्य, 2023 SCC OnLine SC 951"
+        "label": "मोहम्मद वाजिद बनाम उत्तर प्रदेश राज्य, 2023 SCC OnLine SC 951",
+        "url": "https://indiankanoon.org/doc/198999789/"
       }
     ]
   },
@@ -550,28 +912,36 @@
     ],
     "sources": [
       {
-        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 359, 482, 528"
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 359, 482, 528",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       },
       {
-        "label": "Constitution of India: Article 226"
+        "label": "Constitution of India: Article 226",
+        "url": "https://www.indiacode.nic.in/handle/123456789/15240"
       },
       {
-        "label": "State of Haryana v. Bhajan Lal, 1992 Supp (1) SCC 335"
+        "label": "State of Haryana v. Bhajan Lal, 1992 Supp (1) SCC 335",
+        "url": "https://indiankanoon.org/doc/1033637/"
       },
       {
-        "label": "Gian Singh v. State of Punjab, (2012) 10 SCC 303"
+        "label": "Gian Singh v. State of Punjab, (2012) 10 SCC 303",
+        "url": "https://indiankanoon.org/doc/69949024/"
       },
       {
-        "label": "Narinder Singh v. State of Punjab, (2014) 6 SCC 466"
+        "label": "Narinder Singh v. State of Punjab, (2014) 6 SCC 466",
+        "url": "https://indiankanoon.org/doc/160278245/"
       },
       {
-        "label": "Parbatbhai Aahir v. State of Gujarat, (2017) 9 SCC 641"
+        "label": "Parbatbhai Aahir v. State of Gujarat, (2017) 9 SCC 641",
+        "url": "https://indiankanoon.org/doc/7293093/"
       },
       {
-        "label": "Neeharika Infrastructure Pvt. Ltd. v. State of Maharashtra, (2021) 19 SCC 401"
+        "label": "Neeharika Infrastructure Pvt. Ltd. v. State of Maharashtra, (2021) 19 SCC 401",
+        "url": "https://indiankanoon.org/doc/199473647/"
       },
       {
-        "label": "Mohammad Wajid v. State of U.P., 2023 SCC OnLine SC 951"
+        "label": "Mohammad Wajid v. State of U.P., 2023 SCC OnLine SC 951",
+        "url": "https://indiankanoon.org/doc/198999789/"
       }
     ]
   },
@@ -591,23 +961,73 @@
     "titleEn": "Land record still in the old owner's name? How do you get your name entered?",
     "summaryEn": "How land records are updated after a sale deed, inheritance or Will: who must report and when, the time limits for the Tehsildar, Cyber Tehsil, and the 45-day appeal to the SDO.",
     "description": "रजिस्ट्री, विरासत या वसीयत के बाद मध्य प्रदेश में जमीन का नामांतरण कैसे होता है: धारा 109 व 110, नियम 2018, साइबर तहसील, आवश्यक दस्तावेज़, हर चरण की समय-सीमा, आपत्ति और SDO के समक्ष 45 दिन में अपील।",
-    "keywords": ["नामांतरण", "नामांतरण कैसे करें", "नामांतरण प्रक्रिया मध्य प्रदेश", "dakhil kharij", "mutation MP", "धारा 110 भू-राजस्व संहिता", "साइबर तहसील", "वसीयत से नामांतरण", "नामांतरण अपील"],
-    "about": ["Land mutation", "Madhya Pradesh Land Revenue Code, 1959", "Cyber Tehsil Madhya Pradesh"],
+    "keywords": [
+      "नामांतरण",
+      "नामांतरण कैसे करें",
+      "नामांतरण प्रक्रिया मध्य प्रदेश",
+      "dakhil kharij",
+      "mutation MP",
+      "धारा 110 भू-राजस्व संहिता",
+      "साइबर तहसील",
+      "वसीयत से नामांतरण",
+      "नामांतरण अपील"
+    ],
+    "about": [
+      "Land mutation",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Cyber Tehsil Madhya Pradesh"
+    ],
     "faqs": [
-      { "q": "मध्य प्रदेश में नामांतरण कितने दिन में हो जाता है?", "a": "धारा 110 के अनुसार निर्विवाद मामले में आदेश प्रकरण दर्ज होने के 30 दिन में और विवादित मामले में 5 माह में होना चाहिए। पूरी प्रक्रिया निर्विवाद मामले में 2 माह और विवादित मामले में 6 माह में पूरी होनी चाहिए। साइबर तहसील में रजिस्ट्री आधारित निर्विवाद मामले औसतन लगभग 20 दिन में निपटने की जानकारी शासकीय दस्तावेज़ में दी गई है।" },
-      { "q": "क्या रजिस्ट्री के बाद नामांतरण के लिए अलग से आवेदन देना पड़ता है?", "a": "पंजीकृत दस्तावेज़ के मामले में पंजीयन अधिकारी 10 दिन में तहसीलदार को सूचना भेजता है और साइबर तहसील में प्रकरण अपने आप दर्ज होता है। फिर भी धारा 109 के अनुसार 6 माह में सूचना देने का दायित्व अधिकार पाने वाले का है, इसलिए स्थिति की जाँच करते रहें और ज़रूरत हो तो स्वयं सूचना दें।" },
-      { "q": "पिता की मृत्यु के बाद जमीन का नामांतरण कैसे कराएँ?", "a": "मृत्यु प्रमाण-पत्र, सभी वैध वारिसों की सूची, खसरे की प्रति और पहचान पत्र के साथ पटवारी या तहसीलदार को निर्धारित प्रारूप में सूचना दें। तहसीलदार सभी वारिसों को नोटिस और सार्वजनिक इश्तहार जारी कर नामांतरण आदेश करता है। किसी वारिस का नाम न छोड़ें।" },
-      { "q": "क्या वसीयत के आधार पर नामांतरण हो सकता है?", "a": "हाँ। मध्य प्रदेश उच्च न्यायालय की पूर्ण पीठ (फरवरी 2025) के अनुसार निर्विवाद वसीयत पर तहसीलदार वारिसों को नोटिस देकर नामांतरण कर सकता है, और मध्य प्रदेश में प्रोबेट अनिवार्य नहीं है। वसीयत पर विवाद हो तो उसकी वैधता सिविल न्यायालय तय करेगा।" },
-      { "q": "नामांतरण आदेश के खिलाफ अपील कहाँ और कितने दिन में करें?", "a": "तहसीलदार के आदेश के विरुद्ध धारा 44 के अंतर्गत अनुविभागीय अधिकारी (SDO) के समक्ष प्रथम अपील होती है, जो धारा 47 के अनुसार आदेश की तारीख से 45 दिन के भीतर दायर करनी होती है।" },
-      { "q": "क्या नामांतरण होने से जमीन का मालिकाना हक मिल जाता है?", "a": "नामांतरण स्वामित्व का अंतिम प्रमाण नहीं है; स्वामित्व का विवाद सिविल न्यायालय तय करता है। फिर भी मध्य प्रदेश में नामांतरण से जमीन के अंतरण जैसे महत्वपूर्ण अधिकार जुड़े हैं, इसलिए इसे समय पर कराना ज़रूरी है।" }
+      {
+        "q": "मध्य प्रदेश में नामांतरण कितने दिन में हो जाता है?",
+        "a": "धारा 110 के अनुसार निर्विवाद मामले में आदेश प्रकरण दर्ज होने के 30 दिन में और विवादित मामले में 5 माह में होना चाहिए। पूरी प्रक्रिया निर्विवाद मामले में 2 माह और विवादित मामले में 6 माह में पूरी होनी चाहिए। साइबर तहसील में रजिस्ट्री आधारित निर्विवाद मामले औसतन लगभग 20 दिन में निपटने की जानकारी शासकीय दस्तावेज़ में दी गई है।"
+      },
+      {
+        "q": "क्या रजिस्ट्री के बाद नामांतरण के लिए अलग से आवेदन देना पड़ता है?",
+        "a": "पंजीकृत दस्तावेज़ के मामले में पंजीयन अधिकारी 10 दिन में तहसीलदार को सूचना भेजता है और साइबर तहसील में प्रकरण अपने आप दर्ज होता है। फिर भी धारा 109 के अनुसार 6 माह में सूचना देने का दायित्व अधिकार पाने वाले का है, इसलिए स्थिति की जाँच करते रहें और ज़रूरत हो तो स्वयं सूचना दें।"
+      },
+      {
+        "q": "पिता की मृत्यु के बाद जमीन का नामांतरण कैसे कराएँ?",
+        "a": "मृत्यु प्रमाण-पत्र, सभी वैध वारिसों की सूची, खसरे की प्रति और पहचान पत्र के साथ पटवारी या तहसीलदार को निर्धारित प्रारूप में सूचना दें। तहसीलदार सभी वारिसों को नोटिस और सार्वजनिक इश्तहार जारी कर नामांतरण आदेश करता है। किसी वारिस का नाम न छोड़ें।"
+      },
+      {
+        "q": "क्या वसीयत के आधार पर नामांतरण हो सकता है?",
+        "a": "हाँ। मध्य प्रदेश उच्च न्यायालय की पूर्ण पीठ (फरवरी 2025) के अनुसार निर्विवाद वसीयत पर तहसीलदार वारिसों को नोटिस देकर नामांतरण कर सकता है, और मध्य प्रदेश में प्रोबेट अनिवार्य नहीं है। वसीयत पर विवाद हो तो उसकी वैधता सिविल न्यायालय तय करेगा।"
+      },
+      {
+        "q": "नामांतरण आदेश के खिलाफ अपील कहाँ और कितने दिन में करें?",
+        "a": "तहसीलदार के आदेश के विरुद्ध धारा 44 के अंतर्गत अनुविभागीय अधिकारी (SDO) के समक्ष प्रथम अपील होती है, जो धारा 47 के अनुसार आदेश की तारीख से 45 दिन के भीतर दायर करनी होती है।"
+      },
+      {
+        "q": "क्या नामांतरण होने से जमीन का मालिकाना हक मिल जाता है?",
+        "a": "नामांतरण स्वामित्व का अंतिम प्रमाण नहीं है; स्वामित्व का विवाद सिविल न्यायालय तय करता है। फिर भी मध्य प्रदेश में नामांतरण से जमीन के अंतरण जैसे महत्वपूर्ण अधिकार जुड़े हैं, इसलिए इसे समय पर कराना ज़रूरी है।"
+      }
     ],
     "sources": [
-      { "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 109, 110, 44, 47 (India Code)", "url": "https://indiacode.nic.in/handle/123456789/4281" },
-      { "label": "धारा 110, म.प्र. भू-राजस्व संहिता (म.प्र. अधिनियम 23, 2018 द्वारा प्रतिस्थापित)", "url": "https://indiankanoon.org/doc/18902792/" },
-      { "label": "मध्य प्रदेश भू-राजस्व संहिता (भू-अभिलेखों में नामांतरण) नियम, 2018", "url": "https://indiankanoon.org/doc/28459929/" },
-      { "label": "Anand Choudhary v. State of M.P., 2025 SCC OnLine MP 977 (पूर्ण पीठ, 14 फरवरी 2025) पर SCC Online का सारांश", "url": "https://www.scconline.com/blog/post/2025/02/19/tehsildar-cant-decide-mutation-applications-based-on-disputed-testamentary-documents-particularly-a-will-mp-high-court-scc-times/" },
-      { "label": "Jitendra Singh v. State of M.P., (2021) SCC OnLine SC 802, सर्वोच्च न्यायालय" },
-      { "label": "Cyber Tehsil: e-mutation through e-court, DARPG, भारत सरकार", "url": "https://www.darpg.gov.in/static/uploads/2025/10/b9ae17c722b6387a0344d369a8601cc3.pdf" }
+      {
+        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 109, 110, 44, 47 (India Code)",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      },
+      {
+        "label": "धारा 110, म.प्र. भू-राजस्व संहिता (म.प्र. अधिनियम 23, 2018 द्वारा प्रतिस्थापित)",
+        "url": "https://indiankanoon.org/doc/18902792/"
+      },
+      {
+        "label": "मध्य प्रदेश भू-राजस्व संहिता (भू-अभिलेखों में नामांतरण) नियम, 2018",
+        "url": "https://indiankanoon.org/doc/28459929/"
+      },
+      {
+        "label": "Anand Choudhary v. State of M.P., 2025 SCC OnLine MP 977 (पूर्ण पीठ, 14 फरवरी 2025) पर SCC Online का सारांश",
+        "url": "https://www.scconline.com/blog/post/2025/02/19/tehsildar-cant-decide-mutation-applications-based-on-disputed-testamentary-documents-particularly-a-will-mp-high-court-scc-times/"
+      },
+      {
+        "label": "Jitendra Singh v. State of M.P., (2021) SCC OnLine SC 802, सर्वोच्च न्यायालय",
+        "url": "https://main.sci.gov.in/supremecourt/2021/17825/17825_2021_43_17_29827_Order_06-Sep-2021.pdf"
+      },
+      {
+        "label": "Cyber Tehsil: e-mutation through e-court, DARPG, भारत सरकार",
+        "url": "https://www.darpg.gov.in/static/uploads/2025/10/b9ae17c722b6387a0344d369a8601cc3.pdf"
+      }
     ]
   },
   {
@@ -626,20 +1046,59 @@
     "titleEn": "Neighbour pushing into your land? How do you get the boundary measured officially?",
     "summaryEn": "How to get your land measured under Section 129 of the MP Land Revenue Code, why possession is not required, the 45-day remedy before the SDO, and what to do if encroachment is found.",
     "description": "मध्य प्रदेश में जमीन का सीमांकन धारा 129 के अंतर्गत कैसे होता है: कौन आवेदन दे सकता है, पड़ोसियों को सूचना, प्रतिवेदन और तहसीलदार की पुष्टि, SDO के समक्ष 45 दिन में चुनौती, और अतिक्रमण निकलने पर आगे के कानूनी रास्ते।",
-    "keywords": ["सीमांकन", "जमीन का सीमांकन कैसे कराएं", "सीमांकन धारा 129", "हद बंदी", "demarcation MP", "सीमांकन के खिलाफ अपील", "मेड़ विवाद", "जमीन पर कब्जा"],
-    "about": ["Land demarcation", "Madhya Pradesh Land Revenue Code, 1959", "Boundary dispute"],
+    "keywords": [
+      "सीमांकन",
+      "जमीन का सीमांकन कैसे कराएं",
+      "सीमांकन धारा 129",
+      "हद बंदी",
+      "demarcation MP",
+      "सीमांकन के खिलाफ अपील",
+      "मेड़ विवाद",
+      "जमीन पर कब्जा"
+    ],
+    "about": [
+      "Land demarcation",
+      "Madhya Pradesh Land Revenue Code, 1959",
+      "Boundary dispute"
+    ],
     "faqs": [
-      { "q": "मध्य प्रदेश में जमीन का सीमांकन किस धारा में होता है?", "a": "मध्य प्रदेश भू-राजस्व संहिता, 1959 की धारा 129 के अंतर्गत। आवेदन तहसीलदार को दिया जाता है, जो राजस्व निरीक्षक, पटवारी या नगर सर्वेक्षक से सीमांकन कराता है और सुनवाई के बाद प्रतिवेदन की पुष्टि करता है।" },
-      { "q": "क्या जमीन पर कब्ज़ा न होने पर भी सीमांकन कराया जा सकता है?", "a": "हाँ। मध्य प्रदेश उच्च न्यायालय (कंचन मोटियानी, 2024) ने कहा है कि धारा 129 में आवेदक का काबिज़ होना ज़रूरी नहीं है।" },
-      { "q": "सीमांकन रिपोर्ट गलत हो तो क्या करें?", "a": "तहसीलदार द्वारा पुष्टि के विरुद्ध धारा 129(5) के अंतर्गत SDO के समक्ष आवेदन करें। यह पुष्टि की तारीख या उसकी जानकारी की तारीख, जो बाद में हो, से 45 दिन के भीतर देना होता है।" },
-      { "q": "क्या सीमांकन आदेश के खिलाफ अपील होती है?", "a": "नहीं। धारा 129(8) के अनुसार इस धारा के आदेशों के विरुद्ध धारा 44 की अपील या धारा 50 का पुनरीक्षण नहीं होता। उपाय धारा 129(5) का SDO के समक्ष आवेदन है।" },
-      { "q": "सीमांकन में पड़ोसी का अतिक्रमण निकले तो कब्ज़ा कैसे वापस मिलेगा?", "a": "सीमांकन स्वयं कब्ज़ा नहीं दिलाता। परिस्थिति के अनुसार धारा 250 के अंतर्गत तहसीलदार के समक्ष कब्ज़ा वापसी का आवेदन या सिविल न्यायालय में वाद करना होता है। स्वामित्व पर विवाद हो तो सिविल न्यायालय उचित मंच है।" }
+      {
+        "q": "मध्य प्रदेश में जमीन का सीमांकन किस धारा में होता है?",
+        "a": "मध्य प्रदेश भू-राजस्व संहिता, 1959 की धारा 129 के अंतर्गत। आवेदन तहसीलदार को दिया जाता है, जो राजस्व निरीक्षक, पटवारी या नगर सर्वेक्षक से सीमांकन कराता है और सुनवाई के बाद प्रतिवेदन की पुष्टि करता है।"
+      },
+      {
+        "q": "क्या जमीन पर कब्ज़ा न होने पर भी सीमांकन कराया जा सकता है?",
+        "a": "हाँ। मध्य प्रदेश उच्च न्यायालय (कंचन मोटियानी, 2024) ने कहा है कि धारा 129 में आवेदक का काबिज़ होना ज़रूरी नहीं है।"
+      },
+      {
+        "q": "सीमांकन रिपोर्ट गलत हो तो क्या करें?",
+        "a": "तहसीलदार द्वारा पुष्टि के विरुद्ध धारा 129(5) के अंतर्गत SDO के समक्ष आवेदन करें। यह पुष्टि की तारीख या उसकी जानकारी की तारीख, जो बाद में हो, से 45 दिन के भीतर देना होता है।"
+      },
+      {
+        "q": "क्या सीमांकन आदेश के खिलाफ अपील होती है?",
+        "a": "नहीं। धारा 129(8) के अनुसार इस धारा के आदेशों के विरुद्ध धारा 44 की अपील या धारा 50 का पुनरीक्षण नहीं होता। उपाय धारा 129(5) का SDO के समक्ष आवेदन है।"
+      },
+      {
+        "q": "सीमांकन में पड़ोसी का अतिक्रमण निकले तो कब्ज़ा कैसे वापस मिलेगा?",
+        "a": "सीमांकन स्वयं कब्ज़ा नहीं दिलाता। परिस्थिति के अनुसार धारा 250 के अंतर्गत तहसीलदार के समक्ष कब्ज़ा वापसी का आवेदन या सिविल न्यायालय में वाद करना होता है। स्वामित्व पर विवाद हो तो सिविल न्यायालय उचित मंच है।"
+      }
     ],
     "sources": [
-      { "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 129 (म.प्र. अधिनियम 23, 2018 द्वारा संशोधित)", "url": "https://indiacode.nic.in/handle/123456789/4281" },
-      { "label": "Smt. Kanchan Motiani v. State of M.P., WP 8333/2023, म.प्र. उच्च न्यायालय, इंदौर (19 अप्रैल 2024)", "url": "https://www.mphc.gov.in/upload/indore/MPHCIND/2023/WP/8333/WP_8333_2023_FinalOrder_19-Apr-2024_digi.pdf" },
-      { "label": "Manohar Singh v. Collector, MP 4914/2022, म.प्र. उच्च न्यायालय, इंदौर (8 जनवरी 2025), 2025:MPHC-IND:836", "url": "https://mphc.gov.in/upload/indore/MPHCIND/2022/MP/4914/MP_4914_2022_FinalOrder_08-01-2025.pdf" },
-      { "label": "Murlidhar v. Board of Revenue, (2013) 3 MPLJ 184" }
+      {
+        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 129 (म.प्र. अधिनियम 23, 2018 द्वारा संशोधित)",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
+      },
+      {
+        "label": "Smt. Kanchan Motiani v. State of M.P., WP 8333/2023, म.प्र. उच्च न्यायालय, इंदौर (19 अप्रैल 2024)",
+        "url": "https://www.mphc.gov.in/upload/indore/MPHCIND/2023/WP/8333/WP_8333_2023_FinalOrder_19-Apr-2024_digi.pdf"
+      },
+      {
+        "label": "Manohar Singh v. Collector, MP 4914/2022, म.प्र. उच्च न्यायालय, इंदौर (8 जनवरी 2025), 2025:MPHC-IND:836",
+        "url": "https://mphc.gov.in/upload/indore/MPHCIND/2022/MP/4914/MP_4914_2022_FinalOrder_08-01-2025.pdf"
+      },
+      {
+        "label": "Murlidhar v. Board of Revenue, (2013) 3 MPLJ 184"
+      }
     ]
   },
   {
@@ -700,13 +1159,16 @@
     ],
     "sources": [
       {
-        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 50, 164, 178, 178-A"
+        "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 50, 164, 178, 178-A",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
       },
       {
-        "label": "हिंदू उत्तराधिकार अधिनियम, 1956 (2005 संशोधन सहित), धारा 6"
+        "label": "हिंदू उत्तराधिकार अधिनियम, 1956 (2005 संशोधन सहित), धारा 6",
+        "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1713"
       },
       {
-        "label": "विनीता शर्मा बनाम राकेश शर्मा, (2020) 9 SCC 1"
+        "label": "विनीता शर्मा बनाम राकेश शर्मा, (2020) 9 SCC 1",
+        "url": "https://indiankanoon.org/doc/67965481/"
       },
       {
         "label": "शिव कुमार वैश्य बनाम शुभकरण वैश्य, WP 504/2013, म.प्र. उच्च न्यायालय (2026)"
@@ -769,13 +1231,16 @@
     ],
     "sources": [
       {
-        "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 50, 164, 178, 178-A"
+        "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 50, 164, 178, 178-A",
+        "url": "https://indiacode.nic.in/handle/123456789/4281"
       },
       {
-        "label": "Hindu Succession Act, 1956 (as amended in 2005), Section 6"
+        "label": "Hindu Succession Act, 1956 (as amended in 2005), Section 6",
+        "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1713"
       },
       {
-        "label": "Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1"
+        "label": "Vineeta Sharma v. Rakesh Sharma, (2020) 9 SCC 1",
+        "url": "https://indiankanoon.org/doc/67965481/"
       },
       {
         "label": "Shiv Kumar Vaishya v. Shubhkaran Vaishya, WP 504/2013, MP High Court (2026)"
@@ -842,28 +1307,36 @@
     ],
     "sources": [
       {
-        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 35, 482"
+        "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 35, 482",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       },
       {
-        "label": "भारतीय न्याय संहिता, 2023: धारा 65, 70(2)"
+        "label": "भारतीय न्याय संहिता, 2023: धारा 65, 70(2)",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
       },
       {
-        "label": "अनुसूचित जाति एवं जनजाति (अत्याचार निवारण) अधिनियम, 1989: धारा 18, 18-A"
+        "label": "अनुसूचित जाति एवं जनजाति (अत्याचार निवारण) अधिनियम, 1989: धारा 18, 18-A",
+        "url": "https://www.indiacode.nic.in/handle/123456789/1920"
       },
       {
-        "label": "गुरबख्श सिंह सिब्बिया बनाम पंजाब राज्य, (1980) 2 SCC 565"
+        "label": "गुरबख्श सिंह सिब्बिया बनाम पंजाब राज्य, (1980) 2 SCC 565",
+        "url": "https://indiankanoon.org/doc/1308768/"
       },
       {
-        "label": "सिद्धराम सतलिंगप्पा म्हेत्रे बनाम महाराष्ट्र राज्य, (2011) 1 SCC 694"
+        "label": "सिद्धराम सतलिंगप्पा म्हेत्रे बनाम महाराष्ट्र राज्य, (2011) 1 SCC 694",
+        "url": "https://indiankanoon.org/doc/1108032/"
       },
       {
-        "label": "सुशीला अग्रवाल बनाम राज्य (NCT दिल्ली), (2020) 5 SCC 1"
+        "label": "सुशीला अग्रवाल बनाम राज्य (NCT दिल्ली), (2020) 5 SCC 1",
+        "url": "https://indiankanoon.org/doc/123660783/"
       },
       {
-        "label": "पृथ्वी राज चौहान बनाम भारत संघ, (2020) 4 SCC 727"
+        "label": "पृथ्वी राज चौहान बनाम भारत संघ, (2020) 4 SCC 727",
+        "url": "https://indiankanoon.org/doc/31336209/"
       },
       {
-        "label": "मोहम्मद रसल सी. बनाम केरल राज्य, 2025 SCC OnLine SC 2728"
+        "label": "मोहम्मद रसल सी. बनाम केरल राज्य, 2025 SCC OnLine SC 2728",
+        "url": "https://api.sci.gov.in/supremecourt/2025/16762/16762_2025_3_2_63970_Order_08-Sep-2025.pdf"
       }
     ]
   },
@@ -920,28 +1393,36 @@
     ],
     "sources": [
       {
-        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 35, 482"
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 35, 482",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       },
       {
-        "label": "Bharatiya Nyaya Sanhita, 2023: Sections 65, 70(2)"
+        "label": "Bharatiya Nyaya Sanhita, 2023: Sections 65, 70(2)",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
       },
       {
-        "label": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989: Sections 18, 18-A"
+        "label": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989: Sections 18, 18-A",
+        "url": "https://www.indiacode.nic.in/handle/123456789/1920"
       },
       {
-        "label": "Gurbaksh Singh Sibbia v. State of Punjab, (1980) 2 SCC 565"
+        "label": "Gurbaksh Singh Sibbia v. State of Punjab, (1980) 2 SCC 565",
+        "url": "https://indiankanoon.org/doc/1308768/"
       },
       {
-        "label": "Siddharam Satlingappa Mhetre v. State of Maharashtra, (2011) 1 SCC 694"
+        "label": "Siddharam Satlingappa Mhetre v. State of Maharashtra, (2011) 1 SCC 694",
+        "url": "https://indiankanoon.org/doc/1108032/"
       },
       {
-        "label": "Sushila Aggarwal v. State (NCT of Delhi), (2020) 5 SCC 1"
+        "label": "Sushila Aggarwal v. State (NCT of Delhi), (2020) 5 SCC 1",
+        "url": "https://indiankanoon.org/doc/123660783/"
       },
       {
-        "label": "Prathvi Raj Chauhan v. Union of India, (2020) 4 SCC 727"
+        "label": "Prathvi Raj Chauhan v. Union of India, (2020) 4 SCC 727",
+        "url": "https://indiankanoon.org/doc/31336209/"
       },
       {
-        "label": "Mohd. Rasal C. v. State of Kerala, 2025 SCC OnLine SC 2728"
+        "label": "Mohd. Rasal C. v. State of Kerala, 2025 SCC OnLine SC 2728",
+        "url": "https://api.sci.gov.in/supremecourt/2025/16762/16762_2025_3_2_63970_Order_08-Sep-2025.pdf"
       }
     ]
   },
@@ -1016,7 +1497,8 @@
         "url": "https://www.scconline.com/blog/post/2025/02/19/tehsildar-cant-decide-mutation-applications-based-on-disputed-testamentary-documents-particularly-a-will-mp-high-court-scc-times/"
       },
       {
-        "label": "Jitendra Singh v. State of M.P., (2021) SCC OnLine SC 802, Supreme Court of India"
+        "label": "Jitendra Singh v. State of M.P., (2021) SCC OnLine SC 802, Supreme Court of India",
+        "url": "https://main.sci.gov.in/supremecourt/2021/17825/17825_2021_43_17_29827_Order_06-Sep-2021.pdf"
       },
       {
         "label": "Cyber Tehsil: e-mutation through e-court, DARPG, Government of India",
