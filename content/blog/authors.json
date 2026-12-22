@@ -43,5 +43,105 @@
       "अनिरुद्ध पटवा Legal House में अधिवक्ता हैं। Legal House के कार्यालय इंदौर और नई दिल्ली में हैं और यह पूरे भारत के मामलों में कार्य करता है। वे सर्वोच्च न्यायालय, मध्य प्रदेश उच्च न्यायालय (इंदौर), जिला न्यायालयों और अधिकरणों में उपस्थित होते हैं।",
       "उनका कार्य मुख्य रूप से भूमि एवं संपत्ति विवाद, जमानत, अग्रिम जमानत और FIR रद्द जैसे आपराधिक मामले, और सेवा संबंधी मामलों पर केंद्रित है। वे Legal House Blogs में रोज़मर्रा की कानूनी समस्याओं को सरल हिंदी और अंग्रेज़ी में समझाते हैं, हर लेख में संबंधित धारा और न्यायालयों के निर्णयों के संदर्भ के साथ।"
     ]
+  },
+  "sapna-patwa": {
+    "id": "sapna-patwa",
+    "nameEn": "Adv. Sapna Patwa",
+    "nameHi": "अधिवक्ता सपना पटवा",
+    "jobTitleEn": "Advocate, Ex-Judge",
+    "jobTitleHi": "अधिवक्ता, पूर्व न्यायाधीश",
+    "bioEn": "Sapna Patwa is an advocate at Legal House and a former judge.",
+    "bioHi": "सपना पटवा Legal House में अधिवक्ता हैं और पूर्व न्यायाधीश रही हैं।",
+    "sameAs": [],
+    "photo": "",
+    "profileEn": "/about/sapna-patwa/",
+    "profileHi": "/about/hi/sapna-patwa/",
+    "barMemberships": [],
+    "courtsEn": [],
+    "courtsHi": [],
+    "areasEn": [],
+    "areasHi": [],
+    "aboutEn": [
+      "Sapna Patwa is an advocate at Legal House, a law firm with offices in Indore and New Delhi that acts in matters across India, and a former judge.",
+      "Sapna Patwa writes for the Legal House Blogs, which explain the law behind everyday problems in plain English and Hindi, with the statute and court rulings cited in each article."
+    ],
+    "aboutHi": [
+      "सपना पटवा Legal House में अधिवक्ता हैं और पूर्व न्यायाधीश रही हैं। Legal House के कार्यालय इंदौर और नई दिल्ली में हैं और यह पूरे भारत के मामलों में कार्य करता है।",
+      "सपना पटवा Legal House Blogs के लिए लिखती हैं, जहाँ रोज़मर्रा की कानूनी समस्याओं को सरल हिंदी और अंग्रेज़ी में समझाया जाता है, हर लेख में संबंधित धारा और न्यायालयों के निर्णयों के संदर्भ के साथ।"
+    ]
+  },
+  "naman-chourasia": {
+    "id": "naman-chourasia",
+    "nameEn": "Adv. Naman Chourasia",
+    "nameHi": "अधिवक्ता नमन चौरसिया",
+    "jobTitleEn": "Advocate",
+    "jobTitleHi": "अधिवक्ता",
+    "bioEn": "Naman Chourasia is an advocate at Legal House.",
+    "bioHi": "नमन चौरसिया Legal House में अधिवक्ता हैं।",
+    "sameAs": [],
+    "photo": "",
+    "profileEn": "/about/naman-chourasia/",
+    "profileHi": "/about/hi/naman-chourasia/",
+    "barMemberships": [],
+    "courtsEn": [],
+    "courtsHi": [],
+    "areasEn": [],
+    "areasHi": [],
+    "aboutEn": [
+      "Naman Chourasia is an advocate at Legal House, a law firm with offices in Indore and New Delhi that acts in matters across India.",
+      "Naman Chourasia writes for the Legal House Blogs, which explain the law behind everyday problems in plain English and Hindi, with the statute and court rulings cited in each article."
+    ],
+    "aboutHi": [
+      "नमन चौरसिया Legal House में अधिवक्ता हैं। Legal House के कार्यालय इंदौर और नई दिल्ली में हैं और यह पूरे भारत के मामलों में कार्य करता है।",
+      "Legal House Blogs में नमन चौरसिया के लेख रोज़मर्रा की कानूनी समस्याओं को सरल हिंदी और अंग्रेज़ी में समझाते हैं, हर लेख में संबंधित धारा और न्यायालयों के निर्णयों के संदर्भ के साथ।"
+    ]
+  },
+  "chetal-soni": {
+    "id": "chetal-soni",
+    "nameEn": "Adv. Chetal Soni",
+    "nameHi": "अधिवक्ता चेतल सोनी",
+    "jobTitleEn": "Advocate",
+    "jobTitleHi": "अधिवक्ता",
+    "bioEn": "Chetal Soni is an advocate at Legal House.",
+    "bioHi": "चेतल सोनी Legal House में अधिवक्ता हैं।",
+    "sameAs": [],
+    "photo": "",
+    "profileEn": "/about/chetal-soni/",
+    "profileHi": "/about/hi/chetal-soni/",
+    "barMemberships": [],
+    "courtsEn": [],
+    "courtsHi": [],
+    "areasEn": [],
+    "areasHi": [],
+    "aboutEn": [
+      "Chetal Soni is an advocate at Legal House, a law firm with offices in Indore and New Delhi that acts in matters across India."
+    ],
+    "aboutHi": [
+      "चेतल सोनी Legal House में अधिवक्ता हैं। Legal House के कार्यालय इंदौर और नई दिल्ली में हैं और यह पूरे भारत के मामलों में कार्य करता है।"
+    ]
+  },
+  "rohan-patidar": {
+    "id": "rohan-patidar",
+    "nameEn": "Adv. Rohan Patidar",
+    "nameHi": "अधिवक्ता रोहन पाटीदार",
+    "jobTitleEn": "Advocate",
+    "jobTitleHi": "अधिवक्ता",
+    "bioEn": "Rohan Patidar is an advocate at Legal House.",
+    "bioHi": "रोहन पाटीदार Legal House में अधिवक्ता हैं।",
+    "sameAs": [],
+    "photo": "",
+    "profileEn": "/about/rohan-patidar/",
+    "profileHi": "/about/hi/rohan-patidar/",
+    "barMemberships": [],
+    "courtsEn": [],
+    "courtsHi": [],
+    "areasEn": [],
+    "areasHi": [],
+    "aboutEn": [
+      "Rohan Patidar is an advocate at Legal House, a law firm with offices in Indore and New Delhi that acts in matters across India."
+    ],
+    "aboutHi": [
+      "रोहन पाटीदार Legal House में अधिवक्ता हैं। Legal House के कार्यालय इंदौर और नई दिल्ली में हैं और यह पूरे भारत के मामलों में कार्य करता है।"
+    ]
   }
 }
