@@ -1,5 +1,296 @@
 [
   {
+    "slug": "builder-kabja-deri-rera-refund-dhara-18",
+    "lang": "hi",
+    "alternate": "builder-delay-flat-possession-refund-rera-section-18",
+    "help": {
+      "title": "बिल्डर ने फ्लैट देर से दिया या अब तक नहीं दिया?",
+      "text": "RERA आदेश के खिलाफ अपील आदेश मिलने के 60 दिन में होती है, और बिल्डर दिवालिया प्रक्रिया में जाए तो दावे की समय-सीमा अलग होती है। अपने कागज़ लेकर जल्द अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "Imperia Structures Ltd. v. Anil Patni (Supreme Court, 2 November 2020)",
+        "url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "sapna-patwa",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "title": "बिल्डर ने तय तारीख पर फ्लैट का कब्जा नहीं दिया? ब्याज सहित पैसा वापस कैसे लें?",
+    "seoTitle": "बिल्डर ने फ्लैट का कब्जा नहीं दिया? RERA धारा 18 में ब्याज सहित रिफंड कैसे पाएँ",
+    "short": "फ्लैट के कब्जे में देरी",
+    "coverHi": "कब्जे में देरी",
+    "coverEn": "Flat Delay",
+    "description": "बिल्डर ने तय तारीख पर फ्लैट नहीं दिया? जानिए RERA धारा 18 में ब्याज सहित पूरा पैसा वापस या हर महीने की देरी का ब्याज कैसे मिलता है, शिकायत कैसे करें और आदेश न माने तो क्या करें।",
+    "keywords": [
+      "बिल्डर ने कब्जा नहीं दिया",
+      "फ्लैट कब्जा देरी रिफंड",
+      "RERA धारा 18",
+      "RERA शिकायत कैसे करें",
+      "MP RERA शिकायत",
+      "फ्लैट देर से मिलने पर ब्याज"
+    ],
+    "about": [
+      "फ्लैट के कब्जे में देरी",
+      "रियल एस्टेट (विनियमन और विकास) अधिनियम, 2016",
+      "RERA धारा 18"
+    ],
+    "faqs": [
+      {
+        "q": "क्या बिल्डर रिफंड से GST या बुकिंग अमाउंट काट सकता है?",
+        "a": "धारा 18 में जमा की गई पूरी रकम लौटाने की बात है। बिल्डर किसी कटौती का दावा करे तो RERA अथॉरिटी तथ्यों के आधार पर फैसला करती है।"
+      },
+      {
+        "q": "क्या होम लोन पर दिया ब्याज भी मिलेगा?",
+        "a": "रिफंड पर RERA ब्याज मिलता है। बैंक को दिया अतिरिक्त ब्याज मुआवजे के रूप में माँगा जा सकता है, जिसका फैसला केस के तथ्यों पर होता है।"
+      },
+      {
+        "q": "बिल्डर दिवालिया (IBC) प्रक्रिया में चला जाए तो?",
+        "a": "तब RERA की वसूली रुक सकती है, और दावा NCLT प्रक्रिया में रिज़ॉल्यूशन प्रोफेशनल के पास तय समय में देना होता है।"
+      },
+      {
+        "q": "क्या प्लॉट खरीदारों पर भी यह लागू है?",
+        "a": "हाँ। RERA में अपार्टमेंट, प्लॉट और बिल्डिंग तीनों शामिल हैं।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Real Estate (Regulation and Development) Act, 2016: Sections 13, 18, 31, 40, 44, 63 (India Code, PDF)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/19012/1/reraact.pdf"
+      },
+      {
+        "label": "Real Estate (Regulation and Development) Act, 2016 on India Code",
+        "url": "https://indiacode.nic.in/handle/123456789/2158"
+      },
+      {
+        "label": "Newtech Promoters and Developers Pvt. Ltd. v. State of U.P. (Supreme Court, 11 November 2021)"
+      },
+      {
+        "label": "Imperia Structures Ltd. v. Anil Patni (Supreme Court, 2 November 2020)",
+        "url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf"
+      },
+      {
+        "label": "Antriksh Developers and Promoters Pvt. Ltd. v. Shyam Sunder Agrawal (Allahabad High Court, Lucknow Bench, September 2026)"
+      }
+    ],
+    "titleEn": "Builder missed your flat's possession date? How do you get your money back with interest?",
+    "summaryEn": "Builder missed the possession date? When you can take a full refund with interest or monthly delay interest under RERA Section 18, how to file a RERA complaint, and what if the builder ignores the order."
+  },
+  {
+    "slug": "builder-delay-flat-possession-refund-rera-section-18",
+    "lang": "en",
+    "alternate": "builder-kabja-deri-rera-refund-dhara-18",
+    "help": {
+      "title": "Has your builder delayed or not given possession?",
+      "text": "An appeal against a RERA order is due within 60 days of receiving it, and if the builder goes into insolvency, claims have their own deadline. Speak with an advocate soon, with your papers."
+    },
+    "judgments": [
+      {
+        "label": "Imperia Structures Ltd. v. Anil Patni (Supreme Court, 2 November 2020)",
+        "url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "sapna-patwa",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "title": "Builder missed your flat's possession date? How do you get your money back with interest?",
+    "seoTitle": "Builder delayed your flat's possession? Get a refund or interest under RERA Section 18",
+    "short": "Delayed flat possession",
+    "coverHi": "Flat Delay",
+    "description": "Builder missed the possession date? When you can take a full refund with interest or monthly delay interest under RERA Section 18, how to file a RERA complaint, and what if the builder ignores the order.",
+    "keywords": [
+      "builder delayed possession",
+      "flat possession delay refund",
+      "RERA section 18",
+      "how to file RERA complaint",
+      "MP RERA complaint",
+      "interest on delayed possession",
+      "Newtech Promoters judgment"
+    ],
+    "about": [
+      "Delay in flat possession",
+      "Real Estate (Regulation and Development) Act, 2016",
+      "RERA Section 18"
+    ],
+    "faqs": [
+      {
+        "q": "Can the builder deduct GST or the booking amount from the refund?",
+        "a": "Section 18 speaks of returning the full amount received. If the builder claims any deduction, the RERA authority decides it on the facts."
+      },
+      {
+        "q": "Will I get back the interest I paid on my home loan?",
+        "a": "RERA interest is paid on the refund. Extra interest paid to the bank can be claimed as compensation, decided case by case."
+      },
+      {
+        "q": "What if the builder goes into insolvency (IBC)?",
+        "a": "RERA recovery may pause, and your claim has to be filed with the resolution professional in the NCLT process within the time set."
+      },
+      {
+        "q": "Does this cover plot buyers?",
+        "a": "Yes. RERA covers apartments, plots and buildings."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Real Estate (Regulation and Development) Act, 2016: Sections 13, 18, 31, 40, 44, 63 (India Code, PDF)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/19012/1/reraact.pdf"
+      },
+      {
+        "label": "Real Estate (Regulation and Development) Act, 2016 on India Code",
+        "url": "https://indiacode.nic.in/handle/123456789/2158"
+      },
+      {
+        "label": "Newtech Promoters and Developers Pvt. Ltd. v. State of U.P. (Supreme Court, 11 November 2021)"
+      },
+      {
+        "label": "Imperia Structures Ltd. v. Anil Patni (Supreme Court, 2 November 2020)",
+        "url": "https://api.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1502_24555_Judgement_02-Nov-2020.pdf"
+      },
+      {
+        "label": "Antriksh Developers and Promoters Pvt. Ltd. v. Shyam Sunder Agrawal (Allahabad High Court, Lucknow Bench, September 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "online-fraud-paisa-wapas-1930-shikayat",
+    "lang": "hi",
+    "alternate": "online-fraud-money-back-1930-cyber-complaint",
+    "help": {
+      "title": "ऑनलाइन फ्रॉड में पैसे कट गए?",
+      "text": "नए RBI नियमों में शून्य देनदारी के लिए 5 कैलेंडर दिन के भीतर बैंक को बताना ज़रूरी है। फ्रीज़ रकम छुड़ाने के आवेदन के लिए अधिवक्ता से बात करें।"
+    },
+    "judgments": [],
+    "category": "criminal",
+    "author": "naman-chourasia",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "title": "ऑनलाइन फ्रॉड में खाते से पैसे कट गए? 1930 और बैंक से पैसा वापस कैसे पाएँ?",
+    "seoTitle": "ऑनलाइन फ्रॉड में पैसे कट गए? 1930 और बैंक से पैसा वापस कैसे पाएँ",
+    "short": "ऑनलाइन फ्रॉड में पैसा वापस",
+    "coverHi": "ऑनलाइन फ्रॉड",
+    "coverEn": "Online Fraud",
+    "description": "UPI, कार्ड या OTP फ्रॉड में पैसे गए? पहले घंटे में क्या करें, 1930 पर शिकायत से पैसा कैसे रुकता है, 1 जनवरी 2027 से RBI का नया 5 दिन का नियम और फ्रीज़ पैसा कैसे वापस मिलता है।",
+    "keywords": [
+      "ऑनलाइन फ्रॉड पैसा वापस",
+      "1930 साइबर शिकायत",
+      "UPI फ्रॉड पैसा वापस कैसे पाएँ",
+      "साइबर क्राइम शिकायत",
+      "RBI नया नियम 5 दिन",
+      "फ्रीज़ पैसा वापस"
+    ],
+    "about": [
+      "ऑनलाइन वित्तीय धोखाधड़ी",
+      "साइबर अपराध की शिकायत",
+      "इलेक्ट्रॉनिक बैंकिंग में ग्राहक की देनदारी"
+    ],
+    "faqs": [
+      {
+        "q": "मैंने खुद OTP बताया था, क्या फिर भी पैसा मिलेगा?",
+        "a": "इसे ग्राहक की लापरवाही माना जा सकता है, पर 1930 पर तुरंत शिकायत से पैसा फ्रीज़ हो सकता है, और 1 जनवरी 2027 से ₹50,000 तक के नुकसान पर नई 85% वाली राहत भी लागू हो सकती है।"
+      },
+      {
+        "q": "साइबर पुलिस ने मेरा ही खाता फ्रीज़ कर दिया, क्या करूँ?",
+        "a": "बैंक और संबंधित पुलिस से कारण और आदेश लिखित में माँगें। बिना आधार पूरा खाता फ्रीज़ हो तो कोर्ट से राहत ली जा सकती है।"
+      },
+      {
+        "q": "क्या शिकायत किसी भी शहर से हो सकती है?",
+        "a": "हाँ। 1930 और cybercrime.gov.in पूरे भारत में काम करते हैं।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBI (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026 (24 June 2026)",
+        "url": "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543"
+      },
+      {
+        "label": "National Cyber Crime Reporting Portal (Helpline 1930)",
+        "url": "https://cybercrime.gov.in/"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Section 318",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+      },
+      {
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 173, 497",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
+      },
+      {
+        "label": "Information Technology Act, 2000: Sections 66C, 66D"
+      }
+    ],
+    "titleEn": "Lost money to an online fraud? How do you get it back through 1930 and your bank?",
+    "summaryEn": "Money taken by UPI, card or OTP fraud? What to do in the first hour, how 1930 freezes the money, RBI's new 5-day zero-liability rule from 1 January 2027, and how frozen money is released."
+  },
+  {
+    "slug": "online-fraud-money-back-1930-cyber-complaint",
+    "lang": "en",
+    "alternate": "online-fraud-paisa-wapas-1930-shikayat",
+    "help": {
+      "title": "Lost money to an online fraud?",
+      "text": "Under RBI's new rules, zero liability needs you to tell the bank within 5 calendar days. For an application to release frozen money, speak with an advocate."
+    },
+    "judgments": [],
+    "category": "criminal",
+    "author": "naman-chourasia",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "title": "Lost money to an online fraud? How do you get it back through 1930 and your bank?",
+    "seoTitle": "Lost money in an online fraud? How to get it back through 1930 and your bank",
+    "short": "Online fraud money back",
+    "coverHi": "Online Fraud",
+    "description": "Money taken by UPI, card or OTP fraud? What to do in the first hour, how 1930 freezes the money, RBI's new 5-day zero-liability rule from 1 January 2027, and how frozen money is released.",
+    "keywords": [
+      "online fraud money back",
+      "1930 cyber complaint",
+      "UPI fraud refund",
+      "how to get money back after online fraud",
+      "RBI zero liability 5 days",
+      "frozen money release section 497 BNSS"
+    ],
+    "about": [
+      "Online financial fraud",
+      "Cyber crime complaint",
+      "Customer liability in electronic banking"
+    ],
+    "faqs": [
+      {
+        "q": "I shared the OTP myself. Can I still get money back?",
+        "a": "That may count as customer negligence, but a quick 1930 complaint can still freeze the money, and from 1 January 2027 the new 85% relief may apply to losses up to ₹50,000."
+      },
+      {
+        "q": "Cyber police froze my own account. What now?",
+        "a": "Ask the bank and the police in writing for the reason and the order. If the whole account is frozen without basis, you can seek relief from the court."
+      },
+      {
+        "q": "Can I report from any city?",
+        "a": "Yes. 1930 and cybercrime.gov.in work across India."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBI (Commercial Banks – Responsible Business Conduct) Third Amendment Directions, 2026 (24 June 2026)",
+        "url": "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543"
+      },
+      {
+        "label": "National Cyber Crime Reporting Portal (Helpline 1930)",
+        "url": "https://cybercrime.gov.in/"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Section 318",
+        "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf"
+      },
+      {
+        "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Sections 173, 497",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
+      },
+      {
+        "label": "Information Technology Act, 2000: Sections 66C, 66D"
+      }
+    ]
+  },
+  {
     "slug": "farji-registry-radd-kaise-karaye-dhara-31",
     "lang": "hi",
     "alternate": "fake-registry-land-cancel-sale-deed-section-31",
