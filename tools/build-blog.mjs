@@ -239,7 +239,7 @@ function personLd(a) {
   const o = { '@type': 'Person', '@id': `${SITE}/#${a.id}`, name: a.nameEn, alternateName: a.nameHi, jobTitle: a.jobTitleEn, worksFor: { '@id': `${SITE}/#firm` }, sameAs: a.sameAs || [] };
   if (a.profileEn) o.url = `${SITE}${a.profileEn}`;
   if (a.photo) o.image = `${SITE}${a.photo}`;
-  if (a.areasEn) o.knowsAbout = a.areasEn;
+  if (a.areasEn && a.areasEn.length) o.knowsAbout = a.areasEn;
   return o;
 }
 
@@ -560,9 +560,10 @@ function buildAuthor(au, lang) {
   const bio = lang === 'hi' ? au.aboutHi : au.aboutEn;
   const areas = lang === 'hi' ? au.areasHi : au.areasEn;
   const courts = lang === 'hi' ? au.courtsHi : au.courtsEn;
+  // Rows with nothing to show are left out, so a new associate's page has no empty labels.
   const facts = [
-    [t.courts, esc(courts.join(', '))],
-    [t.practice, esc(areas.join(', '))],
+    courts && courts.length ? [t.courts, esc(courts.join(', '))] : null,
+    areas && areas.length ? [t.practice, esc(areas.join(', '))] : null,
     [t.offices, t.officesText],
     au.barMemberships && au.barMemberships.length ? [a.bars, esc(au.barMemberships.join(', '))] : PREVIEW ? [a.bars, `<span class="tbd">${a.barsTbd}</span>`] : null,
   ].filter(Boolean);
