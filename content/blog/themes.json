@@ -1,0 +1,13 @@
+{
+  "_note": "Cover themes for blog posters. A post's theme comes from its published date: the theme changes every rotateEveryDays days, in this order, counting from anchor. Set \"theme\" on a post in posts.json only to override. Covers are drawn by tools/build-covers.mjs.",
+  "anchor": "2026-12-17",
+  "rotateEveryDays": 2,
+  "order": ["midnight", "forest", "oxblood", "parchment", "slate"],
+  "themes": {
+    "midnight":  { "name": "Midnight & Gold", "bg": "#0E1B2C", "bg2": "#1A2D47", "ink": "#F5EFE0", "accent": "#CDAA52", "muted": "#AEB8C6", "pattern": "dots" },
+    "forest":    { "name": "Forest & Brass",  "bg": "#12302A", "bg2": "#1D463B", "ink": "#F3ECDD", "accent": "#CBAA6B", "muted": "#A9C0B5", "pattern": "pinstripe" },
+    "oxblood":   { "name": "Oxblood & Ivory", "bg": "#4A1621", "bg2": "#62202E", "ink": "#F7EFE4", "accent": "#DDBB7C", "muted": "#D6BDB9", "pattern": "arcs" },
+    "parchment": { "name": "Ivory & Ink",     "bg": "#F2ECE0", "bg2": "#FBF8F1", "ink": "#1C1A16", "accent": "#8C6D24", "muted": "#6E665A", "pattern": "ruled" },
+    "slate":     { "name": "Slate & Sand",    "bg": "#29343E", "bg2": "#37475A", "ink": "#F2EDE3", "accent": "#D9C29B", "muted": "#B4BDC6", "pattern": "grid" }
+  }
+}

@@ -73,7 +73,8 @@
       }
     ],
     "titleEn": "Gifted your house to your son and now he won't look after you? Can you cancel the gift deed and get it back?",
-    "summaryEn": "A senior citizen can take back property gifted on a promise of care. Section 23 of the Senior Citizens Act, how to apply to the Maintenance Tribunal, and the Supreme Court's 2025 ruling in Urmila Dixit."
+    "summaryEn": "A senior citizen can take back property gifted on a promise of care. Section 23 of the Senior Citizens Act, how to apply to the Maintenance Tribunal, and the Supreme Court's 2025 ruling in Urmila Dixit.",
+    "coverRef": "वरिष्ठ नागरिक अधिनियम · धारा 23"
   },
   {
     "slug": "cancel-gift-deed-senior-citizens-act-section-23",
@@ -146,7 +147,8 @@
         "label": "Sudesh Chhikara v. Ramti Devi (Supreme Court, 6 December 2022)",
         "url": "https://www.livelaw.in/pdf_upload/1011-sudesh-chhikara-v-ramti-devi-6-dec-2022-447941.pdf"
       }
-    ]
+    ],
+    "coverRef": "Senior Citizens Act · Section 23"
   },
   {
     "slug": "bank-nilami-kaise-roke-sarfaesi-dhara-13",
@@ -232,7 +234,8 @@
       }
     ],
     "titleEn": "Got a bank auction notice for your home or shop? How can you stop the auction?",
-    "summaryEn": "The 60, 15, 45 and 30-day deadlines after a SARFAESI notice, how to object to the bank, when to apply to the DRT under Section 17, and your right to save the property by paying before the auction notice."
+    "summaryEn": "The 60, 15, 45 and 30-day deadlines after a SARFAESI notice, how to object to the bank, when to apply to the DRT under Section 17, and your right to save the property by paying before the auction notice.",
+    "coverRef": "SARFAESI अधिनियम · धारा 13"
   },
   {
     "slug": "stop-bank-auction-sarfaesi-notice-section-13-drt",
@@ -315,7 +318,8 @@
       {
         "label": "United Bank of India v. Satyawati Tondon, (2010) 8 SCC 110"
       }
-    ]
+    ],
+    "coverRef": "SARFAESI Act · Section 13"
   },
   {
     "slug": "builder-kabja-deri-rera-refund-dhara-18",
@@ -393,7 +397,8 @@
       }
     ],
     "titleEn": "Builder missed your flat's possession date? How do you get your money back with interest?",
-    "summaryEn": "Builder missed the possession date? When you can take a full refund with interest or monthly delay interest under RERA Section 18, how to file a RERA complaint, and what if the builder ignores the order."
+    "summaryEn": "Builder missed the possession date? When you can take a full refund with interest or monthly delay interest under RERA Section 18, how to file a RERA complaint, and what if the builder ignores the order.",
+    "coverRef": "रेरा अधिनियम · धारा 18"
   },
   {
     "slug": "builder-delay-flat-possession-refund-rera-section-18",
@@ -469,7 +474,8 @@
       {
         "label": "Antriksh Developers and Promoters Pvt. Ltd. v. Shyam Sunder Agrawal (Allahabad High Court, Lucknow Bench, September 2026)"
       }
-    ]
+    ],
+    "coverRef": "RERA Act · Section 18"
   },
   {
     "slug": "online-fraud-paisa-wapas-1930-shikayat",
@@ -539,7 +545,8 @@
       }
     ],
     "titleEn": "Lost money to an online fraud? How do you get it back through 1930 and your bank?",
-    "summaryEn": "Money taken by UPI, card or OTP fraud? What to do in the first hour, how 1930 freezes the money, RBI's new 5-day zero-liability rule from 1 January 2027, and how frozen money is released."
+    "summaryEn": "Money taken by UPI, card or OTP fraud? What to do in the first hour, how 1930 freezes the money, RBI's new 5-day zero-liability rule from 1 January 2027, and how frozen money is released.",
+    "coverRef": "साइबर हेल्पलाइन 1930 · RBI नियम"
   },
   {
     "slug": "online-fraud-money-back-1930-cyber-complaint",
@@ -606,7 +613,8 @@
       {
         "label": "Information Technology Act, 2000: Sections 66C, 66D"
       }
-    ]
+    ],
+    "coverRef": "Cyber helpline 1930 · RBI rules"
   },
   {
     "slug": "farji-registry-radd-kaise-karaye-dhara-31",
@@ -694,7 +702,8 @@
         "label": "सुहृद सिंह बनाम रणधीर सिंह, (2010) 12 SCC 112",
         "url": "https://indiankanoon.org/doc/1188410/"
       }
-    ]
+    ],
+    "coverRef": "विनिर्दिष्ट अनुतोष अधिनियम · धारा 31"
   },
   {
     "slug": "fake-registry-land-cancel-sale-deed-section-31",
@@ -779,7 +788,8 @@
         "label": "Suhrid Singh v. Randhir Singh, (2010) 12 SCC 112",
         "url": "https://indiankanoon.org/doc/1188410/"
       }
-    ]
+    ],
+    "coverRef": "Specific Relief Act · Section 31"
   },
   {
     "slug": "police-fir-nahi-likh-rahi-dhara-173-bnss",
@@ -855,7 +865,8 @@
         "label": "प्रियंका श्रीवास्तव बनाम उत्तर प्रदेश राज्य, (2015) 6 SCC 287",
         "url": "https://indiankanoon.org/doc/163299097/"
       }
-    ]
+    ],
+    "coverRef": "BNSS · धारा 173"
   },
   {
     "slug": "police-refusing-fir-section-173-bnss",
@@ -928,7 +939,8 @@
         "label": "Priyanka Srivastava v. State of U.P., (2015) 6 SCC 287",
         "url": "https://indiankanoon.org/doc/163299097/"
       }
-    ]
+    ],
+    "coverRef": "BNSS · Section 173"
   },
   {
     "slug": "beti-ka-haq-pita-ki-sampatti-hindu-uttaradhikar",
@@ -1002,7 +1014,8 @@
         "label": "मध्य प्रदेश भू-राजस्व संहिता, 1959: धारा 44, 109, 110, 178",
         "url": "https://indiacode.nic.in/handle/123456789/4281"
       }
-    ]
+    ],
+    "coverRef": "हिंदू उत्तराधिकार अधिनियम · धारा 6"
   },
   {
     "slug": "daughter-right-father-property-hindu-succession-act",
@@ -1073,7 +1086,8 @@
         "label": "Madhya Pradesh Land Revenue Code, 1959: Sections 44, 109, 110, 178",
         "url": "https://indiacode.nic.in/handle/123456789/4281"
       }
-    ]
+    ],
+    "coverRef": "Hindu Succession Act · Section 6"
   },
   {
     "slug": "cheque-bounce-case-dhara-138",
@@ -1153,7 +1167,8 @@
         "label": "सिविल प्रक्रिया संहिता, 1908: आदेश 37",
         "url": "https://www.indiacode.nic.in/handle/123456789/2191"
       }
-    ]
+    ],
+    "coverRef": "NI एक्ट · धारा 138"
   },
   {
     "slug": "cheque-bounce-case-section-138-ni-act",
@@ -1230,7 +1245,8 @@
         "label": "Code of Civil Procedure, 1908: Order XXXVII",
         "url": "https://www.indiacode.nic.in/handle/123456789/2191"
       }
-    ]
+    ],
+    "coverRef": "Negotiable Instruments Act · Section 138"
   },
   {
     "slug": "zameen-avaidh-kabja-section-250-mplrc",
@@ -1304,7 +1320,8 @@
         "label": "भारतीय नागरिक सुरक्षा संहिता, 2023: धारा 175(3)",
         "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       }
-    ]
+    ],
+    "coverRef": "भू-राजस्व संहिता · धारा 250"
   },
   {
     "slug": "illegal-possession-land-section-250-mplrc",
@@ -1375,7 +1392,8 @@
         "label": "Bharatiya Nagarik Suraksha Sanhita, 2023: Section 175(3)",
         "url": "https://www.indiacode.nic.in/bitstream/123456789/20099/1/A202346.pdf"
       }
-    ]
+    ],
+    "coverRef": "Land Revenue Code · Section 250"
   },
   {
     "slug": "fir-quashing-radd-section-528-bnss",
@@ -1465,7 +1483,8 @@
         "label": "मोहम्मद वाजिद बनाम उत्तर प्रदेश राज्य, 2023 SCC OnLine SC 951",
         "url": "https://indiankanoon.org/doc/198999789/"
       }
-    ]
+    ],
+    "coverRef": "BNSS · धारा 528"
   },
   {
     "slug": "fir-quashing-section-528-bnss",
@@ -1552,7 +1571,8 @@
         "label": "Mohammad Wajid v. State of U.P., 2023 SCC OnLine SC 951",
         "url": "https://indiankanoon.org/doc/198999789/"
       }
-    ]
+    ],
+    "coverRef": "BNSS · Section 528"
   },
   {
     "slug": "namantaran-mutation-process-madhya-pradesh",
@@ -1637,7 +1657,8 @@
         "label": "Cyber Tehsil: e-mutation through e-court, DARPG, भारत सरकार",
         "url": "https://www.darpg.gov.in/static/uploads/2025/10/b9ae17c722b6387a0344d369a8601cc3.pdf"
       }
-    ]
+    ],
+    "coverRef": "भू-राजस्व संहिता · धारा 109–110"
   },
   {
     "slug": "simankan-land-demarcation-madhya-pradesh",
@@ -1708,7 +1729,8 @@
       {
         "label": "Murlidhar v. Board of Revenue, (2013) 3 MPLJ 184"
       }
-    ]
+    ],
+    "coverRef": "भू-राजस्व संहिता · धारा 129"
   },
   {
     "slug": "zameen-bantwara-partition-section-178-mplrc",
@@ -1785,7 +1807,8 @@
       {
         "label": "उधम सिंह बनाम कमल सिंह, WP 37832/2024, म.प्र. उच्च न्यायालय (2025)"
       }
-    ]
+    ],
+    "coverRef": "भू-राजस्व संहिता · धारा 178"
   },
   {
     "slug": "partition-agricultural-land-section-178-mplrc",
@@ -1857,7 +1880,8 @@
       {
         "label": "Udham Singh v. Kamal Singh, WP 37832/2024, MP High Court (2025)"
       }
-    ]
+    ],
+    "coverRef": "Land Revenue Code · Section 178"
   },
   {
     "slug": "anticipatory-bail-agrim-jamanat-section-482-bnss",
@@ -1947,7 +1971,8 @@
         "label": "मोहम्मद रसल सी. बनाम केरल राज्य, 2025 SCC OnLine SC 2728",
         "url": "https://api.sci.gov.in/supremecourt/2025/16762/16762_2025_3_2_63970_Order_08-Sep-2025.pdf"
       }
-    ]
+    ],
+    "coverRef": "BNSS · धारा 482"
   },
   {
     "slug": "anticipatory-bail-section-482-bnss",
@@ -2033,7 +2058,8 @@
         "label": "Mohd. Rasal C. v. State of Kerala, 2025 SCC OnLine SC 2728",
         "url": "https://api.sci.gov.in/supremecourt/2025/16762/16762_2025_3_2_63970_Order_08-Sep-2025.pdf"
       }
-    ]
+    ],
+    "coverRef": "BNSS · Section 482"
   },
   {
     "slug": "land-mutation-process-madhya-pradesh",
@@ -2113,7 +2139,8 @@
         "label": "Cyber Tehsil: e-mutation through e-court, DARPG, Government of India",
         "url": "https://www.darpg.gov.in/static/uploads/2025/10/b9ae17c722b6387a0344d369a8601cc3.pdf"
       }
-    ]
+    ],
+    "coverRef": "Land Revenue Code · Sections 109–110"
   },
   {
     "slug": "land-demarcation-section-129-madhya-pradesh",
@@ -2180,6 +2207,7 @@
       {
         "label": "Murlidhar v. Board of Revenue, (2013) 3 MPLJ 184"
       }
-    ]
+    ],
+    "coverRef": "Land Revenue Code · Section 129"
   }
 ]
