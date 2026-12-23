@@ -120,7 +120,7 @@ const testimonials = [
   { quote: 'They explained every step in plain language and never once made us feel out of our depth. Our matter was handled with complete transparency. Their efforts and dedication for winning my case says it all.', name: 'Akshat Shivhare', context: 'Akshat Shivhare Versus Union of India, 2026' },
   { quote: 'Prompt, precise, and genuinely invested in the outcome. The team kept us informed at every stage of the proceedings.', name: 'Punjab & Sind Bank', context: 'Before the Supreme Court & High Court of Delhi & Madhya Pradesh' },
   { quote: 'Right from the first consultation, they have been so much well read and researched about our case that we never felt dilemma at any stage.\n#bestlawyerforeducation', name: 'Ritik Gupta', context: 'Ritik Gupta & 25 others v. State of MP & Ors., 2025' },
-  { quote: 'It took them just a night to move the case to Supreme Court and I got all that was required. #Bestlawyers', name: 'ARUN KALMODIYA', context: 'X Versus Union of India, SLP Diary No. xxxx' },
+  { quote: 'It took them just a night to move the case to Supreme Court and I got all that was required. #Bestlawyers', name: 'ARUN KALMODIYA', context: 'Before the Supreme Court of India' },
 ];
 
 // Additional services per area — expands each page's scope beyond the core 3.
