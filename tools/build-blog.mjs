@@ -72,8 +72,8 @@ const U = {
     disclaimer: 'These articles are general legal information only. They are not legal advice and do not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter.',
     inArticle: 'In this article', share: 'Share this article', copy: 'Copy link', copied: 'Link copied', talkH: 'Talk to Legal House', talk: 'Questions on a matter of your own? Speak with our advocates.', offices: 'All offices and contact details',
     keep: 'Keep reading', more: 'More from our', seeAll: 'See all articles', back: 'Back to all articles', readIn: 'Read in Hindi',
-    switch: 'Language', title: 'Blogs | Legal House — Land, Property, Criminal and Corporate Law',
-    description: 'Clear, well-sourced guides on Indian land, property, criminal and corporate law, written by the advocates of Legal House. Each article cites the statute and the court rulings behind it.',
+    switch: 'Language', title: 'Legal Guides on Land, Property and Criminal Law | Legal House',
+    description: 'Plain-language guides on Indian land, property, criminal and banking law by the advocates of Legal House, each citing the statute and court rulings behind it.',
     feed: 'Guides on Indian land, property, criminal and corporate law',
     nudge: 'You chose English.', nudgeGo: 'Read this page in English',
   },
@@ -86,8 +86,8 @@ const U = {
     disclaimer: 'ये लेख केवल सामान्य कानूनी जानकारी के लिए हैं। ये कानूनी सलाह नहीं हैं और इनसे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें।',
     inArticle: 'इस लेख में', share: 'यह लेख साझा करें', copy: 'लिंक कॉपी करें', copied: 'लिंक कॉपी हुआ', talkH: 'Legal House से बात करें', talk: 'अपने मामले पर कोई प्रश्न है? हमारे अधिवक्ताओं से बात करें।', offices: 'सभी कार्यालय और संपर्क विवरण',
     keep: 'और पढ़ें', more: 'हमारे', seeAll: 'सभी लेख देखें', back: 'सभी लेखों पर वापस', readIn: 'Read in English',
-    switch: 'भाषा', title: 'Blogs | Legal House — भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर हिंदी लेख',
-    description: 'भारतीय भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर Legal House के अधिवक्ताओं द्वारा लिखे गए सरल, प्रमाणिक हिंदी लेख, हर लेख में धारा और न्यायालयों के निर्णयों के संदर्भ के साथ।',
+    switch: 'भाषा', title: 'भूमि, संपत्ति और आपराधिक कानून पर हिंदी लेख | Legal House',
+    description: 'भारतीय भूमि, संपत्ति, आपराधिक और बैंकिंग कानून पर Legal House के अधिवक्ताओं के सरल हिंदी लेख, हर लेख में धारा और न्यायालय के निर्णयों के संदर्भ के साथ।',
     feed: 'भारतीय भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर हिंदी लेख',
     nudge: 'आपने हिन्दी चुनी है।', nudgeGo: 'यह पृष्ठ हिन्दी में पढ़ें',
   },
@@ -161,7 +161,7 @@ function header(lang, hrefs, current = 'blog') {
   const links = NAV.map((l) => `<a href="${l.blog ? LISTING[lang] : l.href}"${isCur(l) ? ' aria-current="page"' : ''}>${l.name}</a>`).join('');
   return `<a class="skip" href="#main">Skip to content</a>
 <div class="lh-chrome" lang="en">
-<div class="lh-top"><div class="wrap"><span class="appt"><span class="lbl">Request Appointment -</span><a href="tel:${PHONES[0].replace(/\s/g, '')}">${PHONES[0]}</a><span class="sep">;</span><a class="p2" href="tel:${PHONES[1].replace(/\s/g, '')}">${PHONES[1]}</a></span></div></div>
+<div class="lh-top"><div class="wrap"><span class="appt"><span class="lbl">Request Appointment:</span><a href="tel:${PHONES[0].replace(/\s/g, '')}">${PHONES[0]}</a><span class="sep">|</span><a class="p2" href="tel:${PHONES[1].replace(/\s/g, '')}">${PHONES[1]}</a></span></div></div>
 <header class="lh-bar"><div class="wrap">
   <a href="/" class="brand"><img src="/assets/legal-house-logo-full.png" alt="Legal House — Advocates &amp; Consultants" width="260" height="68"></a>
   <nav class="lh-nav" aria-label="Main">${links}<a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a></nav>
@@ -212,6 +212,14 @@ const SCRIPT = `<script>
     if(q)q.addEventListener('input',run);}
 })();
 </script>`;
+
+// Meta descriptions: whole sentences, kept within about 160 characters.
+function metaDesc(t, max = 160) {
+  const parts = t.match(/[^.!?।]+[.!?।]+(\s|$)|[^.!?।]+$/g) || [t];
+  let out = '';
+  for (const s of parts) { if ((out + s).trim().length > max) break; out += s; }
+  return (out || parts[0]).trim();
+}
 
 function head({ lang, title, description, canonical, type, image, imageAlt, themeColor, extra = '' }) {
   const feed = lang === 'hi' ? `${SITE}/blog/hi/feed.xml` : `${SITE}/blog/feed.xml`;
@@ -597,7 +605,7 @@ function buildAuthor(au, lang) {
     au.barMemberships && au.barMemberships.length ? [a.bars, esc(au.barMemberships.join(', '))] : PREVIEW ? [a.bars, `<span class="tbd">${a.barsTbd}</span>`] : null,
   ].filter(Boolean);
   const links = (au.sameAs || []).map((h) => `<a href="${h}" rel="noopener me" target="_blank">${h.includes('linkedin') ? `${ICON.linkedin} LinkedIn` : h.includes('instagram') ? `${ICON.instagram} Instagram` : h}</a>`).join('');
-  return `${head({ lang, title: `${title} | Legal House`, description: bio[0], canonical, type: 'profile', extra })}
+  return `${head({ lang, title: `${title} | Legal House`, description: metaDesc(bio[0]), canonical, type: 'profile', extra })}
 <body class="is-post is-author">
 ${header(lang, hrefs, 'about')}
 <main id="main">
