@@ -402,8 +402,10 @@ a { color: var(--gold-ink); }
 .cover-img { display: block; position: relative; aspect-ratio: 1200 / 630; background: var(--tc); overflow: hidden; }
 .cover-img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
 .card:hover .cover-img img { transform: scale(1.025); }
-.card.feature .cover-img { aspect-ratio: auto; min-height: 100%; }
-.card.feature .cover-img img { position: absolute; inset: 0; }
+.cover-img.t-midnight { --cbg: #0E1B2C; } .cover-img.t-forest { --cbg: #12302A; } .cover-img.t-oxblood { --cbg: #4A1621; }
+.cover-img.t-parchment { --cbg: #F2ECE0; } .cover-img.t-slate { --cbg: #29343E; }
+.card.feature .cover-img { aspect-ratio: auto; min-height: 100%; display: flex; align-items: center; background: var(--cbg, var(--tc)); }
+.card.feature .cover-img img { position: static; height: auto; aspect-ratio: 1200 / 630; }
 .card-body { padding: 20px 22px 18px; gap: 8px; }
 .card-meta { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); gap: 10px; }
 .card-meta .pill { background: none; padding: 0; border-radius: 0; color: var(--gold-ink); font-size: 12px; letter-spacing: 1.6px; font-weight: 700; }
