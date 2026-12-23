@@ -18,11 +18,11 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "title": "बेटे को मकान गिफ्ट कर दिया और अब वह देखभाल नहीं करता? क्या गिफ्ट डीड रद्द होकर मकान वापस मिल सकता है?",
-    "seoTitle": "बेटा देखभाल नहीं करता? वरिष्ठ नागरिक अधिनियम धारा 23 में गिफ्ट डीड कैसे रद्द कराएँ",
+    "seoTitle": "बेटा देखभाल नहीं करता? गिफ्ट डीड कैसे रद्द कराएँ",
     "short": "गिफ्ट डीड रद्द कराना",
     "coverHi": "गिफ्ट डीड",
     "coverEn": "Gift Deed",
-    "description": "देखभाल की शर्त पर दिया मकान वापस कैसे मिलता है? वरिष्ठ नागरिक अधिनियम की धारा 23, SDM के भरण-पोषण ट्रिब्यूनल में आवेदन, और सुप्रीम कोर्ट का 2025 का उर्मिला दीक्षित फैसला आसान भाषा में।",
+    "description": "देखभाल की शर्त पर दिया मकान वापस कैसे लें? वरिष्ठ नागरिक अधिनियम धारा 23, SDM ट्रिब्यूनल में आवेदन, बिना कोर्ट फीस, और सुप्रीम कोर्ट का 2025 का फैसला।",
     "keywords": [
       "गिफ्ट डीड कैसे रद्द करें",
       "बेटा देखभाल नहीं करता मकान वापस",
@@ -38,24 +38,32 @@
     ],
     "faqs": [
       {
-        "q": "गिफ्ट डीड में देखभाल की शर्त नहीं लिखी है, तब भी क्या रद्द हो सकती है?",
-        "a": "लिखी शर्त सबसे मज़बूत सबूत है। अलग वचन पत्र या उसी समय का कोई और लिखित वादा भी काम आता है। सुप्रीम कोर्ट ने शर्तों को बुज़ुर्गों के हित में पढ़ने को कहा है, पर हर केस अपने कागज़ों पर तय होता है।"
+        "q": "क्या माता-पिता उस बेटे से गिफ्ट किया मकान वापस ले सकते हैं जो अब देखभाल नहीं करता?",
+        "a": "हाँ, कई मामलों में। माता-पिता एवं वरिष्ठ नागरिकों का भरण-पोषण तथा कल्याण अधिनियम, 2007 की धारा 23(1) के अनुसार, अगर किसी वरिष्ठ नागरिक ने दान या अन्य तरीके से संपत्ति इस शर्त पर दी कि पाने वाला बुनियादी सुविधाएँ और देखभाल देगा, और वह मना करता है या चूकता है, तो हस्तांतरण धोखे, दबाव या अनुचित प्रभाव से हुआ माना जाता है। तब भरण-पोषण ट्रिब्यूनल उसे शून्य घोषित कर सकता है। उर्मिला दीक्षित बनाम सुनील शरण दीक्षित (2 जनवरी 2025) में सुप्रीम कोर्ट ने पुष्टि की कि ट्रिब्यूनल गिफ्ट डीड रद्द कर मकान वरिष्ठ नागरिक को लौटाने का आदेश दे सकता है।"
       },
       {
-        "q": "क्या ट्रिब्यूनल बेटे को घर से निकाल सकता है?",
-        "a": "हाँ। उर्मिला दीक्षित फैसले में सुप्रीम कोर्ट ने कहा कि ट्रिब्यूनल ज़रूरत पड़ने पर बेदखली और कब्जा लौटाने का आदेश दे सकता है।"
+        "q": "धारा 23 में गिफ्ट डीड रद्द कराने के लिए क्या साबित करना होता है?",
+        "a": "सुदेश छिकारा बनाम रामती देवी (6 दिसंबर 2022) में सुप्रीम कोर्ट ने कहा कि दो बातें दिखानी होती हैं: पहली, कि हस्तांतरण इस शर्त पर हुआ कि पाने वाला देखभाल और बुनियादी ज़रूरतें पूरी करेगा; और दूसरी, कि उसने ऐसा करने से मना किया या चूका। गिफ्ट डीड में लिखी शर्त सबसे मज़बूत सबूत है। अलग वचन पत्र, स्टांप पेपर पर वादा, या उसी समय हस्ताक्षरित कोई और दस्तावेज़ भी काम आ सकता है। उर्मिला दीक्षित (2025) में सुप्रीम कोर्ट ने जोड़ा कि यह अधिनियम बुज़ुर्गों की रक्षा के लिए है, इसलिए इन शर्तों को सख्ती से नहीं, बल्कि वरिष्ठ नागरिक के हित में पढ़ना चाहिए।"
       },
       {
-        "q": "क्या यह सिर्फ माता-पिता के लिए है?",
-        "a": "नहीं। 60 साल या अधिक उम्र का कोई भी व्यक्ति, जिसने देखभाल की शर्त पर संपत्ति दी हो, आवेदन कर सकता है।"
+        "q": "गिफ्ट डीड में देखभाल की शर्त नहीं लिखी है। क्या फिर भी रद्द हो सकती है?",
+        "a": "संभव है, पर यह कठिन होता है। गिफ्ट डीड में लिखी शर्त सबसे मज़बूत सबूत है, पर सुप्रीम कोर्ट ने माना है कि उसी समय दिया गया अलग वचन पत्र या देखभाल का कोई और लिखित वादा भी शर्त साबित कर सकता है। उर्मिला दीक्षित (2025) में बेटे ने गिफ्ट के दिन ही अलग वचन पत्र पर हस्ताक्षर किए थे, और यह पर्याप्त माना गया। अगर कोई लिखित वादा ही नहीं है, तो ट्रिब्यूनल आसपास के तथ्य देखता है, पर मामला कमज़ोर हो जाता है। अगर हस्तांतरण बिक्री था, या देखभाल की कोई शर्त थी ही नहीं, तो दस्तावेज़ रद्द कराने का दीवानी दावा जैसे दूसरे उपायों पर विचार करना पड़ सकता है।"
       },
       {
-        "q": "क्या इसमें कोर्ट फीस लगती है?",
-        "a": "भरण-पोषण ट्रिब्यूनल में आवेदन की कोई कोर्ट फीस नहीं है और मामला सारांश प्रक्रिया से चलता है।"
+        "q": "गिफ्ट डीड रद्द कराने के लिए कहाँ आवेदन करें, और क्या कोर्ट फीस लगती है?",
+        "a": "अपने अनुविभाग के भरण-पोषण ट्रिब्यूनल में आवेदन करें, जो मध्य प्रदेश में अनुविभागीय दंडाधिकारी (SDM) के कार्यालय में बैठता है। गिफ्ट डीड शून्य घोषित करने और कब्जा लौटाने की माँग करें, और उसी आवेदन में धारा 9 के तहत मासिक भरण-पोषण भी माँग सकते हैं। कोई कोर्ट फीस नहीं लगती, और ट्रिब्यूनल सारांश प्रक्रिया अपनाता है, इसलिए यह दीवानी दावे से काफी तेज़ है। गिफ्ट डीड की प्रमाणित प्रति, देखभाल का कोई लिखित वादा, उम्र का प्रमाण, और उपेक्षा का सबूत जैसे चिकित्सा कागज़, शिकायतें या संदेश लगाएँ। जो भी दाखिल करें उसकी प्रतियाँ रखें।"
       },
       {
-        "q": "अगर बेटे ने मकान आगे बेच दिया हो तो?",
-        "a": "तब खरीदार के अधिकार अलग से देखने होते हैं। ऐसे में जल्दी कागज़ दिखाकर सलाह लें।"
+        "q": "क्या भरण-पोषण ट्रिब्यूनल में वकील ले जा सकते हैं?",
+        "a": "नहीं। वरिष्ठ नागरिक अधिनियम की धारा 17 कहती है कि भरण-पोषण ट्रिब्यूनल या अपीलीय ट्रिब्यूनल के सामने किसी पक्ष का प्रतिनिधित्व विधि व्यवसायी नहीं करेगा। उद्देश्य है कि बुज़ुर्गों के लिए प्रक्रिया सरल और सस्ती रहे। इसलिए आवेदन और कागज़ शुरू से पूरे और स्पष्ट होने चाहिए, क्योंकि आप या परिवार का कोई सदस्य खुद मामला रखेगा। अधिवक्ता फिर भी सुनवाई से पहले आवेदन तैयार करने, सबूत व्यवस्थित करने और कानून समझाने में मदद कर सकते हैं। अगर मामला बाद में रिट याचिका से हाई कोर्ट जाए, तो वहाँ वकील के माध्यम से प्रतिनिधित्व हो सकता है।"
+      },
+      {
+        "q": "अगर भरण-पोषण ट्रिब्यूनल मेरा आवेदन खारिज कर दे, तो क्या करें?",
+        "a": "वरिष्ठ नागरिक धारा 16 के तहत ट्रिब्यूनल के आदेश के 60 दिन के भीतर अपीलीय ट्रिब्यूनल, जो मध्य प्रदेश में कलेक्टर है, में अपील कर सकते हैं। आदेश की प्रमाणित प्रति और मूल दस्तावेज़ लगाएँ। अपीलीय आदेश के बाद हाई कोर्ट में रिट याचिका का रास्ता है। अगर गिफ्ट डीड में देखभाल की कोई शर्त ही नहीं थी, या हस्तांतरण बिक्री था, तो दस्तावेज़ रद्द कराने का दीवानी दावा जैसे दूसरे रास्ते हो सकते हैं, जिनकी अपनी समय-सीमाएँ हैं। इंतज़ार न करें, क्योंकि इस बीच बेटा या पाने वाला व्यक्ति संपत्ति बेचने या गिरवी रखने की कोशिश कर सकता है।"
+      },
+      {
+        "q": "ट्रिब्यूनल के गिफ्ट डीड रद्द करने के बाद क्या होता है?",
+        "a": "आदेश की प्रमाणित प्रति तहसील और पंजीयन कार्यालय में दें, ताकि भू-अभिलेख में आपका नाम फिर से दर्ज हो और गिफ्ट शून्य दर्ज हो। संपत्ति खेती की ज़मीन हो, तो तहसीलदार के सामने अपने नाम नामांतरण का आवेदन दें। अगर व्यक्ति मकान खाली करने से मना करे, तो ट्रिब्यूनल बेदखली का आदेश देकर कब्जा आपको लौटा सकता है, जैसा सुप्रीम कोर्ट ने उर्मिला दीक्षित (2025) में कहा, और स्थानीय प्रशासन व पुलिस की मदद से आदेश लागू कराया जा सकता है। अगर संपत्ति पहले ही किसी और को बेची या गिरवी रखी जा चुकी है, तो उस व्यक्ति के अधिकार अलग से देखने होंगे, इसलिए जल्दी कागज़ दिखाकर सलाह लें।"
       }
     ],
     "sources": [
@@ -95,10 +103,10 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "title": "Gifted your house to your son and now he won't look after you? Can you cancel the gift deed and get it back?",
-    "seoTitle": "Son not looking after you? Cancel a gift deed under Section 23 of the Senior Citizens Act",
+    "seoTitle": "Son not caring for you? Cancel the gift deed",
     "short": "Cancelling a gift deed",
     "coverHi": "Gift Deed",
-    "description": "A senior citizen can take back property gifted on a promise of care. Section 23 of the Senior Citizens Act, how to apply to the Maintenance Tribunal, and the Supreme Court's 2025 ruling in Urmila Dixit.",
+    "description": "Gave your house to a child who stopped caring for you? How Section 23 of the Senior Citizens Act lets the Tribunal cancel the gift deed and return the house.",
     "keywords": [
       "cancel gift deed parents",
       "gift deed cancellation senior citizen",
@@ -114,24 +122,32 @@
     ],
     "faqs": [
       {
-        "q": "The gift deed doesn't mention care. Can it still be cancelled?",
-        "a": "A written condition is the strongest proof. A separate undertaking or another written promise made at the same time also helps. The Supreme Court has asked for the conditions to be read in favour of the elderly, but each case turns on its papers."
+        "q": "Can parents take back a house gifted to a son who no longer looks after them?",
+        "a": "Yes, in many cases. Under Section 23(1) of the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, if a senior citizen transferred property by gift or otherwise on the condition that the person receiving it would provide basic amenities and physical needs, and that person refuses or fails to do so, the transfer is deemed to have been made by fraud, coercion or undue influence. The Maintenance Tribunal can then declare it void. In Urmila Dixit v. Sunil Sharan Dixit (2 January 2025), the Supreme Court confirmed that the Tribunal can cancel the gift deed and order the house handed back to the senior citizen."
       },
       {
-        "q": "Can the Tribunal make my son leave the house?",
-        "a": "Yes. In Urmila Dixit the Supreme Court held that the Tribunal can order eviction and restore possession where needed."
+        "q": "What must be proved to cancel a gift deed under Section 23?",
+        "a": "In Sudesh Chhikara v. Ramti Devi (6 December 2022), the Supreme Court said two things must be shown: first, that the transfer was made on the condition that the person receiving it would provide care and basic needs; and second, that the person refused or failed to provide them. A condition written into the gift deed is the strongest proof. A separate undertaking, a promise on stamp paper, or another document signed at the same time can also serve. In Urmila Dixit (2025), the Supreme Court added that, because the Act protects the elderly, these conditions should be read in a way that favours the senior citizen, not strictly."
       },
       {
-        "q": "Is this only for parents?",
-        "a": "No. Anyone aged 60 or above who transferred property on a condition of care can apply."
+        "q": "The gift deed does not mention care. Can it still be cancelled?",
+        "a": "Possibly, but it is harder. A written condition in the gift deed is the strongest evidence, but the Supreme Court has accepted that a separate undertaking or other written promise of care made at the same time can also prove the condition. In Urmila Dixit (2025), the son had signed a separate undertaking on the day of the gift, and that was enough. If there is no written promise at all, the Tribunal looks at the surrounding facts, but the case becomes weaker. If the transfer was a sale, or there was never any condition of care, other remedies such as a civil suit to cancel the deed may need to be considered."
       },
       {
-        "q": "Is there a court fee?",
-        "a": "No court fee is charged on an application to the Maintenance Tribunal, and it follows a summary procedure."
+        "q": "Where do I apply to cancel a gift deed, and is there a court fee?",
+        "a": "Apply to the Maintenance Tribunal of your sub-division, which in Madhya Pradesh sits at the office of the Sub-Divisional Magistrate (SDM). Ask for the gift deed to be declared void and for possession to be restored, and you can claim monthly maintenance under Section 9 in the same application. No court fee is charged, and the Tribunal follows a summary procedure, so it is much quicker than a civil suit. Attach a certified copy of the gift deed, any written promise of care, proof of age, and proof of neglect such as medical papers, complaints or messages. Keep copies of everything you file."
       },
       {
-        "q": "What if the son has already sold the house?",
-        "a": "The buyer's rights then need separate examination. Get advice on the papers quickly."
+        "q": "Can I take a lawyer to the Maintenance Tribunal?",
+        "a": "No. Section 17 of the Senior Citizens Act says that no party to a proceeding before the Maintenance Tribunal or the Appellate Tribunal shall be represented by a legal practitioner. The idea is to keep the process simple and inexpensive for the elderly. So the application and documents need to be complete and clear from the start, because you or a family member will present the case yourselves. An advocate can still help you prepare the application, organise the evidence and explain the law before the hearing. If the matter later goes to the High Court by writ petition, you can be represented by counsel there."
+      },
+      {
+        "q": "What if the Maintenance Tribunal rejects my application?",
+        "a": "A senior citizen can appeal to the Appellate Tribunal, which in Madhya Pradesh is the Collector, within 60 days of the Tribunal's order under Section 16. Attach a certified copy of the order and the original documents. After the appellate order, a writ petition before the High Court is available. If the gift deed carried no condition of care at all, or the transfer was a sale, other routes such as a civil suit to cancel the deed may apply, and these have their own time limits. Do not wait, because the son or other recipient may try to sell or mortgage the property in the meantime."
+      },
+      {
+        "q": "What happens after the Tribunal cancels the gift deed?",
+        "a": "Take a certified copy of the order to the tehsil and the registration office, so your name is restored in the land records and the gift is noted as void. If the property is agricultural land, apply for mutation in your name before the Tehsildar. If the person refuses to leave the house, the Tribunal can order eviction and restore possession to you, as the Supreme Court held in Urmila Dixit (2025), and the order can be enforced with the help of the local administration and police. If the property was already sold or mortgaged to someone else, that person's rights need separate examination, so get advice on the papers quickly."
       }
     ],
     "sources": [
@@ -169,11 +185,11 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "title": "बैंक से नीलामी का नोटिस आया? घर या दुकान की नीलामी कैसे रोकें?",
-    "seoTitle": "बैंक नीलामी का नोटिस आया? SARFAESI में घर या दुकान की नीलामी कैसे रोकें",
+    "seoTitle": "बैंक नीलामी का नोटिस आया? नीलामी कैसे रोकें",
     "short": "बैंक नीलामी रोकना",
     "coverHi": "बैंक नीलामी",
     "coverEn": "Bank Auction",
-    "description": "SARFAESI नोटिस मिलने पर 60, 15, 45 और 30 दिन की समय-सीमाएँ, बैंक को आपत्ति, DRT में धारा 17 का आवेदन, और नीलामी नोटिस से पहले बकाया चुकाकर संपत्ति बचाने का अधिकार।",
+    "description": "SARFAESI नोटिस के बाद 60, 15, 45 और 30 दिन की समय-सीमाएँ, बैंक को आपत्ति, DRT में धारा 17 आवेदन और घर या दुकान की नीलामी रोकने के रास्ते।",
     "keywords": [
       "बैंक नीलामी कैसे रोकें",
       "SARFAESI नोटिस जवाब",
@@ -189,24 +205,32 @@
     ],
     "faqs": [
       {
-        "q": "क्या नीलामी नोटिस छपने के बाद भी पूरा पैसा देकर घर बच सकता है?",
-        "a": "सामान्य नियम है नहीं। सेलिर LLP और एम. राजेंद्रन फैसलों के अनुसार नोटिस छपते ही छुड़ाने का अधिकार खत्म हो जाता है। पर अगर नीलामी में नियम टूटे हों, जैसे खरीदार ने समय पर पैसा न दिया हो, तो बिक्री को चुनौती दी जा सकती है।"
+        "q": "क्या नीलामी नोटिस छपने के बाद पूरा बकाया देकर घर बचाया जा सकता है?",
+        "a": "सामान्य नियम है नहीं। 2016 में संशोधित SARFAESI अधिनियम की धारा 13(8) के अनुसार, उधारकर्ता नीलामी का नोटिस छपने से पहले पूरा बकाया, खर्च और शुल्क जमा करके बिक्री रोक सकता है। सेलिर LLP बनाम बाफना मोटर्स (2023) और एम. राजेंद्रन बनाम KPK ऑयल्स एंड प्रोटीन्स (2025) में सुप्रीम कोर्ट ने कहा कि नोटिस छपते ही यह अधिकार खत्म हो जाता है। इसलिए भुगतान, एकमुश्त समझौता या रीस्ट्रक्चरिंग उससे पहले कर लें। नोटिस के बाद एक रास्ता बचता है: अगर नीलामी में नियम टूटे हों, जैसे खरीदार ने देर से भुगतान किया, तो DRT में बिक्री को चुनौती दी जा सकती है। एम.आर. वसुमति (2026) में सुप्रीम कोर्ट ने ऐसी बिक्री रद्द कर उधारकर्ता को संपत्ति छुड़ाने दी।"
       },
       {
-        "q": "बैंक ने आपत्ति का जवाब नहीं दिया, तो?",
-        "a": "धारा 13(3A) में 15 दिन में कारण बताना बैंक की ज़िम्मेदारी है। जवाब न देना DRT में चुनौती का आधार बन सकता है।"
+        "q": "बैंक के धारा 13(2) नोटिस का जवाब कैसे दें?",
+        "a": "नोटिस में दिए 60 दिन के भीतर बैंक के प्राधिकृत अधिकारी को लिखित आपत्ति भेजें। धारा 13(3A) आपको बकाया, NPA घोषित करने या किसी और बिंदु पर आपत्ति का अधिकार देती है, और बैंक को 15 दिन में कारण सहित जवाब देना होता है। अच्छी आपत्ति में खाते के स्टेटमेंट से NPA की तारीख मिलाएँ, गलत ब्याज या शुल्क पर सवाल उठाएँ, नोटिस की गलतियाँ बताएँ, और कोई समझौता प्रस्ताव हो तो लिखें। रजिस्टर्ड या स्पीड पोस्ट और ईमेल से भेजें और सबूत रखें। आपत्ति अपने-आप बैंक की अगली कार्रवाई नहीं रोकती, पर बैंक का जवाब न देना या बिना कारण का जवाब बाद में DRT में आधार बन सकता है।"
       },
       {
-        "q": "क्या सीधे हाई कोर्ट जा सकते हैं?",
-        "a": "आम तौर पर नहीं। सत्यवती टंडन फैसले के अनुसार पहले DRT जाना होता है। बिल्कुल अधिकार-क्षेत्र से बाहर की कार्रवाई जैसे अपवाद ही रिट में सुने जाते हैं।"
+        "q": "बैंक की कार्रवाई के खिलाफ DRT में आवेदन की समय-सीमा क्या है?",
+        "a": "SARFAESI अधिनियम की धारा 17 का आवेदन बैंक की धारा 13(4) की कार्रवाई, जैसे कब्जा लेना या कब्जा नोटिस छापना, से 45 दिन के भीतर ऋण वसूली अधिकरण (DRT) में करना होता है। आवेदन उस DRT में होता है जिसके क्षेत्र में संपत्ति या बैंक शाखा है। DRT से 60 दिन में, बढ़ाकर कुल चार महीने में, फैसले की अपेक्षा है। अगर बैंक ने अधिनियम या नियम तोड़े हों, तो DRT कब्जा लौटाने या नीलामी रद्द करने का आदेश दे सकता है। कुछ मामलों में देरी माफ हो सकती है, पर उस पर भरोसा न करें। कब्जे के बाद 45 दिन सबसे अहम समय-सीमा है।"
       },
       {
-        "q": "क्या गारंटर की संपत्ति भी नीलाम हो सकती है?",
-        "a": "अगर गारंटर ने अपनी संपत्ति गिरवी रखी है, तो हाँ। गारंटर को भी वही नोटिस और वही अधिकार मिलते हैं।"
+        "q": "क्या बैंक नीलामी रोकने के लिए सीधे हाई कोर्ट जा सकते हैं?",
+        "a": "आम तौर पर नहीं। यूनाइटेड बैंक ऑफ इंडिया बनाम सत्यवती टंडन, (2010) 8 SCC 110 में सुप्रीम कोर्ट ने कहा कि जब धारा 17 में DRT का रास्ता मौजूद है, तो हाई कोर्ट को SARFAESI कार्रवाई के खिलाफ रिट आम तौर पर नहीं सुननी चाहिए, और बाद के फैसलों ने यही दोहराया है। हाई कोर्ट केवल असाधारण मामलों में दखल देता है, जैसे बिल्कुल अधिकार-क्षेत्र से बाहर की कार्रवाई, प्राकृतिक न्याय का स्पष्ट उल्लंघन, या धोखाधड़ी। DRT आवेदन की जगह रिट दाखिल करने से धारा 17 के 45 दिन निकल सकते हैं। सुरक्षित रास्ता है समय पर DRT में आवेदन, और सच में असाधारण मामले में ही सलाह लेकर हाई कोर्ट जाना।"
       },
       {
-        "q": "घर में किराएदार है तो?",
-        "a": "किराएदार के अधिकार उसके किरायेदारी की शर्तों पर निर्भर करते हैं। उसे भी धारा 17 में DRT में आवेदन का अधिकार है।"
+        "q": "क्या आवेदन करते ही DRT नीलामी रोक देता है?",
+        "a": "अपने-आप नहीं। DRT नीलामी या बिक्री रोकने का अंतरिम आदेश दे सकता है, पर वह देखता है कि आपका मामला मज़बूत है या नहीं, बैंक ने अधिनियम और नियम माने या नहीं, और सुविधा का संतुलन किस ओर है। व्यवहार में अधिकरण अक्सर इस शर्त पर अंतरिम राहत देते हैं कि उधारकर्ता बकाये का कुछ हिस्सा जमा करे, ताकि नेकनीयती दिखे। साफ गलतियाँ, जैसे बिक्री नोटिस और नीलामी के बीच 30 दिन न होना, आपत्ति का जवाब न मिलना, या मूल्यांकन से बहुत कम आरक्षित मूल्य, आपके पक्ष को मज़बूत करती हैं। नीलामी की तारीख से काफी पहले नोटिस, खाते का स्टेटमेंट, मूल्यांकन रिपोर्ट और आपत्ति पत्र के साथ आवेदन करें।"
+      },
+      {
+        "q": "क्या बैंक गारंटर की संपत्ति भी नीलाम कर सकता है?",
+        "a": "हाँ, अगर गारंटर ने अपनी संपत्ति बंधक (मॉर्गेज) रखकर प्रतिभूति दी है। SARFAESI अधिनियम में बंधक रखी संपत्ति के लिए गारंटर को उधारकर्ता माना जाता है, इसलिए बैंक उसे धारा 13(2) का नोटिस भेज सकता है, कब्जा ले सकता है और बेच सकता है। गारंटर को भी वही अधिकार मिलते हैं: 60 दिन में आपत्ति, नीलामी नोटिस से पहले बकाया जमा करना, और 45 दिन में धारा 17 का DRT आवेदन। बिना बंधक की केवल व्यक्तिगत गारंटी SARFAESI में लागू नहीं होती; तब बैंक को DRT या दीवानी अदालत में दावा करना होता है। गारंटर हैं तो ऋण खाते का स्टेटमेंट माँगें और देखें कि बैंक ने पहले दूसरी प्रतिभूति से वसूली की या नहीं।"
+      },
+      {
+        "q": "जिस संपत्ति की नीलामी हो रही है उसमें रहने वाले किराएदार का क्या होगा?",
+        "a": "किराएदार के अधिकार उसकी किरायेदारी पर निर्भर करते हैं। 2016 के संशोधन से जोड़ी गई धारा 17(4A) के तहत, बैंक कब्जा लेने की कोशिश करे तो किराएदार के दावे का फैसला DRT करता है। बंधक से पहले बनी वैध और पंजीकृत लीज़ वाले किराएदार को आम तौर पर उस किराएदार से ज़्यादा सुरक्षा मिलती है जिसे बंधक के बाद बैंक की सहमति के बिना रखा गया, और बैंक को हराने के लिए बनाई गई लीज़ टिकती नहीं। किराएदार भी प्रभावित व्यक्ति के रूप में धारा 17 में DRT आवेदन कर सकता है। किराएदार हैं तो किरायानामा, किराया रसीदें और पंजीकरण के कागज़ तैयार रखें। मालिक हैं तो किरायेदारी की जानकारी बैंक को जल्दी लिखित में दें।"
       }
     ],
     "sources": [
@@ -256,10 +280,10 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "title": "Got a bank auction notice for your home or shop? How can you stop the auction?",
-    "seoTitle": "Bank auction notice for your home or shop? How to stop a SARFAESI auction",
+    "seoTitle": "Bank auction notice? How to stop a SARFAESI sale",
     "short": "Stopping a bank auction",
     "coverHi": "Bank Auction",
-    "description": "The 60, 15, 45 and 30-day deadlines after a SARFAESI notice, how to object to the bank, when to apply to the DRT under Section 17, and your right to save the property by paying before the auction notice.",
+    "description": "The 60, 15, 45 and 30-day deadlines after a SARFAESI notice, how to object to the bank, and when the DRT can stop the auction of your home or shop.",
     "keywords": [
       "how to stop bank auction of property",
       "SARFAESI notice reply",
@@ -275,24 +299,32 @@
     ],
     "faqs": [
       {
-        "q": "Can I still save my house by paying in full after the auction notice is published?",
-        "a": "As a rule, no. Under Celir LLP and M. Rajendran, the right to redeem ends on publication. But if the auction broke the Rules, for example the buyer paid late, the sale can be challenged."
+        "q": "Can I still save my house by paying the full dues after the auction notice is published?",
+        "a": "As a rule, no. Under Section 13(8) of the SARFAESI Act, as amended in 2016, the borrower can stop a sale by tendering the full dues with costs and charges before the auction notice is published. In Celir LLP v. Bafna Motors (2023) and M. Rajendran v. KPK Oils and Proteins (2025), the Supreme Court held that this right ends on publication of the notice. So any payment, one-time settlement or restructuring should be done before that date. There is one opening after publication: if the auction itself broke the Rules, for example the buyer paid the balance late, the sale can be challenged before the DRT. In M.R. Vasumathi (2026) the Supreme Court set aside such a sale and let the borrower redeem."
       },
       {
-        "q": "The bank never replied to my objection. What now?",
-        "a": "Section 13(3A) requires reasons within 15 days. No reply can be a ground to challenge the bank's action before the DRT."
+        "q": "How do I reply to a Section 13(2) notice from the bank?",
+        "a": "Send a written objection to the bank's authorised officer within the 60 days the notice gives you. Section 13(3A) lets you object to the dues, the NPA classification or any other point, and the bank must reply with reasons within 15 days. A good objection checks the NPA date against your account statement, questions wrong interest or charges, points out defects in the notice, and records any settlement offer. Send it by registered post or speed post and by email, and keep the proof. The objection does not stop the bank's next step by itself, but a missing or bare reply from the bank can later be a ground before the DRT. Keep copies of every letter for that stage."
       },
       {
-        "q": "Can I go straight to the High Court?",
-        "a": "Usually not. After Satyawati Tondon, the DRT comes first. Writs are heard only in exceptional cases, such as action wholly without jurisdiction."
+        "q": "What is the time limit to apply to the DRT against the bank's action?",
+        "a": "An application under Section 17 of the SARFAESI Act must be filed before the Debts Recovery Tribunal within 45 days of the bank's measure under Section 13(4), such as taking possession or publishing the possession notice. You file before the DRT that has jurisdiction over the area where the property is located or where the bank branch is. The DRT is expected to decide within 60 days, extendable to four months in all. It can order the bank to return possession or set aside the auction if the bank broke the Act or the Rules. Delay can be condoned in some cases, but do not rely on it. The 45 days are the most important deadline after possession."
       },
       {
-        "q": "Can a guarantor's property be auctioned?",
-        "a": "Yes, if the guarantor mortgaged it. The guarantor gets the same notices and the same remedies."
+        "q": "Can I go straight to the High Court to stop a bank auction?",
+        "a": "Usually not. In United Bank of India v. Satyawati Tondon, (2010) 8 SCC 110, the Supreme Court held that a High Court should not normally hear a writ petition against SARFAESI action when the remedy before the DRT under Section 17 is available, and later rulings have repeated this. The High Court steps in only in exceptional cases, such as action taken wholly without jurisdiction, a clear breach of natural justice, or fraud. Filing a writ in place of a DRT application can waste the 45 days you have under Section 17. The safer course is to file before the DRT on time, and approach the High Court only on legal advice for a truly exceptional case."
       },
       {
-        "q": "What if there is a tenant in the property?",
-        "a": "The tenant's rights depend on the tenancy and its terms. A tenant can also apply to the DRT under Section 17."
+        "q": "Will the DRT stop the auction as soon as I apply?",
+        "a": "Not automatically. The DRT can grant an interim order stopping the auction or the sale, but it looks at whether you have a strong case, whether the bank followed the Act and the Rules, and the balance of convenience. In practice, tribunals often grant interim relief on condition that the borrower deposits part of the dues, to show good faith. Clear defects, such as no 30-day gap between the sale notice and the auction, a missing reply to your objection, or a reserve price far below the valuation, improve your chances. Apply well before the auction date with the notices, account statements, valuation reports and your objection letter, so the tribunal can hear you in time."
+      },
+      {
+        "q": "Can the bank auction a guarantor's property?",
+        "a": "Yes, if the guarantor gave the property as security by a mortgage. A guarantor is treated as a borrower under the SARFAESI Act for the property they mortgaged, so the bank can send them the Section 13(2) notice, take possession and sell. The guarantor gets the same rights as the borrower: to object within 60 days, to tender the dues before the auction notice, and to apply to the DRT under Section 17 within 45 days. A personal guarantee without any mortgage cannot be enforced under SARFAESI, and the bank must then sue before the DRT or a civil court. If you are a guarantor, ask for the loan account statement and check whether the bank tried other security first."
+      },
+      {
+        "q": "What happens to a tenant living in a property the bank wants to auction?",
+        "a": "A tenant's rights depend on the tenancy. Since the 2016 amendment, Section 17(4A) lets the DRT decide a tenant's claim when the bank tries to take possession. A tenant with a valid lease registered or created before the mortgage generally has stronger protection than one let in after the mortgage without the bank's consent, and a lease made only to defeat the bank will not stand. A tenant can apply to the DRT under Section 17 like any other person affected. If you are the tenant, keep your rent agreement, rent receipts and any registration papers ready. If you are the owner, tell the bank about the tenancy in writing early, because a hidden tenancy can weaken your own case."
       }
     ],
     "sources": [
@@ -340,11 +372,11 @@
     "published": "2026-12-22",
     "updated": "2026-12-22",
     "title": "बिल्डर ने तय तारीख पर फ्लैट का कब्जा नहीं दिया? ब्याज सहित पैसा वापस कैसे लें?",
-    "seoTitle": "बिल्डर ने फ्लैट का कब्जा नहीं दिया? RERA धारा 18 में ब्याज सहित रिफंड कैसे पाएँ",
+    "seoTitle": "फ्लैट का कब्जा नहीं मिला? RERA में रिफंड कैसे लें",
     "short": "फ्लैट के कब्जे में देरी",
     "coverHi": "कब्जे में देरी",
     "coverEn": "Flat Delay",
-    "description": "बिल्डर ने तय तारीख पर फ्लैट नहीं दिया? जानिए RERA धारा 18 में ब्याज सहित पूरा पैसा वापस या हर महीने की देरी का ब्याज कैसे मिलता है, शिकायत कैसे करें और आदेश न माने तो क्या करें।",
+    "description": "बिल्डर ने तय तारीख पर फ्लैट नहीं दिया? RERA धारा 18 में ब्याज सहित पूरा रिफंड या हर महीने देरी का ब्याज, और MP RERA में शिकायत कैसे करें।",
     "keywords": [
       "बिल्डर ने कब्जा नहीं दिया",
       "फ्लैट कब्जा देरी रिफंड",
@@ -360,20 +392,32 @@
     ],
     "faqs": [
       {
-        "q": "क्या बिल्डर रिफंड से GST या बुकिंग अमाउंट काट सकता है?",
-        "a": "धारा 18 में जमा की गई पूरी रकम लौटाने की बात है। बिल्डर किसी कटौती का दावा करे तो RERA अथॉरिटी तथ्यों के आधार पर फैसला करती है।"
+        "q": "बिल्डर ने समय पर फ्लैट का कब्जा नहीं दिया, तो क्या कर सकते हैं?",
+        "a": "रियल एस्टेट (विनियमन और विकास) अधिनियम, 2016 की धारा 18 बिल्डर के अनुबंध में दी गई कब्जे की तारीख चूकने पर आपको दो विकल्प देती है। आप परियोजना से हट सकते हैं और दी गई पूरी राशि निर्धारित ब्याज और मुआवज़े के साथ वापस ले सकते हैं। या परियोजना में बने रहकर कब्जा मिलने तक हर महीने की देरी का ब्याज ले सकते हैं। यह दावा अपने राज्य के RERA प्राधिकरण, मध्य प्रदेश में MP RERA, के सामने धारा 31 की शिकायत के रूप में करें। शुरुआत बिल्डर को पत्र या ईमेल से करें कि आप कौन-सा विकल्प चाहते हैं, और उनका जवाब अनुबंध और भुगतान रसीदों के साथ रखें।"
       },
       {
-        "q": "क्या होम लोन पर दिया ब्याज भी मिलेगा?",
-        "a": "रिफंड पर RERA ब्याज मिलता है। बैंक को दिया अतिरिक्त ब्याज मुआवजे के रूप में माँगा जा सकता है, जिसका फैसला केस के तथ्यों पर होता है।"
+        "q": "रिफंड लें या देरी के ब्याज के साथ परियोजना में बने रहें?",
+        "a": "यह परियोजना की प्रगति और घर की आपकी ज़रूरत पर निर्भर करता है। अगर इमारत लगभग तैयार है, बिल्डर काम कर रहा है और आप वही फ्लैट चाहते हैं, तो हर महीने का देरी ब्याज आम तौर पर बेहतर है, क्योंकि घर भी रहता है और इंतज़ार का मुआवज़ा भी मिलता है। अगर काम लंबे समय से रुका है, बिल्डर आर्थिक रूप से कमज़ोर दिखता है, या अब फ्लैट की ज़रूरत नहीं, तो ब्याज सहित रिफंड अक्सर सुरक्षित है। बाद में कब्जा लेने से देरी का दावा अपने-आप खत्म नहीं होता; सितंबर 2026 में इलाहाबाद उच्च न्यायालय ने फ्लैट ले चुके खरीदार के लिए भी देरी ब्याज बरकरार रखा।"
       },
       {
-        "q": "बिल्डर दिवालिया (IBC) प्रक्रिया में चला जाए तो?",
-        "a": "तब RERA की वसूली रुक सकती है, और दावा NCLT प्रक्रिया में रिज़ॉल्यूशन प्रोफेशनल के पास तय समय में देना होता है।"
+        "q": "क्या बिल्डर अनुबंध की किसी शर्त के आधार पर रिफंड देने से मना कर सकता है?",
+        "a": "आम तौर पर नहीं। न्यूटेक प्रमोटर्स एंड डेवलपर्स बनाम उत्तर प्रदेश राज्य (11 नवंबर 2021) में सुप्रीम कोर्ट ने कहा कि धारा 18 के तहत रिफंड का अधिकार आवंटी का बिना शर्त और पूर्ण अधिकार है। यह अप्रत्याशित घटनाओं या स्थगन आदेशों पर निर्भर नहीं, जब तक देरी खरीदार की वजह से न हुई हो। इसलिए बिल्डर के अनुबंध की एकतरफा शर्तें, जैसे लंबी अनुग्रह अवधि, बहुत कम देरी जुर्माना या 'कोई दावा नहीं' की शर्त, आपका वैधानिक अधिकार नहीं छीनतीं। ब्रोकरेज या कर जैसी किसी कटौती का दावा बिल्डर करे, तो RERA प्राधिकरण आपके मामले के तथ्यों पर उसे तय करता है।"
       },
       {
-        "q": "क्या प्लॉट खरीदारों पर भी यह लागू है?",
-        "a": "हाँ। RERA में अपार्टमेंट, प्लॉट और बिल्डिंग तीनों शामिल हैं।"
+        "q": "मध्य प्रदेश में बिल्डर के खिलाफ RERA शिकायत कैसे दर्ज करें?",
+        "a": "बिल्डर के विज्ञापनों, अपने अनुबंध या MP RERA वेबसाइट से परियोजना का RERA पंजीकरण नंबर निकालें। बिल्डर को लिखें कि कब्जे में देरी हुई है और आप रिफंड चाहते हैं या देरी ब्याज। फिर MP RERA पोर्टल पर धारा 31 की शिकायत दर्ज करें, और विक्रय अनुबंध, हर भुगतान रसीद, भुगतान दिखाने वाले बैंक स्टेटमेंट और पत्राचार लगाएँ। प्रपत्र और शुल्क राज्य के नियमों से तय होते हैं। सुनवाई में हर भुगतान की तारीखवार तालिका दें, ताकि ब्याज की सही गणना हो। अगर बिल्डर ने चालू परियोजना का पंजीकरण नहीं कराया, तो भी शिकायत दर्ज हो सकती है।"
+      },
+      {
+        "q": "फ्लैट में देरी के लिए RERA जाएँ या उपभोक्ता आयोग?",
+        "a": "आप चुन सकते हैं। इंपीरिया स्ट्रक्चर्स लिमिटेड बनाम अनिल पटनी (2 नवंबर 2020) में सुप्रीम कोर्ट ने कहा कि RERA उपभोक्ता आयोग का रास्ता बंद नहीं करता, और खरीदार किसी में भी जा सकता है। धारा 18 के रिफंड और देरी ब्याज के लिए RERA सीधा रास्ता है, और उसके आदेश की वसूली कलेक्टर से हो सकती है। उपभोक्ता आयोग उत्पीड़न और मानसिक पीड़ा का मुआवज़ा भी दे सकता है, और व्यापक दावा चाहने वाले खरीदारों के लिए उपयुक्त हो सकता है। एक ही राहत के लिए दोनों जगह एक साथ न जाएँ। आप क्या चाहते हैं और आपके क्षेत्र में कौन-सा मंच कितनी जल्दी फैसला कर रहा है, इस आधार पर चुनें।"
+      },
+      {
+        "q": "बिल्डर RERA का आदेश न माने, तो क्या होगा?",
+        "a": "RERA की धारा 40 के तहत प्राधिकरण बिल्डर से राशि भू-राजस्व के बकाये की तरह वसूल सकता है, यानी कलेक्टर के माध्यम से, बिल्डर की संपत्ति की कुर्की सहित। धारा 63 के तहत प्राधिकरण के आदेश न मानने वाले बिल्डर पर परियोजना लागत के 5% तक जुर्माना लग सकता है। आदेश में दिया भुगतान का समय बीतते ही प्राधिकरण को निष्पादन और वसूली का आवेदन दें। दोनों में से कोई भी पक्ष आदेश मिलने के 60 दिन के भीतर धारा 44 के तहत रियल एस्टेट अपीलीय अधिकरण में अपील कर सकता है, और अपील के लिए बिल्डर को राशि का एक हिस्सा जमा करना होता है।"
+      },
+      {
+        "q": "रिफंड लेने पर क्या होम लोन पर दिया ब्याज भी वापस मिलेगा?",
+        "a": "धारा 18 का RERA ब्याज बिल्डर को दी गई राशि पर, हर भुगतान की तारीख से रिफंड तक, राज्य के नियमों में तय दर पर मिलता है, जो अक्सर SBI की उच्चतम सीमांत लागत ऋण दर से 2% अधिक होती है। होम लोन पर बैंक को दिया अतिरिक्त ब्याज अपने-आप वापस नहीं मिलता, पर आप उसे मुआवज़े के रूप में माँग सकते हैं, और प्राधिकरण सबूतों के आधार पर मामले-दर-मामले तय करता है। अगर लोन बैंक और बिल्डर के साथ त्रिपक्षीय अनुबंध पर था, तो रिफंड पहले लोन चुकाने में जा सकता है। सुनवाई के लिए लोन स्टेटमेंट और त्रिपक्षीय अनुबंध तैयार रखें।"
       }
     ],
     "sources": [
@@ -419,10 +463,10 @@
     "published": "2026-12-22",
     "updated": "2026-12-22",
     "title": "Builder missed your flat's possession date? How do you get your money back with interest?",
-    "seoTitle": "Builder delayed your flat's possession? Get a refund or interest under RERA Section 18",
+    "seoTitle": "Flat possession delayed? Get a RERA refund",
     "short": "Delayed flat possession",
     "coverHi": "Flat Delay",
-    "description": "Builder missed the possession date? When you can take a full refund with interest or monthly delay interest under RERA Section 18, how to file a RERA complaint, and what if the builder ignores the order.",
+    "description": "Builder missed the possession date? How Section 18 of RERA gives you a full refund with interest, or monthly delay interest, and how to file the complaint.",
     "keywords": [
       "builder delayed possession",
       "flat possession delay refund",
@@ -439,20 +483,32 @@
     ],
     "faqs": [
       {
-        "q": "Can the builder deduct GST or the booking amount from the refund?",
-        "a": "Section 18 speaks of returning the full amount received. If the builder claims any deduction, the RERA authority decides it on the facts."
+        "q": "What can I do if the builder has not given possession of my flat on time?",
+        "a": "Section 18 of the Real Estate (Regulation and Development) Act, 2016 gives you two choices when the builder misses the possession date in your agreement for sale. You can withdraw from the project and get back the full amount you paid, with interest at the prescribed rate and compensation. Or you can stay in the project and get interest for every month of delay until possession. File the claim as a complaint under Section 31 before your State's RERA authority, which in Madhya Pradesh is MP RERA. Start by writing to the builder by letter or email, saying which option you want, and keep their reply with your agreement and payment receipts."
       },
       {
-        "q": "Will I get back the interest I paid on my home loan?",
-        "a": "RERA interest is paid on the refund. Extra interest paid to the bank can be claimed as compensation, decided case by case."
+        "q": "Should I take a refund or stay in the project with delay interest?",
+        "a": "It depends on how far the project has progressed and how much you still want the home. If the building is nearly complete, the builder is working and you want that flat, monthly delay interest usually makes more sense, because you keep the home and are compensated for the wait. If work has stopped for a long time, the builder looks financially weak, or you no longer need the flat, a refund with interest is often safer. Taking possession later does not automatically end your claim for the delay; in September 2026 the Allahabad High Court upheld delay interest for a buyer who had already accepted the flat."
       },
       {
-        "q": "What if the builder goes into insolvency (IBC)?",
-        "a": "RERA recovery may pause, and your claim has to be filed with the resolution professional in the NCLT process within the time set."
+        "q": "Can the builder rely on a clause in the agreement to deny me a refund?",
+        "a": "Generally no. In Newtech Promoters and Developers v. State of U.P. (11 November 2021), the Supreme Court held that the refund right under Section 18 is an unconditional and absolute right of the allottee. It does not depend on unforeseen events or stay orders, unless the delay was caused by the buyer. So one-sided clauses in the builder's agreement, such as a long grace period, a very low delay penalty or a 'no claim' clause, do not take away your statutory right. The RERA authority decides any deduction the builder claims, such as brokerage or taxes, on the facts of your case."
       },
       {
-        "q": "Does this cover plot buyers?",
-        "a": "Yes. RERA covers apartments, plots and buildings."
+        "q": "How do I file a RERA complaint against a builder in Madhya Pradesh?",
+        "a": "Find the project's RERA registration number on the builder's advertisements, your agreement or the MP RERA website. Write to the builder that possession is late and say whether you want a refund or delay interest. Then file a complaint under Section 31 on the MP RERA portal, attaching the agreement for sale, every payment receipt, bank statements showing payments, and your correspondence. The form and fee are set by the State's rules. At the hearing, give a dated table of every payment so the interest is worked out correctly. A complaint can be filed even if the builder failed to register an ongoing project."
+      },
+      {
+        "q": "Should I go to RERA or the consumer commission for a delayed flat?",
+        "a": "You can choose. In Imperia Structures Ltd. v. Anil Patni (2 November 2020), the Supreme Court held that RERA does not shut out the consumer commission, and the buyer may approach either. RERA is the direct route for refund and delay interest under Section 18, and its orders can be recovered through the Collector. The consumer commission can also award compensation for harassment and mental agony, and may suit buyers who want a broader claim. Do not pursue the same relief in both forums at the same time. Choose based on what you want and how quickly each forum is deciding cases in your area."
+      },
+      {
+        "q": "What if the builder does not obey the RERA order?",
+        "a": "Under Section 40 of RERA, the authority can recover the amount from the builder as arrears of land revenue, which means recovery through the Collector, including attachment of the builder's property. Under Section 63, a builder who fails to comply with the authority's orders can face a penalty of up to 5% of the project cost. Apply to the authority for execution and recovery as soon as the time for payment in the order has passed. Either side can appeal against the order to the Real Estate Appellate Tribunal under Section 44, within 60 days of receiving it, and the builder must deposit part of the amount to appeal."
+      },
+      {
+        "q": "Will I get back the interest I paid on my home loan if I take a refund?",
+        "a": "RERA interest under Section 18 is paid on the amount you paid to the builder, from the date of each payment until the refund, at the rate fixed by your State's rules, often the SBI highest marginal cost of lending rate plus 2%. Extra interest you paid to the bank on your home loan is not automatically refunded, but you can claim it as compensation, and the authority decides it case by case based on evidence. If the loan was under a tripartite agreement with the bank and builder, the refund may first go to clear the loan. Keep your loan statements and the tripartite agreement ready for the hearing."
       }
     ],
     "sources": [
@@ -491,11 +547,11 @@
     "published": "2026-12-22",
     "updated": "2026-12-22",
     "title": "ऑनलाइन फ्रॉड में खाते से पैसे कट गए? 1930 और बैंक से पैसा वापस कैसे पाएँ?",
-    "seoTitle": "ऑनलाइन फ्रॉड में पैसे कट गए? 1930 और बैंक से पैसा वापस कैसे पाएँ",
+    "seoTitle": "ऑनलाइन फ्रॉड में पैसे कटे? वापस कैसे पाएँ",
     "short": "ऑनलाइन फ्रॉड में पैसा वापस",
     "coverHi": "ऑनलाइन फ्रॉड",
     "coverEn": "Online Fraud",
-    "description": "UPI, कार्ड या OTP फ्रॉड में पैसे गए? पहले घंटे में क्या करें, 1930 पर शिकायत से पैसा कैसे रुकता है, 1 जनवरी 2027 से RBI का नया 5 दिन का नियम और फ्रीज़ पैसा कैसे वापस मिलता है।",
+    "description": "UPI, कार्ड या OTP फ्रॉड में पैसा गया? पहले घंटे में 1930 पर शिकायत, बैंक को सूचना, RBI के नए नियमों में रिफंड, और रोका गया पैसा वापस कैसे आता है।",
     "keywords": [
       "ऑनलाइन फ्रॉड पैसा वापस",
       "1930 साइबर शिकायत",
@@ -511,16 +567,32 @@
     ],
     "faqs": [
       {
-        "q": "मैंने खुद OTP बताया था, क्या फिर भी पैसा मिलेगा?",
-        "a": "इसे ग्राहक की लापरवाही माना जा सकता है, पर 1930 पर तुरंत शिकायत से पैसा फ्रीज़ हो सकता है, और 1 जनवरी 2027 से ₹50,000 तक के नुकसान पर नई 85% वाली राहत भी लागू हो सकती है।"
+        "q": "ऑनलाइन धोखाधड़ी में पैसा जाने के तुरंत बाद क्या करें?",
+        "a": "तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर 'Report Financial Fraud' में शिकायत करें, और पावती संख्या नोट करें। साथ ही बैंक के ऐप, ईमेल या शाखा के माध्यम से बैंक को धोखाधड़ी की सूचना दें, कार्ड और UPI ब्लॉक कराएँ, और बैंक की शिकायत संख्या रखें। हर सबूत संभालें: SMS अलर्ट, लेनदेन (UTR) नंबर, कॉल करने वाले का नंबर, चैट और स्क्रीनशॉट। पासवर्ड और PIN बदलें, और जो स्क्रीन-शेयरिंग ऐप डाउनलोड कराया गया था उसे हटाएँ। ठग कुछ ही मिनटों में पैसा आगे भेज देते हैं, इसलिए पहला घंटा सबसे अहम है। जल्दी शिकायत से पैसा उसी खाते में रुकने की सबसे अच्छी संभावना रहती है।"
       },
       {
-        "q": "साइबर पुलिस ने मेरा ही खाता फ्रीज़ कर दिया, क्या करूँ?",
-        "a": "बैंक और संबंधित पुलिस से कारण और आदेश लिखित में माँगें। बिना आधार पूरा खाता फ्रीज़ हो तो कोर्ट से राहत ली जा सकती है।"
+        "q": "1930 पर शिकायत से पैसा वापस मिलने में कैसे मदद होती है?",
+        "a": "1930 हेल्पलाइन और राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल गृह मंत्रालय के भारतीय साइबर अपराध समन्वय केंद्र द्वारा चलाए जाते हैं। आपकी शिकायत सीधे उन बैंकों और वॉलेट तक जाती है जिनमें पैसा पहुँचा, ताकि वे निकासी या आगे भेजे जाने से पहले उन खातों में राशि रोक सकें। राशि रुकने का मतलब यह नहीं कि पैसा अपने-आप लौट आएगा। यह जाँच करने वाली पुलिस के लेनदेन की पुष्टि करने और आम तौर पर मजिस्ट्रेट के आदेश के बाद ही आपको मिलता है। पर जल्दी शिकायत न हो, तो पैसा अक्सर निकल चुका होता है। पावती संख्या संभालकर रखें, बैंक, पुलिस और अदालत यह माँगेंगे।"
       },
       {
-        "q": "क्या शिकायत किसी भी शहर से हो सकती है?",
-        "a": "हाँ। 1930 और cybercrime.gov.in पूरे भारत में काम करते हैं।"
+        "q": "क्या ऑनलाइन धोखाधड़ी में गया पैसा बैंक वापस करेगा?",
+        "a": "यह इस पर निर्भर करता है कि गलती किसकी थी और आपने कितनी जल्दी सूचना दी। RBI के 24 जून 2026 के संशोधित नियमों के अनुसार, 1 जनवरी 2027 से होने वाले लेनदेन में, अगर धोखाधड़ी बैंक की अपनी गलती से हुई, तो आपकी कोई देनदारी नहीं। तीसरे पक्ष की सेंधमारी में, जहाँ न आपकी गलती है न बैंक की, 5 कैलेंडर दिन के भीतर बैंक को सूचना देने पर आपकी देनदारी शून्य है और राशि वापस होती है। अगर आपकी लापरवाही थी, जैसे OTP बताना, तो सूचना देने तक नुकसान आपका, उसके बाद का बैंक का। लापरवाही साबित करने का भार बैंक पर है, और उसे 45 कैलेंडर दिन में घरेलू शिकायत निपटानी होती है।"
+      },
+      {
+        "q": "मैंने खुद OTP बता दिया था। क्या फिर भी पैसा वापस मिल सकता है?",
+        "a": "संभव है। OTP बताना ग्राहक की लापरवाही माना जा सकता है, इसलिए सूचना देने से पहले के नुकसान के लिए बैंक ज़िम्मेदार न हो। पर 1930 पर जल्दी शिकायत से पैसा ठग के खाते में रुक सकता है, और वह मजिस्ट्रेट के आदेश से आपको लौटाया जा सकता है। RBI के नए नियम ग्राहक की अपनी लापरवाही से हुए छोटे नुकसान के लिए एक बार की राहत भी देते हैं, 1 जनवरी 2027 से नए नियमों के पहले वर्ष की धोखाधड़ी के लिए: जिस व्यक्ति का कुल नुकसान ₹50,000 तक है, उसे शुद्ध नुकसान का 85% या ₹25,000, जो कम हो, मिल सकता है, अगर 5 कैलेंडर दिन के भीतर 1930 या पोर्टल और बैंक दोनों को सूचना दी गई हो।"
+      },
+      {
+        "q": "रोका गया पैसा मेरे बैंक खाते में वापस कैसे आता है?",
+        "a": "ठग के खाते में रोका गया पैसा अपने-आप वापस नहीं आता। आम तौर पर पीड़ित भारतीय नागरिक सुरक्षा संहिता की धारा 497 (पुरानी CrPC की धारा 451) के तहत मजिस्ट्रेट को संपत्ति, यहाँ रोकी गई राशि, की अंतरिम सुपुर्दगी का आवेदन देता है। आवेदन के साथ 1930 या पोर्टल की शिकायत संख्या, कटौती दिखाने वाला बैंक स्टेटमेंट, FIR या पुलिस रिपोर्ट, और राशि रोके जाने की बैंक की पुष्टि लगती है। अदालत पुलिस को सुनकर राशि जारी करने का आदेश देती है। फिर आप वह आदेश उस बैंक को देते हैं जिसके पास पैसा रुका है, और वह आपके खाते में जारी कर देता है। पूरे कागज़ होने से यह काम काफी तेज़ होता है।"
+      },
+      {
+        "q": "ऑनलाइन धोखाधड़ी में FIR करें, या 1930 की शिकायत काफी है?",
+        "a": "छोटी राशि में 1930 या पोर्टल की शिकायत अक्सर कार्रवाई शुरू करने के लिए काफी होती है, क्योंकि यह साइबर सेल तक पहुँचती है। बड़ी राशि में, या जब रोका गया पैसा छुड़ाने के लिए मजिस्ट्रेट का आदेश चाहिए, तो थाने या साइबर सेल में FIR भी दर्ज कराएँ। ऑनलाइन ठगी भारतीय न्याय संहिता की धारा 318 (धोखाधड़ी) और सूचना प्रौद्योगिकी अधिनियम की धारा 66C और 66D (पहचान की चोरी और कंप्यूटर से प्रतिरूपण द्वारा धोखाधड़ी) के तहत संज्ञेय अपराध है। पुलिस दर्ज न करे, तो पुलिस अधीक्षक को लिखें और फिर धारा 175(3) BNSS के तहत मजिस्ट्रेट को आवेदन दें। FIR में 1930 की पावती संख्या लिखें।"
+      },
+      {
+        "q": "अगर बैंक मेरी धोखाधड़ी की शिकायत खारिज कर दे या जवाब न दे, तो क्या करें?",
+        "a": "बैंक से उसका निर्णय कारण सहित लिखित में माँगें। RBI के नियमों के अनुसार बैंक को घरेलू धोखाधड़ी की शिकायत 45 कैलेंडर दिन में, और विदेशी लेनदेन की 60 दिन में निपटानी होती है, और आपकी लापरवाही साबित करने का भार बैंक पर है। अगर बैंक दावा खारिज कर दे, शिकायत के 30 दिन में जवाब न दे, या आप जवाब से संतुष्ट न हों, तो RBI के ऑनलाइन शिकायत पोर्टल से RBI लोकपाल को शिकायत कर सकते हैं। लोकपाल की सेवा निःशुल्क है। बैंक को दी शिकायत, बैंक का जवाब, 1930 की पावती और अपने स्टेटमेंट लगाएँ। बड़े दावे के लिए उपभोक्ता आयोग भी जा सकते हैं।"
       }
     ],
     "sources": [
@@ -562,10 +634,10 @@
     "published": "2026-12-22",
     "updated": "2026-12-22",
     "title": "Lost money to an online fraud? How do you get it back through 1930 and your bank?",
-    "seoTitle": "Lost money in an online fraud? How to get it back through 1930 and your bank",
+    "seoTitle": "Lost money to online fraud? How to get it back",
     "short": "Online fraud money back",
     "coverHi": "Online Fraud",
-    "description": "Money taken by UPI, card or OTP fraud? What to do in the first hour, how 1930 freezes the money, RBI's new 5-day zero-liability rule from 1 January 2027, and how frozen money is released.",
+    "description": "Lost money to UPI, card or OTP fraud? What to do in the first hour, how 1930 freezes the money, RBI's new refund rules, and how frozen money comes back.",
     "keywords": [
       "online fraud money back",
       "1930 cyber complaint",
@@ -581,16 +653,32 @@
     ],
     "faqs": [
       {
-        "q": "I shared the OTP myself. Can I still get money back?",
-        "a": "That may count as customer negligence, but a quick 1930 complaint can still freeze the money, and from 1 January 2027 the new 85% relief may apply to losses up to ₹50,000."
+        "q": "What should I do immediately after losing money to an online fraud?",
+        "a": "Call the National Cyber Crime Helpline 1930 or file under 'Report Financial Fraud' on cybercrime.gov.in at once, and note the acknowledgement number. At the same time, report the fraud to your bank through its app, email or branch, block your card and UPI, and keep the bank's complaint number. Save every piece of evidence: SMS alerts, transaction (UTR) numbers, the caller's number, chats and screenshots. Change your passwords and PINs, and uninstall any screen-sharing app you were asked to download. Fraudsters move money on within minutes, so the first hour matters most. A quick report gives the best chance of the money being frozen in the account it reached."
       },
       {
-        "q": "Cyber police froze my own account. What now?",
-        "a": "Ask the bank and the police in writing for the reason and the order. If the whole account is frozen without basis, you can seek relief from the court."
+        "q": "How does a 1930 complaint help get my money back?",
+        "a": "The 1930 helpline and the National Cyber Crime Reporting Portal are run by the Indian Cyber Crime Coordination Centre under the Ministry of Home Affairs. Your complaint goes directly to the banks and wallets that received the money, so they can put the amount on hold in those accounts before it is withdrawn or moved again. A hold does not mean the money comes back automatically. It is released to you only after the investigating police verify the trail and, usually, a Magistrate passes an order. But without a fast report, the money is often gone. Keep the acknowledgement number, because the bank, the police and the court will ask for it."
       },
       {
-        "q": "Can I report from any city?",
-        "a": "Yes. 1930 and cybercrime.gov.in work across India."
+        "q": "Will my bank refund money lost in an online fraud?",
+        "a": "It depends on who was at fault and how fast you reported. Under RBI's amended rules of 24 June 2026, for transactions from 1 January 2027, you have zero liability if the fraud resulted from the bank's own fault. For a third-party breach where neither you nor the bank was at fault, you have zero liability and the amount is reversed if you report it to the bank within 5 calendar days. If you were negligent, for example by sharing an OTP, you bear the loss until you report it, and the bank bears any loss after that. The bank must prove your negligence and resolve a domestic complaint within 45 calendar days."
+      },
+      {
+        "q": "I shared the OTP myself. Can I still get any money back?",
+        "a": "Possibly. Sharing an OTP can be treated as customer negligence, so the bank may not be liable for the loss before you report it. But a quick 1930 complaint can still freeze the money in the fraudster's account, and that money can be returned to you through a Magistrate's order. RBI's new rules also give one-time relief for small losses caused by the customer's own negligence, for frauds in the first year of the new rules from 1 January 2027: an individual whose gross loss is up to ₹50,000 can get 85% of the net loss or ₹25,000, whichever is less, if the fraud is reported both to 1930 or the portal and to the bank within 5 calendar days."
+      },
+      {
+        "q": "How does frozen money come back to my bank account?",
+        "a": "Money held in the fraudster's account does not come back on its own. Usually, the victim applies to the Magistrate under Section 497 of the Bharatiya Nagarik Suraksha Sanhita (earlier Section 451 of the CrPC) for interim custody of the property, here the frozen amount. The application is supported by the 1930 or portal complaint number, your bank statements showing the debit, the FIR or police report, and the bank's confirmation of the hold. The court hears the police and then passes an order directing release. You then give the order to the bank holding the money, which releases it to your account. A complete set of papers speeds this up considerably."
+      },
+      {
+        "q": "Should I file an FIR for an online fraud, or is the 1930 complaint enough?",
+        "a": "For small amounts, the 1930 or portal complaint is often enough to start action, because it reaches the cyber cell. For larger amounts, or when you need a Magistrate's order to release frozen money, also file an FIR at the police station or cyber cell. Online cheating is a cognizable offence under Section 318 of the Bharatiya Nyaya Sanhita (cheating) and Sections 66C and 66D of the Information Technology Act (identity theft and cheating by personation using a computer). If the police refuse to register it, write to the Superintendent of Police and then apply to the Magistrate under Section 175(3) BNSS. Mention your 1930 acknowledgement number in the FIR."
+      },
+      {
+        "q": "What if the bank rejects my fraud complaint or does not reply?",
+        "a": "Ask the bank for its decision in writing, with the reason. Under RBI's rules, the bank must resolve a domestic fraud complaint within 45 calendar days, or 60 days for a cross-border transaction, and the burden of proving your negligence is on the bank. If the bank rejects your claim, does not reply within 30 days of your complaint, or you are not satisfied with its answer, you can complain to the RBI Ombudsman through the RBI's online complaint portal. The Ombudsman's service is free. Attach your bank complaint, the bank's reply, the 1930 acknowledgement and your statements. You can also approach the consumer commission for a larger claim."
       }
     ],
     "sources": [
@@ -635,13 +723,13 @@
     "published": "2026-12-21",
     "updated": "2026-12-21",
     "title": "किसी ने आपकी जमीन की फर्जी रजिस्ट्री करा दी? रजिस्ट्री रद्द कैसे कराएँ?",
-    "seoTitle": "जमीन की फर्जी रजिस्ट्री? रजिस्ट्री रद्द कैसे कराएँ: धारा 31, विशिष्ट अनुतोष अधिनियम",
+    "seoTitle": "जमीन की फर्जी रजिस्ट्री? रद्द कैसे कराएँ",
     "short": "फर्जी रजिस्ट्री रद्द कैसे कराएँ",
     "coverHi": "फर्जी रजिस्ट्री",
     "coverEn": "Fake Registry",
     "titleEn": "Someone sold your land with a fake registry? How do you get the sale deed cancelled?",
     "summaryEn": "Your land sold by someone else on forged papers? The registrar can't cancel the deed. Civil suit for cancellation or declaration, the 3-year limit, objecting to mutation, and a forgery FIR under the BNS.",
-    "description": "आपकी जमीन किसी और ने फर्जी दस्तावेज से बेच दी? रजिस्ट्रार रजिस्ट्री रद्द नहीं कर सकता; सिविल कोर्ट में रद्दीकरण या घोषणा का वाद, 3 साल की समय-सीमा, नामांतरण पर आपत्ति और BNS में जालसाजी की FIR।",
+    "description": "आपकी जमीन किसी ने फर्जी कागज़ से बेच दी? रजिस्ट्रार रजिस्ट्री रद्द नहीं कर सकता। धारा 31 का दावा, निषेधाज्ञा, FIR और समय-सीमा की पूरी जानकारी।",
     "keywords": [
       "फर्जी रजिस्ट्री कैसे रद्द करें",
       "जमीन की फर्जी रजिस्ट्री",
@@ -657,20 +745,32 @@
     ],
     "faqs": [
       {
-        "q": "फर्जी रजिस्ट्री से खरीदने वाले को क्या हक मिलता है?",
-        "a": "जिसके पास स्वामित्व नहीं था, वह बेहतर हक नहीं दे सकता। फर्जी दस्तावेज से खरीदार को असली मालिक के विरुद्ध स्वामित्व नहीं मिलता; उसका उपाय बेचने वाले के विरुद्ध है।"
+        "q": "क्या रजिस्ट्री कार्यालय मेरी ज़मीन की फर्जी रजिस्ट्री रद्द कर सकता है?",
+        "a": "नहीं। सत्य पाल आनंद बनाम मध्य प्रदेश राज्य (2016) में सुप्रीम कोर्ट ने कहा कि पंजीकरण अधिनियम, 1908 उप-पंजीयक को पंजीकृत दस्तावेज़ रद्द करने का अधिकार नहीं देता। फिर भी रजिस्ट्री कार्यालय में लिखित शिकायत उपयोगी है, क्योंकि इससे रिकॉर्ड बनता है कि आपने जल्दी आपत्ति की। पर दस्तावेज़ केवल सक्षम दीवानी अदालत रद्द कर सकती है। इसलिए शुरुआत उप-पंजीयक कार्यालय से विक्रय पत्र की प्रमाणित प्रति लेकर करें, और देखें कि विक्रेता कौन दिखाया गया है, किसके हस्ताक्षर, फोटो और पहचान पत्र लगे हैं, और गवाह कौन हैं। यही बातें तय करती हैं कि कौन-सा दावा करना है और पुलिस शिकायत को आधार देती हैं।"
       },
       {
-        "q": "क्या केवल FIR से रजिस्ट्री रद्द हो जाएगी?",
-        "a": "नहीं। आपराधिक केस दोषी को सजा देता है; विक्रय पत्र रद्द करने का आदेश सिविल कोर्ट देता है।"
+        "q": "फर्जी विक्रय पत्र रद्द कराने के लिए कौन-सा दावा करें?",
+        "a": "यह इस पर निर्भर करता है कि दस्तावेज़ में विक्रेता के रूप में आपका नाम है या नहीं। अगर किसी ने आपके हस्ताक्षर जाली बनाए या आप बनकर पेश हुआ, यानी दस्तावेज़ आपके द्वारा हस्ताक्षरित दिखता है, तो विशिष्ट अनुतोष अधिनियम की धारा 31 के तहत रद्दीकरण का दावा, घोषणा और स्थायी निषेधाज्ञा के साथ करें। अगर किसी और ने आपकी ज़मीन अपनी बताकर बेची और आप दस्तावेज़ के पक्षकार ही नहीं हैं, तो धारा 34 के तहत यह घोषणा माँगें कि दस्तावेज़ शून्य है और आप पर बाध्यकारी नहीं, साथ में कब्जा या निषेधाज्ञा। सुहृद सिंह बनाम रणधीर सिंह (2010) में सुप्रीम कोर्ट ने यही अंतर बताया, और सही चुनाव से कोर्ट फीस और परिसीमा दोनों प्रभावित होते हैं।"
       },
       {
-        "q": "कोर्ट फीस कितनी लगेगी?",
-        "a": "यह राज्य के कोर्ट फीस कानून और वाद के प्रकार पर निर्भर है; रद्दीकरण में अक्सर संपत्ति के मूल्य पर आधारित होती है।"
+        "q": "फर्जी रजिस्ट्री को चुनौती देने की समय-सीमा क्या है?",
+        "a": "विक्रय पत्र रद्द करने के दावे के लिए परिसीमा अधिनियम का अनुच्छेद 59 धोखाधड़ी की पहली जानकारी से तीन वर्ष देता है। घोषणा के दावे के लिए अनुच्छेद 58 दावा करने का अधिकार पहली बार उत्पन्न होने से तीन वर्ष देता है। अगर आप कब्जे से बाहर हैं और अपने स्वत्व के आधार पर दावा करते हैं, तो अनुच्छेद 65 दूसरे पक्ष का कब्जा आपके प्रतिकूल होने से 12 वर्ष देता है। जानकारी मिलने की तारीख का सबूत, जैसे नामांतरण नोटिस या प्रमाणित प्रति की रसीद, संभालकर रखें, क्योंकि उसी से समय शुरू होता है। तीन वर्ष बीत गए लगें, तो भी हार मानने से पहले ध्यान से जाँच कराएँ।"
       },
       {
-        "q": "3 साल बीत गए तो क्या करें?",
-        "a": "देखें कि जानकारी वास्तव में कब मिली और क्या स्वामित्व के आधार पर कब्जे का वाद बनता है। हर मामले के तथ्य अलग होते हैं।"
+        "q": "फर्जी रजिस्ट्री वाले खरीदार को ज़मीन आगे बेचने या कब्जा लेने से कैसे रोकें?",
+        "a": "दीवानी दावे के साथ सिविल प्रक्रिया संहिता के आदेश 39 के तहत अस्थायी निषेधाज्ञा का आवेदन दें, जिसमें मामला चलने तक बिक्री, हस्तांतरण, निर्माण या कब्जे में बदलाव पर रोक माँगें। साथ ही खरीदार के नाम नामांतरण के खिलाफ तहसीलदार के सामने लिखित आपत्ति दें और बताएँ कि दीवानी दावा लंबित है। नामांतरण हो चुका हो, तो उसके खिलाफ अपील करें। अगर कोई बलपूर्वक कब्जा ले, तो पुलिस में शिकायत करें और भू-राजस्व संहिता की धारा 250 या दीवानी अदालत में कब्जे के उपाय अपनाएँ। जल्दी कदम उठाना ही सबसे अच्छी सुरक्षा है।"
+      },
+      {
+        "q": "क्या फर्जी रजिस्ट्री पर पुलिस FIR हो सकती है, और क्या इससे दस्तावेज़ रद्द हो जाएगा?",
+        "a": "FIR हो सकती है और अक्सर करनी भी चाहिए, पर इससे दस्तावेज़ रद्द नहीं होता। झूठा दस्तावेज़ बनाना और उसे असली की तरह इस्तेमाल करना भारतीय न्याय संहिता, 2023 के तहत संज्ञेय अपराध हैं, जिनमें धारा 318 (धोखाधड़ी), 319 (प्रतिरूपण द्वारा धोखाधड़ी), 336 (जालसाज़ी), 338 (मूल्यवान प्रतिभूति या वसीयत की जालसाज़ी) और 340 (जाली दस्तावेज़ को असली की तरह इस्तेमाल) शामिल हैं। आपराधिक मामला दोषियों को सज़ा देता है। विक्रय पत्र रद्द या शून्य घोषित करने का आदेश केवल दीवानी अदालत दे सकती है। पुलिस FIR दर्ज न करे, तो पुलिस अधीक्षक और फिर धारा 175(3) BNSS के तहत मजिस्ट्रेट के पास जाएँ। दोनों मामले साथ चलाएँ।"
+      },
+      {
+        "q": "क्या फर्जी रजिस्ट्री वाले खरीदार को मेरी ज़मीन पर कोई हक मिलता है?",
+        "a": "आम तौर पर नहीं। जिसके पास स्वत्व ही नहीं है, वह किसी दूसरे को बेहतर स्वत्व नहीं दे सकता, इसलिए जाली दस्तावेज़ वाले खरीदार को असली मालिक के खिलाफ स्वत्व नहीं मिलता, चाहे उसने पैसे दिए हों और दस्तावेज़ पंजीकृत हो। खरीदार का उपाय उस व्यक्ति के खिलाफ है जिसने उसे बेचा, यानी वापसी या हर्जाने का दावा और धोखाधड़ी की आपराधिक शिकायत। इसीलिए असली मालिक को जल्दी कदम उठाने चाहिए: अदालती मामला और निषेधाज्ञा ज़मीन को आगे के खरीदारों तक जाने से रोकते हैं, जिससे विवाद और लंबा व महँगा होता है। अपने मूल स्वत्व दस्तावेज़ सुरक्षित रखें और अपने नाम का नामांतरण अद्यतन कराएँ।"
+      },
+      {
+        "q": "विक्रय पत्र रद्द कराने के दावे में कितनी कोर्ट फीस लगती है?",
+        "a": "कोर्ट फीस राज्य के कोर्ट फीस कानून और दावे के प्रकार पर निर्भर करती है। जिस व्यक्ति ने दस्तावेज़ पर हस्ताक्षर किए हैं या जिसके हस्ताक्षर दिखते हैं, उसके रद्दीकरण के दावे में फीस अक्सर संपत्ति के मूल्य या दस्तावेज़ में लिखे प्रतिफल पर आधारित होती है। जो व्यक्ति दस्तावेज़ का पक्षकार नहीं है, उसके घोषणा के दावे में फीस कम या निश्चित हो सकती है, जैसा सुप्रीम कोर्ट ने सुहृद सिंह बनाम रणधीर सिंह (2010) में समझाया। सही प्रकार का दावा चुनने से फीस में काफी फर्क पड़ता है, इसलिए शुरुआत में ही दावा सही ढंग से तैयार कराएँ। संपत्ति का मूल्य पता होने पर अधिवक्ता सटीक फीस बता सकते हैं।"
       }
     ],
     "sources": [
@@ -724,10 +824,10 @@
     "published": "2026-12-21",
     "updated": "2026-12-21",
     "title": "Someone sold your land with a fake registry? How do you get the sale deed cancelled?",
-    "seoTitle": "Fake registry of your land? How to cancel a forged sale deed (Section 31, Specific Relief Act)",
+    "seoTitle": "Fake registry of your land? How to cancel it",
     "short": "Cancelling a fake registry",
     "coverHi": "Fake Registry",
-    "description": "Your land sold by someone else on forged papers? The registrar can't cancel the deed. Civil suit for cancellation or declaration, the 3-year limit, objecting to mutation, and a forgery FIR under the BNS.",
+    "description": "Your land sold on forged papers? The registrar can't cancel it. How a civil suit under Section 31, an injunction and an FIR protect you, and the time limits.",
     "keywords": [
       "fake registry of land",
       "forged sale deed cancellation",
@@ -743,20 +843,32 @@
     ],
     "faqs": [
       {
-        "q": "Does the buyer under a fake registry get any right?",
-        "a": "A person without title can't pass a better title. A buyer under a forged deed gets no title against the true owner; their remedy lies against the seller."
+        "q": "Can the registry office cancel a fake sale deed of my land?",
+        "a": "No. In Satya Pal Anand v. State of Madhya Pradesh (2016), the Supreme Court held that the Registration Act, 1908 gives the Sub-Registrar no power to cancel a deed once it is registered. A written complaint to the registry office is still useful, because it creates a record that you objected early. But only a competent civil court can set aside the deed. So start by getting a certified copy of the sale deed from the Sub-Registrar's office and check who is shown as seller, whose signature, photo and ID are attached, and who the witnesses are. These details decide which suit to file and support a police complaint."
       },
       {
-        "q": "Will an FIR alone cancel the registry?",
-        "a": "No. The criminal case punishes the wrongdoer; only the civil court orders the deed cancelled."
+        "q": "Which suit do I file to cancel a forged sale deed of my land?",
+        "a": "It depends on whether the deed carries your name as seller. If someone forged your signature or posed as you, so the deed appears to be signed by you, file a suit for cancellation under Section 31 of the Specific Relief Act, with declaration and permanent injunction. If someone else sold your land as theirs and you are not a party to the deed at all, file a suit for a declaration that the deed is void and does not bind you, under Section 34, with possession or injunction. In Suhrid Singh v. Randhir Singh (2010), the Supreme Court drew this line, and the right choice affects both the court fee and limitation."
       },
       {
-        "q": "How much court fee is payable?",
-        "a": "It depends on the State's court-fee law and the type of suit; for cancellation it is often based on the property's value."
+        "q": "What is the time limit to challenge a fake registry?",
+        "a": "For a suit to cancel a sale deed, Article 59 of the Limitation Act gives three years from when you first learned of the fraud. For a suit for declaration, Article 58 gives three years from when the right to sue first arose. If you are out of possession and sue on the basis of your title, Article 65 gives 12 years from when the other side's possession became adverse to you. Keep proof of the date you found out, such as the mutation notice or the receipt for the certified copy of the deed, because it fixes when your time began. If three years seem to have passed, check carefully before giving up."
       },
       {
-        "q": "What if 3 years have passed?",
-        "a": "Check when you actually learnt of the fraud and whether a suit on title for possession lies. Each case turns on its facts."
+        "q": "How do I stop the buyer under a fake registry from selling the land again or taking possession?",
+        "a": "File an application for a temporary injunction under Order XXXIX of the Civil Procedure Code along with your civil suit, asking the court to restrain any sale, transfer, construction or change in possession while the case runs. At the same time, file a written objection before the Tehsildar against mutation in the buyer's name and tell the Tehsildar that a civil suit is pending. If the mutation has already been done, appeal against it. If someone takes possession by force, complain to the police and pursue the possession remedies under Section 250 of the Land Revenue Code or in the civil court. Acting quickly is the best protection."
+      },
+      {
+        "q": "Can I file a police FIR for a fake registry, and will it cancel the deed?",
+        "a": "You can and often should file an FIR, but it will not cancel the deed. Making a false document and using it as genuine are cognizable offences under the Bharatiya Nyaya Sanhita, 2023, including Sections 318 (cheating), 319 (cheating by personation), 336 (forgery), 338 (forgery of a valuable security or will) and 340 (using a forged document as genuine). The criminal case punishes the wrongdoers. Only the civil court can order the sale deed cancelled or declared void. If the police refuse to register the FIR, approach the Superintendent of Police and then the Magistrate under Section 175(3) BNSS. Run the civil and criminal cases side by side."
+      },
+      {
+        "q": "Does the buyer under a fake registry get any right in my land?",
+        "a": "Generally no. A person who has no title cannot pass a better title to someone else, so a buyer under a forged deed gets no title against the true owner, even if they paid money and the deed was registered. The buyer's remedy is against the person who sold to them, through a suit for refund or damages and a criminal complaint for cheating. That is why the true owner should act quickly: a court case and an injunction stop the land being passed on to further buyers, which only makes the dispute longer and more expensive to unwind. Keep your original title documents safe and get mutation in your name updated."
+      },
+      {
+        "q": "How much court fee is payable in a suit to cancel a sale deed?",
+        "a": "Court fee depends on the State's court-fee law and the kind of suit. In a suit for cancellation of a sale deed by a person who signed or appears to have signed it, the fee is often based on the value of the property or the consideration in the deed. In a suit for declaration by a person who is not a party to the deed, the fee can be lower or fixed, as the Supreme Court explained in Suhrid Singh v. Randhir Singh (2010). Because the right type of suit changes the fee considerably, get the pleading framed correctly at the start. The advocate can calculate the exact fee once the property value is known."
       }
     ],
     "sources": [
@@ -810,13 +922,13 @@
     "published": "2026-12-21",
     "updated": "2026-12-21",
     "title": "पुलिस FIR नहीं लिख रही? थाने से मजिस्ट्रेट तक आपके 4 रास्ते क्या हैं?",
-    "seoTitle": "पुलिस FIR नहीं लिख रही? FIR दर्ज कराने के 4 रास्ते: धारा 173 BNSS",
+    "seoTitle": "पुलिस FIR नहीं लिख रही? दर्ज कराने के 4 रास्ते",
     "short": "पुलिस FIR न लिखे तो क्या करें",
     "coverHi": "FIR दर्ज कराएँ",
     "coverEn": "Refused FIR",
     "titleEn": "Police refusing to register your FIR? What are your 4 routes from the station to the Magistrate?",
     "summaryEn": "What to do when the police won't register your FIR: Zero FIR, e-FIR, complaint to the SP under Section 173(4), application to the Magistrate under Section 175(3), and the Lalita Kumari ruling, in plain words.",
-    "description": "थाना FIR दर्ज करने से मना करे तो क्या करें? जीरो FIR, ई-FIR, SP को शिकायत (धारा 173(4)), मजिस्ट्रेट को आवेदन (धारा 175(3)) और ललिता कुमारी निर्णय, आसान भाषा में।",
+    "description": "थाना FIR लिखने से मना करे तो क्या करें? ज़ीरो FIR, ई-FIR, पुलिस अधीक्षक को शिकायत और धारा 175(3) BNSS में मजिस्ट्रेट से आदेश कैसे लें।",
     "keywords": [
       "पुलिस FIR नहीं लिख रही क्या करें",
       "FIR दर्ज न हो तो क्या करें",
@@ -832,20 +944,32 @@
     ],
     "faqs": [
       {
-        "q": "क्या FIR ऑनलाइन दर्ज हो सकती है?",
-        "a": "हाँ, ई-FIR दी जा सकती है, पर 3 दिन के भीतर हस्ताक्षर करने पर ही वह रिकॉर्ड पर ली जाती है। कई राज्यों में चोरी जैसे मामलों के लिए अलग पोर्टल भी हैं।"
+        "q": "क्या पुलिस मेरी FIR दर्ज करने से मना कर सकती है?",
+        "a": "संज्ञेय अपराध, जैसे चोरी, धोखाधड़ी, जालसाज़ी या गंभीर चोट वाली मारपीट, में नहीं। ललिता कुमारी बनाम उत्तर प्रदेश सरकार (2014) में सुप्रीम कोर्ट की संविधान पीठ ने कहा कि संज्ञेय अपराध की सूचना पर FIR दर्ज करना अनिवार्य है। भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 173 के तहत अधिकारी को इसे दर्ज कर तुरंत आपको निःशुल्क प्रति देनी होती है। असंज्ञेय अपराध, जैसे साधारण गाली-गलौज, में पुलिस रोज़नामचे में प्रविष्टि कर आपको मजिस्ट्रेट के पास भेजती है। कुछ गंभीर अपराधों में सूचना दर्ज न करने वाले लोक सेवक को भारतीय न्याय संहिता की धारा 199 में सज़ा हो सकती है।"
       },
       {
-        "q": "क्या पुलिस समझौते का दबाव डाल सकती है?",
-        "a": "संज्ञेय अपराध की सूचना पर पुलिस का काम FIR दर्ज करना है। समझौता करना या न करना आपका निर्णय है।"
+        "q": "थाना FIR लिखने से मना करे, तो क्या करें?",
+        "a": "थाने में तारीख, समय, स्थान, आरोपी और गवाहों के विवरण के साथ लिखित शिकायत दें और पावती माँगें। पावती न मिले, तो वही शिकायत रजिस्टर्ड या स्पीड पोस्ट से थाना प्रभारी को भेजें। फिर धारा 173(4) BNSS के तहत उसकी प्रति लिखित में या डाक से पुलिस अधीक्षक या पुलिस आयुक्त को भेजें; अधीक्षक स्वयं जाँच कर सकते हैं या किसी अधिकारी को निर्देश दे सकते हैं। हर डाक रसीद और ट्रैकिंग रिपोर्ट रखें, क्योंकि मजिस्ट्रेट के पास अगले कदम में यह सबूत चाहिए कि आपने पहले अधीक्षक से संपर्क किया। ज़्यादातर मामलों में अधीक्षक कार्यालय को स्पष्ट लिखित शिकायत मिलते ही कार्रवाई होती है।"
       },
       {
-        "q": "क्या सीधे हाई कोर्ट जा सकते हैं?",
-        "a": "सामान्यतः हाई कोर्ट पहले SP और मजिस्ट्रेट वाले रास्ते अपनाने को कहता है, क्योंकि कानून में ये उपाय उपलब्ध हैं।"
+        "q": "मजिस्ट्रेट से पुलिस को FIR दर्ज करने का आदेश कैसे दिलवाएँ?",
+        "a": "धारा 175(3) BNSS के तहत न्यायिक मजिस्ट्रेट को पुलिस को जाँच का निर्देश देने का आवेदन दें। इससे पहले धारा 173(4) में पुलिस अधीक्षक को आवेदन देना ज़रूरी है, और उसका सबूत लगाना होता है। आवेदन के साथ शपथ पत्र होना चाहिए, जैसा सुप्रीम कोर्ट ने प्रियंका श्रीवास्तव बनाम उत्तर प्रदेश राज्य (2015) में अनिवार्य किया। मजिस्ट्रेट ज़रूरी जाँच कर सकते हैं और आदेश से पहले पुलिस अधिकारी को सुनते हैं। इस रास्ते के बजाय मजिस्ट्रेट के सामने निजी परिवाद भी दाखिल कर सकते हैं, जहाँ आपके और आपके गवाहों के बयान दर्ज होते हैं और अदालत खुद तय करती है कि आरोपी को समन करे या नहीं।"
       },
       {
-        "q": "साइबर धोखाधड़ी में क्या करें?",
-        "a": "तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें, ताकि पैसा रोका जा सके; FIR उसके बाद भी होगी।"
+        "q": "घटना दूसरी जगह हुई हो, तो क्या किसी भी थाने में FIR हो सकती है?",
+        "a": "हाँ। धारा 173(1) BNSS के तहत संज्ञेय अपराध की सूचना किसी भी थाने में दी जा सकती है, चाहे अपराध कहीं भी हुआ हो। थाने को इसे दर्ज कर क्षेत्राधिकार वाले थाने को भेजना होता है। इसे आम तौर पर ज़ीरो FIR कहते हैं। यह सबसे ज़्यादा ज़रूरी अत्यावश्यक मामलों में है, जैसे महिलाओं के खिलाफ अपराध, राजमार्ग पर दुर्घटना या यात्रा के दौरान हुआ अपराध, क्योंकि जाँच बिना देरी शुरू हो सकती है। FIR की प्रति और जिस थाने को भेजी जा रही है उसका नाम माँगें, और बाद में उस थाने से फॉलो-अप करें कि जाँच शुरू हुई है।"
+      },
+      {
+        "q": "क्या मध्य प्रदेश या भारत में कहीं भी ऑनलाइन FIR हो सकती है?",
+        "a": "हाँ, धारा 173(1) BNSS इलेक्ट्रॉनिक रूप से ई-FIR देने की अनुमति देती है। पर यह तभी रिकॉर्ड पर ली जाती है जब आप तीन दिन के भीतर थाने में उस पर हस्ताक्षर कर दें। मध्य प्रदेश सहित कई राज्यों में वाहन या मोबाइल चोरी जैसी कुछ घटनाओं की सूचना देने और दर्ज FIR देखने या डाउनलोड करने के लिए नागरिक पोर्टल भी हैं। ऑनलाइन वित्तीय धोखाधड़ी में तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें, ताकि पैसा रोका जा सके; FIR बाद में हो सकती है। हर मामले में शिकायत संख्या या पावती रखें।"
+      },
+      {
+        "q": "क्या पुलिस FIR के बजाय प्रारंभिक जाँच कर सकती है?",
+        "a": "केवल सीमित मामलों में। धारा 173(3) BNSS के तहत तीन वर्ष या अधिक पर सात वर्ष से कम सज़ा वाले अपराधों में पुलिस, उप पुलिस अधीक्षक स्तर के अधिकारी की अनुमति से, 14 दिन के भीतर यह देखने के लिए प्रारंभिक जाँच कर सकती है कि प्रथम दृष्टया मामला बनता है या नहीं। सात वर्ष या अधिक सज़ा वाले अपराधों में ऐसी कोई छूट नहीं; वहाँ FIR तुरंत दर्ज होनी चाहिए। 14 दिन बीतने पर भी कुछ न हो, तो इसे इनकार मानें: पुलिस अधीक्षक को लिखें और फिर मजिस्ट्रेट को आवेदन दें। हर बार थाने जाने और हर लिखित अनुरोध का रिकॉर्ड रखें।"
+      },
+      {
+        "q": "क्या पुलिस शिकायत दर्ज करने के बजाय समझौते का दबाव डाल सकती है?",
+        "a": "नहीं। संज्ञेय अपराध की सूचना पर पुलिस का कर्तव्य FIR दर्ज कर जाँच करना है। दूसरे पक्ष से समझौता करना है या नहीं, यह केवल आपका फैसला है, और शिकायत दर्ज करने के लिए समझौते की शर्त नहीं रखी जा सकती। अगर अधिकारी दबाव डालें, तो उनके नाम और तारीख नोट करें, और पुलिस अधीक्षक को लिखित शिकायत में इसका उल्लेख करें। कुछ अपराधों में बाद में कानूनी समझौता हो सकता है: शमनीय अपराध विचारण न्यायालय में, और कुछ निजी विवाद हाई कोर्ट के माध्यम से। पर वह मामला दर्ज होने के बाद होता है, उसके बजाय नहीं।"
       }
     ],
     "sources": [
@@ -887,10 +1011,10 @@
     "published": "2026-12-21",
     "updated": "2026-12-21",
     "title": "Police refusing to register your FIR? What are your 4 routes from the station to the Magistrate?",
-    "seoTitle": "Police refusing to register your FIR? 4 routes to get it registered (Section 173 BNSS)",
+    "seoTitle": "Police won't register your FIR? 4 routes",
     "short": "When police refuse an FIR",
     "coverHi": "Refused FIR",
-    "description": "What to do when the police won't register your FIR: Zero FIR, e-FIR, complaint to the SP under Section 173(4), application to the Magistrate under Section 175(3), and the Lalita Kumari ruling, in plain words.",
+    "description": "Police refusing your FIR? How Zero FIR, e-FIR, a complaint to the SP and a Magistrate's order under Section 175(3) BNSS get your case registered.",
     "keywords": [
       "police not registering FIR",
       "how to file FIR if police refuse",
@@ -906,20 +1030,32 @@
     ],
     "faqs": [
       {
-        "q": "Can an FIR be filed online?",
-        "a": "Yes, an e-FIR can be given, but it is taken on record only once you sign it within 3 days. Many States also have separate portals for matters like theft."
+        "q": "Can the police refuse to register my FIR?",
+        "a": "Not for a cognizable offence such as theft, cheating, forgery or assault causing grievous hurt. In Lalita Kumari v. Government of U.P. (2014), a Constitution Bench of the Supreme Court held that registering an FIR on information disclosing a cognizable offence is mandatory. Under Section 173 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), the officer must record it and give you a free copy at once. For a non-cognizable offence, such as simple abuse, the police make a diary entry and refer you to the Magistrate. For some serious offences, a public servant who fails to record the information can be punished under Section 199 of the Bharatiya Nyaya Sanhita."
       },
       {
-        "q": "Can the police push me to compromise?",
-        "a": "On information about a cognizable offence, their job is to register the FIR. Whether to settle is your decision."
+        "q": "What should I do if the police station refuses to write my FIR?",
+        "a": "Give a written complaint at the station with the date, time, place, the accused and witnesses, and ask for an acknowledgement. If none is given, send the same complaint to the station in-charge by registered post or speed post. Then send a copy to the Superintendent of Police or Police Commissioner, in writing or by post, under Section 173(4) BNSS; the SP can investigate personally or direct an officer to do so. Keep every postal receipt and tracking report, because the next step before the Magistrate needs proof that you approached the SP first. Most cases move once the SP's office receives a clear written complaint."
       },
       {
-        "q": "Can I go straight to the High Court?",
-        "a": "The High Court usually asks you to use the SP and Magistrate routes first, since the law provides them."
+        "q": "How do I get the Magistrate to order the police to register an FIR?",
+        "a": "Apply to the Judicial Magistrate under Section 175(3) BNSS for a direction to the police to investigate. You must first have applied to the Superintendent of Police under Section 173(4), and you must attach proof of that. The application must be supported by an affidavit, as the Supreme Court required in Priyanka Srivastava v. State of U.P. (2015). The Magistrate may make any inquiry needed and hears the police officer before passing an order. Instead of this route, you can file a private complaint before the Magistrate, where your statement and your witnesses' statements are recorded and the court itself decides whether to summon the accused."
       },
       {
-        "q": "What about cyber fraud?",
-        "a": "Call the National Cyber Crime Helpline 1930 or complain at cybercrime.gov.in at once, so the money can be frozen; the FIR can follow."
+        "q": "Can I file an FIR at any police station, even if the incident happened elsewhere?",
+        "a": "Yes. Under Section 173(1) BNSS, information about a cognizable offence can be given at any police station, irrespective of where the offence was committed. The station must register it and send it to the police station that has jurisdiction. This is commonly called a Zero FIR. It matters most in urgent cases, such as offences against women, accidents on highways or crimes noticed while travelling, because the investigation can start without delay. Ask for a copy of the FIR and the name of the station it is being sent to, and follow up with that station afterwards to make sure the investigation has begun."
+      },
+      {
+        "q": "Can I file an FIR online in Madhya Pradesh or elsewhere in India?",
+        "a": "Yes, Section 173(1) BNSS allows information to be given electronically as an e-FIR. But it is taken on record only after you sign it at the police station within three days. Many States, including Madhya Pradesh, also have citizen portals for reporting certain matters such as theft of a vehicle or mobile phone and for viewing or downloading registered FIRs. For online financial fraud, call the National Cyber Crime Helpline 1930 or report at cybercrime.gov.in immediately, so the money can be frozen; the FIR can follow. Keep the complaint number or acknowledgement in every case."
+      },
+      {
+        "q": "Can the police hold a preliminary inquiry instead of registering my FIR?",
+        "a": "Only in a limited set of cases. Under Section 173(3) BNSS, for offences punishable with three years or more but less than seven years, the police may, with the permission of an officer of the rank of DSP, hold a preliminary inquiry within 14 days to see whether there is a prima facie case. There is no such leeway for offences punishable with seven years or more, where the FIR must be registered at once. If 14 days pass and nothing is done, treat it as a refusal: write to the Superintendent of Police and then apply to the Magistrate. Keep a record of every visit and every written request."
+      },
+      {
+        "q": "Can the police force me to compromise instead of registering my complaint?",
+        "a": "No. When you give information about a cognizable offence, the police's duty is to register the FIR and investigate. Whether to settle with the other side is your decision alone, and a compromise cannot be made a condition for registering your complaint. If officers pressure you, note their names and the date, and mention this in your written complaint to the Superintendent of Police. Some offences can later be settled lawfully: compoundable offences before the trial court, and certain private disputes through the High Court. But that comes after the case is registered, not instead of it."
       }
     ],
     "sources": [
@@ -951,13 +1087,13 @@
     "published": "2026-12-20",
     "updated": "2026-12-20",
     "title": "क्या शादी के बाद भी बेटी पिता की संपत्ति में हिस्सा माँग सकती है?",
-    "seoTitle": "क्या शादीशुदा बेटी पिता की संपत्ति में हिस्सा माँग सकती है? हिंदू उत्तराधिकार कानून",
+    "seoTitle": "क्या शादीशुदा बेटी पिता की संपत्ति में हिस्सा ले सकती है?",
     "short": "पिता की संपत्ति में बेटी का हक",
     "coverHi": "बेटी का हक",
     "coverEn": "Daughter's Right",
     "titleEn": "Can a daughter claim a share in her father's property, even after marriage?",
     "summaryEn": "Does a married daughter get a share in her father's property? Ancestral vs self-acquired property, the 2005 amendment, Vineeta Sharma, mutation and partition of farmland, relinquishment deeds and limitation.",
-    "description": "क्या शादीशुदा बेटी को पिता की संपत्ति में हिस्सा मिलता है? पैतृक और स्व-अर्जित संपत्ति का अंतर, 2005 संशोधन, विनीता शर्मा निर्णय, खेती की जमीन पर नामांतरण और बँटवारा, हक त्याग और समय-सीमा।",
+    "description": "शादीशुदा बेटी का पिता की पैतृक और स्वअर्जित संपत्ति में हक, 2005 का संशोधन, विनीता शर्मा फैसला, खेती की ज़मीन और हिस्सा माँगने की समय-सीमा।",
     "keywords": [
       "पिता की संपत्ति में बेटी का हक",
       "शादीशुदा बेटी का पैतृक संपत्ति में अधिकार",
@@ -973,24 +1109,32 @@
     ],
     "faqs": [
       {
-        "q": "क्या पिता अपनी स्व-अर्जित संपत्ति बेटी को दिए बिना वसीयत कर सकते हैं?",
-        "a": "हाँ। स्व-अर्जित संपत्ति की वसीयत पिता अपनी इच्छा से कर सकते हैं। वसीयत की वैधता पर विवाद हो तो सिविल न्यायालय तय करता है।"
+        "q": "क्या विवाहित बेटी का पिता की संपत्ति में हक होता है?",
+        "a": "हाँ। हिंदू, सिख, जैन और बौद्ध परिवारों में विवाह से बेटी के अधिकार कम नहीं होते। हिंदू उत्तराधिकार अधिनियम की धारा 6 में 2005 के संशोधन के बाद हर बेटी, विवाहित, तलाकशुदा या विधवा, पैतृक संपत्ति में जन्म से सहदायिक है, बेटे के बराबर अधिकारों के साथ, जिसमें बँटवारा माँगने का अधिकार भी शामिल है। पिता की स्वअर्जित संपत्ति में, अगर उन्होंने वसीयत नहीं की, तो वह धारा 8 के तहत प्रथम श्रेणी वारिस के रूप में भाइयों, माँ और दादी के बराबर हिस्सा पाती है। बेटी की मृत्यु हो गई हो, तो उसका हिस्सा उसके बच्चों को मिलता है। यही नियम खेती की ज़मीन पर भी लागू होते हैं।"
       },
       {
-        "q": "पिता की मृत्यु 2005 से पहले हुई थी, क्या बेटी को हिस्सा मिलेगा?",
-        "a": "पैतृक संपत्ति में बेटी जन्म से सहदायिक मानी जाती है, यदि 20 दिसंबर 2004 से पहले पंजीकृत या डिक्री से बँटवारा नहीं हुआ। पिता के अपने हिस्से में बेटी धारा 8 के अंतर्गत वारिस भी है।"
+        "q": "बेटी के हिस्से के लिए पैतृक और स्वअर्जित संपत्ति में क्या फर्क है?",
+        "a": "पैतृक (सहदायिकी) संपत्ति वह है जो पिता को उनके पिता, दादा या परदादा से बिना बँटवारे के मिली। इसमें बेटी का धारा 6 के तहत जन्म से बेटे के बराबर हक है, और वह पिता के जीवनकाल में भी बँटवारा माँग सकती है। स्वअर्जित संपत्ति वह है जो पिता ने अपनी कमाई से खरीदी या दान या वसीयत से पाई। इसमें पिता के जीवनकाल में बेटी का हक नहीं होता; बिना वसीयत उनकी मृत्यु होने पर वह दूसरे प्रथम श्रेणी वारिसों के बराबर हिस्सा पाती है। वैध वसीयत हो, तो संपत्ति वसीयत के अनुसार जाती है। इसलिए पहले पुराने विक्रय पत्र और भू-अभिलेखों से देखें कि संपत्ति कहाँ से आई।"
       },
       {
-        "q": "क्या माँ के जीवित रहते बेटी हिस्सा माँग सकती है?",
-        "a": "हाँ। पिता की स्व-अर्जित संपत्ति में माँ, बेटे और बेटियाँ सभी प्रथम श्रेणी वारिस हैं और बराबर हिस्सा पाते हैं।"
+        "q": "पिता की मृत्यु 2005 से पहले हुई थी। क्या बेटी को फिर भी हिस्सा मिलेगा?",
+        "a": "हाँ, ज़्यादातर मामलों में। विनीता शर्मा बनाम राकेश शर्मा (2020) में सुप्रीम कोर्ट की तीन न्यायाधीशों की पीठ ने कहा कि बेटी का सहदायिक अधिकार जन्म से उत्पन्न होता है, इसलिए पिता का 9 सितंबर 2005 को जीवित होना ज़रूरी नहीं। धारा 6(5) का एकमात्र अपवाद है 20 दिसंबर 2004 से पहले पंजीकृत विलेख या अदालती डिक्री से पूरा हुआ बँटवारा; अदालतें मौखिक बँटवारे या अपंजीकृत पारिवारिक कागज़ को आसानी से नहीं मानतीं। बी.एस. ललिता बनाम भुवनेश (2026) में सुप्रीम कोर्ट ने यह भी स्पष्ट किया कि जिन बेटियों के पिता की मृत्यु 2005 से पहले हुई, उनका धारा 8 के तहत पिता के अपने हिस्से में प्रथम श्रेणी वारिस का अधिकार बना रहता है।"
       },
       {
-        "q": "क्या यह नियम मुस्लिम या ईसाई परिवारों पर लागू है?",
-        "a": "नहीं। यह लेख हिंदू, सिख, जैन और बौद्ध परिवारों के लिए है। अन्य समुदायों पर उनके अपने उत्तराधिकार कानून लागू होते हैं।"
+        "q": "क्या पिता वसीयत करके बेटी को कुछ भी न देना तय कर सकते हैं?",
+        "a": "स्वअर्जित संपत्ति के लिए, हाँ। हिंदू उत्तराधिकार अधिनियम की धारा 30 के तहत कोई हिंदू अपनी स्वअर्जित संपत्ति वसीयत से किसी को भी दे सकता है। पैतृक संपत्ति में वे केवल सहदायिकी में अपना हिस्सा वसीयत कर सकते हैं, न कि वे हिस्से जो बेटे-बेटियों के पास जन्म से हैं। वसीयत पर शक हो, जैसे संदिग्ध परिस्थितियाँ, उस समय पिता का स्वास्थ्य, या देर से पेश किया गया अपंजीकृत दस्तावेज़, तो उसकी वैधता दीवानी अदालत तय करती है, जहाँ वसीयत पर भरोसा करने वाले को उसे साबित करना होता है। मध्य प्रदेश में तहसीलदार नामांतरण में विवादित वसीयत तय नहीं कर सकता।"
       },
       {
-        "q": "बेटी अपने हिस्से की जमीन बेच सकती है?",
-        "a": "हाँ, बँटवारे के बाद या संयुक्त हिस्से के रूप में, कानून के अनुसार। खरीदार को बँटवारे की कार्यवाही से गुज़रना पड़ सकता है।"
+        "q": "भाइयों ने मेरा नाम छोड़कर ज़मीन का नामांतरण करा लिया। क्या करूँ?",
+        "a": "पहले नामांतरण आदेश के खिलाफ मध्य प्रदेश भू-राजस्व संहिता की धारा 44 के तहत अनुविभागीय अधिकारी को आदेश के 45 दिन के भीतर अपील करें, या बाद में जानकारी मिली हो तो विलंब माफी का आवेदन दें। संपत्ति पैतृक हो, तो धारा 178 में तहसीलदार से बँटवारा माँग सकती हैं, या भाई आपका हिस्सा नकारें तो घोषणा और बँटवारे का दीवानी दावा कर सकती हैं। अगर उन्होंने आपके हस्ताक्षर के बिना ज़मीन बेची है, तो बिक्री से आपका हिस्सा खरीदार को नहीं जाता, और आपके हिस्से तक विक्रय पत्र को दीवानी दावे में चुनौती दी जा सकती है। जल्दी कदम उठाएँ, क्योंकि देरी से सबूत जुटाना मुश्किल होता है।"
+      },
+      {
+        "q": "बेटी के लिए अपना हिस्सा माँगने की कोई समय-सीमा है?",
+        "a": "जब तक संपत्ति साझी और अविभाजित है, बेटी कभी भी बँटवारा माँग सकती है। पर जहाँ उसे संयुक्त परिवार की संपत्ति से बाहर कर दिया गया हो, वहाँ परिसीमा अधिनियम का अनुच्छेद 110 बाहर किए जाने की जानकारी मिलने से 12 वर्ष में दावा दाखिल करने का समय देता है। नामांतरण आदेश की चुनौती 45 दिन में, और विक्रय पत्र रद्द करने का दावा आम तौर पर जानकारी मिलने के तीन वर्ष के भीतर करना होता है। इसलिए रिकॉर्ड से नाम छूटने या संपत्ति बिकने की जानकारी मिलते ही इंतज़ार न करें। बाहर किए जाने की जानकारी कब मिली, उसका सबूत संभालकर रखें।"
+      },
+      {
+        "q": "क्या बेटी को अपना हिस्सा छोड़ने का हकत्याग पत्र (रिलीज़ डीड) साइन करना चाहिए?",
+        "a": "केवल तभी, जब वह सच में ऐसा चाहती हो और समझती हो कि क्या छोड़ रही है। अचल संपत्ति के लिए वैध हकत्याग के लिए पंजीकृत हकत्याग पत्र चाहिए; सादे कागज़ पर हस्ताक्षर या नोटरी शपथ पत्र पर्याप्त नहीं। हस्ताक्षर से पहले हर पन्ना पढ़ें, और तहसील या बैंक में बिना सामग्री जाने कोई 'सहमति पत्र' या कोरा कागज़ साइन न करें। दबाव, धोखे या गलत जानकारी से लिया गया हकत्याग अदालत में चुनौती योग्य है, पर इसमें समय लगता है और सबूत चाहिए। परिवार समझौता करना चाहे, तो हर व्यक्ति का हिस्सा दर्ज करने वाला पंजीकृत पारिवारिक समझौता सुरक्षित रास्ता है।"
       }
     ],
     "sources": [
@@ -1026,10 +1170,10 @@
     "published": "2026-12-20",
     "updated": "2026-12-20",
     "title": "Can a daughter claim a share in her father's property, even after marriage?",
-    "seoTitle": "Can a married daughter claim her father's property? Hindu Succession Act explained",
+    "seoTitle": "Can a married daughter claim her father's property?",
     "short": "Daughter's right in father's property",
     "coverHi": "Daughter's Right",
-    "description": "Does a married daughter get a share in her father's property? Ancestral vs self-acquired property, the 2005 amendment, Vineeta Sharma, mutation and partition of farmland, relinquishment deeds and limitation.",
+    "description": "A married daughter's share in her father's ancestral and self-acquired property, the 2005 amendment, the Vineeta Sharma ruling, farmland and time limits.",
     "keywords": [
       "daughter right in father property",
       "married daughter share in ancestral property",
@@ -1045,24 +1189,32 @@
     ],
     "faqs": [
       {
-        "q": "Can a father will away his self-acquired property without giving his daughter anything?",
-        "a": "Yes. He can will his self-acquired property as he wishes. Disputes over a will's validity are decided by the civil court."
+        "q": "Does a married daughter have a right in her father's property?",
+        "a": "Yes. In Hindu, Sikh, Jain and Buddhist families, marriage does not reduce a daughter's rights. Since the 2005 amendment to Section 6 of the Hindu Succession Act, every daughter, married, divorced or widowed, is a coparcener by birth in ancestral property, with the same rights as a son, including the right to seek partition. In her father's self-acquired property, if he left no Will, she inherits an equal share with her brothers, her mother and her grandmother as a Class I heir under Section 8. If a daughter has died, her share passes to her children. The same rules apply to agricultural land, because the 2005 amendment removed the old exclusion."
       },
       {
-        "q": "The father died before 2005. Does the daughter get a share?",
-        "a": "In ancestral property she is a coparcener by birth, unless a registered or decreed partition happened before 20 December 2004. She is also an heir to her father's own share under Section 8."
+        "q": "What is the difference between ancestral and self-acquired property for a daughter's share?",
+        "a": "Ancestral (coparcenary) property is what the father received from his father, grandfather or great-grandfather without a partition. A daughter has a right in it by birth, equal to a son, under Section 6, and she can ask for partition even while her father is alive. Self-acquired property is what the father bought from his own earnings or received by gift or Will. In that, the daughter has no right during his lifetime; on his death without a Will, she gets an equal share with the other Class I heirs. If he made a valid Will, the property goes as the Will says. So first check where the property came from, using old sale deeds and land records."
       },
       {
-        "q": "Can a daughter claim a share while her mother is alive?",
-        "a": "Yes. In the father's self-acquired property, the mother, sons and daughters are all Class I heirs with equal shares."
+        "q": "My father died before 2005. Do I still get a share as a daughter?",
+        "a": "Yes, in most cases. In Vineeta Sharma v. Rakesh Sharma (2020), a three-judge bench of the Supreme Court held that a daughter's coparcenary right arises by birth, so it does not matter whether her father was alive on 9 September 2005. The only exception in Section 6(5) is a partition completed before 20 December 2004 by a registered deed or a court decree; courts are slow to accept an oral partition or an unregistered family paper. In B.S. Lalitha v. Bhuvanesh (2026), the Supreme Court also clarified that daughters whose father died before 2005 keep their rights as Class I heirs to his own share under Section 8."
       },
       {
-        "q": "Do these rules apply to Muslim or Christian families?",
-        "a": "No. This article covers Hindu, Sikh, Jain and Buddhist families. Other communities follow their own succession laws."
+        "q": "Can a father make a Will leaving nothing to his daughter?",
+        "a": "For his self-acquired property, yes. Under Section 30 of the Hindu Succession Act, a Hindu can leave self-acquired property to anyone by Will. For ancestral property, he can only bequeath his own share in the coparcenary, not the shares that his sons and daughters hold by birth. If you doubt a Will, for example because of suspicious circumstances, the father's health at the time or an unregistered document produced late, its validity is decided by the civil court, where the person relying on the Will must prove it. In Madhya Pradesh, the Tehsildar cannot decide a disputed Will in mutation proceedings and must leave that to the civil court."
       },
       {
-        "q": "Can a daughter sell her share of land?",
-        "a": "Yes, after partition or as an undivided share, as the law allows. The buyer may have to go through partition proceedings."
+        "q": "My brothers got the land mutated without my name. What can I do?",
+        "a": "First, appeal the mutation order to the Sub-Divisional Officer under Section 44 of the Madhya Pradesh Land Revenue Code, within 45 days of the order or apply for condonation of delay if you learned of it later. If the property is ancestral, you can also apply to the Tehsildar for partition under Section 178, or file a civil suit for declaration and partition if your brothers dispute your share. If they sold land without your signature, the sale does not pass your share to the buyer, and the sale deed can be challenged in a civil suit to the extent of your share. Act quickly, because delay makes evidence harder."
+      },
+      {
+        "q": "Is there a time limit for a daughter to claim her share?",
+        "a": "While the property stays joint and undivided, a daughter can ask for partition at any time. But where she has been excluded from joint family property, Article 110 of the Limitation Act gives 12 years from the date she learns of the exclusion to file a suit. A challenge to a mutation order must be filed within 45 days, and a suit to cancel a sale deed generally within three years of learning of it. So do not wait once you find out that your name has been left out of the records or that the property is being sold. Keep proof of when you learned of the exclusion."
+      },
+      {
+        "q": "Should a daughter sign a relinquishment deed giving up her share?",
+        "a": "Only if she genuinely wishes to, after understanding what she is giving up. For immovable property, a valid relinquishment needs a registered relinquishment deed; a signature on plain paper or a notarised affidavit is not enough. Read every page before signing, and do not sign a 'consent letter' or blank paper at the tehsil or a bank without knowing its contents. A relinquishment obtained by pressure, fraud or misrepresentation can be challenged in court, but that is slow and depends on proof. If the family wants to settle, a registered family settlement that records each person's share is a safer way."
       }
     ],
     "sources": [
@@ -1108,13 +1260,13 @@
     "published": "2026-12-20",
     "updated": "2026-12-20",
     "title": "चेक बाउंस हो गया? अपना पैसा वापस कैसे पाएँ?",
-    "seoTitle": "चेक बाउंस हो गया? पैसा वापस कैसे पाएँ: धारा 138 NI Act",
+    "seoTitle": "चेक बाउंस हो गया? पैसा वापस कैसे पाएँ",
     "short": "चेक बाउंस केस (धारा 138)",
     "coverHi": "चेक बाउंस",
     "coverEn": "Cheque Bounce",
     "titleEn": "Got a bounced cheque? How do you get your money back?",
     "summaryEn": "Cheque bounced? The 30-day legal notice, 15 days to pay, one month to file, which court, up to 2 years' punishment, interim compensation and the Supreme Court's 2025 guidelines.",
-    "description": "चेक बाउंस हुआ? 30 दिन में लीगल नोटिस, 15 दिन भुगतान का समय, एक माह में शिकायत, क्षेत्राधिकार, 2 साल तक सज़ा, अंतरिम मुआवज़ा और सर्वोच्च न्यायालय के 2025 दिशानिर्देश।",
+    "description": "चेक बाउंस हुआ? 30 दिन में लीगल नोटिस, 15 दिन भुगतान का समय और एक महीने में धारा 138 NI Act का केस। पूरी प्रक्रिया, कागज़ और अंतरिम मुआवज़ा।",
     "keywords": [
       "चेक बाउंस केस",
       "चेक बाउंस नोटिस",
@@ -1130,24 +1282,36 @@
     ],
     "faqs": [
       {
-        "q": "क्या चेक बाउंस पर FIR होती है?",
-        "a": "नहीं। धारा 138 में न्यायालय केवल लिखित शिकायत पर संज्ञान लेता है। धोखाधड़ी के अलग तथ्य हों, तो अलग बात है।"
+        "q": "चेक बाउंस होने पर क्या पुलिस में FIR हो सकती है?",
+        "a": "नहीं। परक्राम्य लिखत अधिनियम की धारा 138 का चेक बाउंस मामला FIR का विषय नहीं है। धारा 142 के अनुसार कोर्ट केवल चेक पाने वाले या धारक की लिखित शिकायत पर न्यायिक मजिस्ट्रेट के सामने कार्रवाई करता है; पुलिस की इसमें भूमिका नहीं है। अगर तथ्यों से यह दिखे कि व्यक्ति ने शुरू से ही धोखा देने की नीयत रखी, जैसे जानबूझकर बंद खाते का चेक देना, तो भारतीय न्याय संहिता की धारा 318 में धोखाधड़ी की अलग शिकायत संभव हो सकती है। वह अलग अपराध है और उसका सबूत भी अलग है। ज़्यादातर मामलों में सही रास्ता है: बैंक मेमो के 30 दिन में कानूनी नोटिस, फिर धारा 138 की शिकायत।"
       },
       {
-        "q": "नोटिस व्हाट्सऐप पर भेज सकते हैं?",
-        "a": "सुरक्षित तरीका रजिस्टर्ड डाक या स्पीड पोस्ट है। इलेक्ट्रॉनिक प्रति साथ में भेजना सहायक हो सकता है।"
+        "q": "चेक बाउंस होने के बाद कानूनी नोटिस भेजने की समय-सीमा क्या है?",
+        "a": "बैंक का रिटर्न मेमो, यानी चेक क्यों नहीं भुना उसकी पर्ची, मिलने के 30 दिन के भीतर नोटिस भेजना ज़रूरी है। यह सीमा धारा 138 के परंतुक के खंड (b) से आती है और सख्ती से लागू होती है: देर से भेजा नोटिस आम तौर पर धारा 138 का केस खत्म कर देता है, हालाँकि पैसे की वसूली के लिए दीवानी दावा फिर भी हो सकता है। नोटिस में चेक नंबर, तारीख, राशि और बैंक, किस कर्ज के लिए चेक दिया गया, लौटने की तारीख और कारण, और 15 दिन में भुगतान की माँग लिखें। रजिस्टर्ड या स्पीड पोस्ट से भेजें और रसीद व ट्रैकिंग रिपोर्ट संभालकर रखें।"
       },
       {
-        "q": "सिक्योरिटी चेक बाउंस होने पर भी केस बनता है?",
-        "a": "यदि चेक लगाने की तारीख पर कर्ज़ बकाया और वसूली योग्य था, तो सामान्यतः हाँ। हर मामले के तथ्य देखे जाते हैं।"
+        "q": "क्या चेक बाउंस का नोटिस WhatsApp या ईमेल से भेजा जा सकता है?",
+        "a": "सबसे सुरक्षित सबूत अब भी रजिस्टर्ड या स्पीड पोस्ट है, जिसकी रसीद और ट्रैकिंग रिपोर्ट कोर्ट में काम आती है। कुछ उच्च न्यायालयों ने ईमेल या WhatsApp से भेजे नोटिस को तब माना है जब उसकी डिलीवरी साबित हो सकी, और सुप्रीम कोर्ट के 2025 के दिशानिर्देश समन को इलेक्ट्रॉनिक तरीके से भेजने की अनुमति देते हैं। फिर भी कोर्ट सबसे पहले डाक से डिलीवरी देखता है, और संदेश मिला या नहीं, इस पर विवाद केस कमज़ोर कर सकता है। व्यावहारिक तरीका यह है कि चेक देने वाले के हर ज्ञात पते पर स्पीड पोस्ट से नोटिस भेजें और साथ में वही नोटिस ईमेल या WhatsApp पर भी भेजें। डिलीवरी के स्क्रीनशॉट रखें।"
       },
       {
-        "q": "केस में कितना समय लगता है?",
-        "a": "यह न्यायालय के कार्यभार पर निर्भर है। 2025 के दिशानिर्देशों का उद्देश्य संक्षिप्त विचारण और जल्दी समझौते से समय घटाना है।"
+        "q": "सिक्योरिटी चेक बाउंस होने पर क्या धारा 138 का केस बनता है?",
+        "a": "अक्सर हाँ। श्रीपति सिंह बनाम झारखंड राज्य (2021) में सुप्रीम कोर्ट ने कहा कि सिक्योरिटी के रूप में दिया चेक अपने-आप धारा 138 से बाहर नहीं होता। अगर चेक पेश करने की तारीख पर कर्ज या भुगतान देय हो चुका था और उधारकर्ता ने उसे किसी और तरीके से नहीं चुकाया, तो सिक्योरिटी चेक के बाउंस होने पर भी मुकदमा चल सकता है। जवाब समझौते और तथ्यों पर निर्भर करता है: कर्ज सच में देय हुआ था या नहीं, कितना बकाया था, और चेक की राशि उससे मेल खाती है या नहीं। कर्ज का समझौता, भुगतान का रिकॉर्ड और बकाया दिखाने वाले संदेश संभालकर रखें। फैसला सबूतों पर होता है।"
       },
       {
-        "q": "पोस्ट-डेटेड चेक की वैधता कब से गिनी जाती है?",
-        "a": "चेक पर लिखी तारीख से 3 माह।"
+        "q": "चेक बाउंस का केस कोर्ट में कितने समय में खत्म होता है?",
+        "a": "धारा 143(3) मजिस्ट्रेट से अपेक्षा करती है कि वह चेक केस को दाखिल होने के छह महीने में निपटाने की कोशिश करे, और ऐसे मामले सारांश विचारण से चलते हैं। व्यवहार में कोर्ट के कामकाज और तारीखों के कारण कई केस एक से तीन साल तक चलते हैं। दो चीज़ें समय घटा सकती हैं। पहली, सुप्रीम कोर्ट के 2025 के दिशानिर्देश ईमेल और WhatsApp से समन भेजने और जल्दी समझौते को बढ़ावा देते हैं। दूसरी, धारा 143A में कोर्ट आरोपी को चेक राशि का 20% तक अंतरिम मुआवज़ा देने का आदेश दे सकता है, जिससे अक्सर दूसरा पक्ष समझौते पर आता है। पहले दिन ही पूरे कागज़, यानी मूल चेक, मेमो, नोटिस और डाक रसीद, दाखिल करने से भी देरी बचती है।"
+      },
+      {
+        "q": "चेक बाउंस केस में समझौता करने में कितना खर्च आता है?",
+        "a": "धारा 147 के तहत केस का किसी भी चरण पर समझौता (कंपाउंडिंग) हो सकता है। संजाबिज तारी बनाम किशोर एस. बोरकर (2025 INSC 1158, 25 सितंबर 2025) में सुप्रीम कोर्ट ने चेक राशि के ऊपर लगने वाला खर्च तय किया। बचाव पक्ष के साक्ष्य से पहले समझौता करने पर कोई अतिरिक्त खर्च नहीं। बचाव साक्ष्य के बाद पर फैसले से पहले, चेक राशि का 5% अतिरिक्त। सत्र न्यायालय या हाई कोर्ट में 7.5%, और सुप्रीम कोर्ट में 10%। इसी फैसले में जिला अदालतों से QR कोड या UPI लिंक देने को कहा गया ताकि चेक राशि सीधे चुकाई जा सके। अगर आप आरोपी हैं और भुगतान करना चाहते हैं, तो जल्दी समझौता सबसे सस्ता रास्ता है।"
+      },
+      {
+        "q": "चेक बाउंस केस में कोर्ट क्या सज़ा दे सकता है?",
+        "a": "धारा 138 के तहत कोर्ट चेक देने वाले को दो साल तक की कैद, चेक राशि के दोगुने तक जुर्माना, या दोनों की सज़ा दे सकता है। ज़्यादातर मामलों में कोर्ट शिकायतकर्ता को मुआवज़ा, आम तौर पर ब्याज सहित चेक राशि, देने का आदेश देता है, और कैद तब होती है जब आरोपी भुगतान नहीं करता। यह अपराध जमानती है, इसलिए पहली पेशी पर आम तौर पर जमानत मिल जाती है। दोषसिद्धि के बाद सत्र न्यायालय में अपील हो सकती है, पर धारा 148 के तहत अपील कोर्ट जुर्माने या मुआवज़े का कम से कम 20% जमा करने का आदेश दे सकता है। कंपनी या फर्म के चेक में धारा 141 के तहत उसका काम संभालने वाले निदेशक या साझेदार भी ज़िम्मेदार होते हैं।"
+      },
+      {
+        "q": "दूसरा व्यक्ति किसी और शहर में रहता है, तो चेक बाउंस का केस कहाँ करें?",
+        "a": "आप अपने शहर में केस कर सकते हैं। 2015 में जोड़ी गई धारा 142(2) के अनुसार, अगर चेक आपके खाते के माध्यम से जमा किया गया था, तो केस उस अदालत में होगा जिसके क्षेत्र में आपके खाते वाली बैंक शाखा है। चेक देने वाला कहाँ रहता है या उसका बैंक कहाँ है, इससे फर्क नहीं पड़ता। जैसे, अगर आप इंदौर में रहते हैं और चेक इंदौर के अपने खाते में जमा किया, तो केस इंदौर में होगा, चाहे चेक देने वाला दिल्ली या मुंबई में हो। अगर चेक सीधे देने वाले के बैंक के काउंटर पर पेश किया गया था, तो केस उस शाखा के क्षेत्र में होगा।"
       }
     ],
     "sources": [
@@ -1189,10 +1353,10 @@
     "published": "2026-12-20",
     "updated": "2026-12-20",
     "title": "Got a bounced cheque? How do you get your money back?",
-    "seoTitle": "Cheque bounced? How to recover your money under Section 138 NI Act",
+    "seoTitle": "Cheque bounced? How to recover your money",
     "short": "Cheque bounce case (Section 138)",
     "coverHi": "Cheque Bounce",
-    "description": "Cheque bounced? The 30-day legal notice, 15 days to pay, one month to file, which court, up to 2 years' punishment, interim compensation and the Supreme Court's 2025 guidelines.",
+    "description": "Cheque bounced? The 30-day legal notice, 15 days to pay and one month to file a Section 138 NI Act case. The steps, documents and interim compensation.",
     "keywords": [
       "cheque bounce case procedure",
       "section 138 NI Act notice",
@@ -1208,24 +1372,36 @@
     ],
     "faqs": [
       {
-        "q": "Is an FIR lodged for a bounced cheque?",
-        "a": "No. Under Section 138 the court acts only on a written complaint. Separate facts of cheating are a different matter."
+        "q": "Can I file an FIR with the police if a cheque given to me bounces?",
+        "a": "No. A bounced cheque under Section 138 of the Negotiable Instruments Act is not a matter for an FIR. The court acts only on a written complaint filed by the payee or holder of the cheque before the Judicial Magistrate, as Section 142 requires. The police have no role in that case. If the facts also show that the person intended to cheat you from the very start, for example by giving a cheque from an account they knew was closed, a separate complaint for cheating under Section 318 of the Bharatiya Nyaya Sanhita may be possible. That is a different offence with different proof. For most people, the right route is the legal notice within 30 days of the bank's return memo, then the Section 138 complaint."
       },
       {
-        "q": "Can the notice be sent on WhatsApp?",
-        "a": "The safe route is registered post or speed post. Sending an electronic copy as well can help."
+        "q": "What is the time limit to send a legal notice after a cheque bounces?",
+        "a": "The notice must be sent within 30 days of the day you receive the bank's return memo, the slip that says why the cheque was not paid. This limit comes from clause (b) of the proviso to Section 138 and is strictly applied: a late notice usually means no case under Section 138, although a civil suit for the money may still be possible. The notice should state the cheque number, date, amount and bank, the debt it was given for, the date and reason of return, and a demand to pay within 15 days. Send it by registered post or speed post and keep the receipt and tracking report, because you will need to prove when it was delivered."
       },
       {
-        "q": "Is there a case if a security cheque bounces?",
-        "a": "Generally yes, if the debt was due and enforceable on the date the cheque was presented. Each case turns on its facts."
+        "q": "Can a cheque bounce legal notice be sent by WhatsApp or email?",
+        "a": "The safest proof is still registered post or speed post, with the receipt and tracking report kept for court. Some High Courts have accepted a notice sent by email or WhatsApp where delivery could be shown, and the Supreme Court's 2025 guidelines on cheque cases allow summons to be served electronically. But delivery by post is what courts check first, and a dispute about whether a message was received can weaken your case. The practical approach is to send the notice by speed post to every known address of the drawer and, in addition, send the same notice by email or WhatsApp. Keep screenshots showing delivery. This covers you whichever proof the court asks for."
       },
       {
-        "q": "How long does a case take?",
-        "a": "It depends on the court's workload. The 2025 guidelines aim to shorten it through summary trial and early settlement."
+        "q": "Is there a case under Section 138 if a security cheque bounces?",
+        "a": "Often yes. In Sripati Singh v. State of Jharkhand (2021), the Supreme Court held that a cheque given as security is not automatically outside Section 138. If the loan or payment had become due on the date the cheque was presented, and the borrower had not paid it by other means, the dishonour of the security cheque can be prosecuted. The answer depends on the agreement and the facts: whether the debt had actually fallen due, how much was outstanding, and whether the cheque amount matches it. Keep the loan agreement, payment records and any messages that show the amount owed. The accused can try to prove that nothing was due, and the court decides on the evidence."
       },
       {
-        "q": "From when is a post-dated cheque's validity counted?",
-        "a": "Three months from the date written on the cheque."
+        "q": "How long does a cheque bounce case take in court?",
+        "a": "Section 143(3) of the Negotiable Instruments Act asks the Magistrate to try to finish a cheque case within six months of filing, and cases are tried summarily. In practice, many take longer because of court workload and adjournments, often one to three years. Two things can shorten it. First, the Supreme Court's 2025 guidelines allow summons by email and WhatsApp and push courts to encourage early settlement. Second, under Section 143A the court can order the accused to pay up to 20% of the cheque amount as interim compensation, which often brings the other side to settle. Filing complete papers on day one, including the original cheque, return memo, notice and postal proof, also avoids delays."
+      },
+      {
+        "q": "How much does it cost to settle a cheque bounce case?",
+        "a": "Section 147 allows the case to be settled (compounded) at any stage. In Sanjabij Tari v. Kishore S. Borcar (2025 INSC 1158, 25 September 2025), the Supreme Court revised what it costs on top of the cheque amount. Settling before the defence evidence is recorded costs nothing extra. After defence evidence but before judgment, the accused pays an extra 5% of the cheque amount. In the Sessions Court or High Court it is 7.5%, and in the Supreme Court 10%. The same judgment asked District Courts to provide QR code or UPI links so the cheque amount can be paid directly. If you are the accused and intend to pay, settling early is the cheapest route."
+      },
+      {
+        "q": "What punishment can the court give in a cheque bounce case?",
+        "a": "Under Section 138, the court can sentence the drawer to imprisonment of up to two years, a fine of up to twice the cheque amount, or both. In most cases courts order compensation to the complainant, usually the cheque amount with interest, and use imprisonment where the accused does not pay. The offence is bailable, so the accused is normally released on bail when they first appear. If convicted, the accused can appeal to the Sessions Court, but under Section 148 the appellate court can order a deposit of at least 20% of the fine or compensation. Where the cheque was issued by a company or firm, Section 141 makes the directors or partners in charge of its business liable too."
+      },
+      {
+        "q": "Where should I file a cheque bounce case if the other person lives in another city?",
+        "a": "You can file in your own city. Under Section 142(2), added in 2015, where the cheque was deposited through your account, the case lies in the court within whose area your bank branch that holds the account is located. It does not matter where the drawer lives or where their bank is. So if you live in Indore and deposited the cheque in your Indore account, you file in Indore even if the drawer is in Delhi or Mumbai. If the cheque was presented over the counter at the drawer's bank, the case lies where that branch is. All cases on cheques by the same drawer to the same payee then go to that one court."
       }
     ],
     "sources": [
@@ -1257,13 +1433,13 @@
     "published": "2026-12-19",
     "updated": "2026-12-19",
     "title": "किसी ने आपकी जमीन पर कब्जा कर लिया है? उसे वापस कैसे पाएँ?",
-    "seoTitle": "जमीन पर किसी ने कब्जा कर लिया? वापस कैसे पाएँ: धारा 250 भू-राजस्व संहिता",
+    "seoTitle": "जमीन पर किसी ने कब्जा कर लिया? वापस कैसे लें",
     "short": "जमीन पर अवैध कब्जा",
     "coverHi": "अवैध कब्जा",
     "coverEn": "Illegal Possession",
     "titleEn": "Someone has taken over your land? How do you get it back?",
     "summaryEn": "Someone has occupied your land? Restoration through the Tehsildar under Section 250 MPLRC, a suit under Section 6 Specific Relief Act, a criminal trespass complaint under Section 329 BNS, documents and process.",
-    "description": "किसी ने आपकी खेती की जमीन पर कब्जा कर लिया है? धारा 250 के अंतर्गत तहसीलदार से कब्जा वापसी, 6 माह के भीतर सिविल वाद (विशिष्ट अनुतोष अधिनियम धारा 6), BNS धारा 329 में शिकायत, दस्तावेज़ और प्रक्रिया।",
+    "description": "किसी ने आपकी खेती की जमीन पर कब्जा कर लिया? धारा 250 भू-राजस्व संहिता में तहसीलदार से कब्जा वापस, समय-सीमा, ज़रूरी कागज़ और दीवानी उपाय।",
     "keywords": [
       "जमीन पर अवैध कब्जा कैसे हटाएं",
       "कब्जा हटाने का आवेदन",
@@ -1279,28 +1455,32 @@
     ],
     "faqs": [
       {
-        "q": "क्या तहसीलदार मकान या प्लॉट का कब्जा हटा सकता है?",
-        "a": "धारा 250 भूमिस्वामी की भूमि के लिए है। शहरी मकान, फ्लैट या प्लॉट के लिए सामान्यतः सिविल न्यायालय का रास्ता अपनाना होता है।"
+        "q": "मध्य प्रदेश में खेती की ज़मीन से अवैध कब्जा कैसे हटवाएँ?",
+        "a": "मध्य प्रदेश भू-राजस्व संहिता की धारा 250 के तहत तहसील में या राजस्व प्रकरण पोर्टल पर तहसीलदार को आवेदन दें, और बेदखली की तारीख व तरीका लिखें। वर्तमान खसरा, B-1, नक्शे का अंश, विक्रय पत्र, नामांतरण आदेश या उत्तराधिकार के कागज़, और कब्जे की फोटो, वीडियो या गवाहों का विवरण लगाएँ। तहसीलदार कारण बताओ नोटिस देता है, पटवारी या राजस्व निरीक्षक से मौका रिपोर्ट लेता है, और बेदखली अनुचित पाए जाने पर कब्जा लौटाने का आदेश देता है। आदेश में मुआवज़ा, ₹50,000 तक जुर्माना, दोबारा कब्जा न करने का बंधपत्र, और सात दिन में न हटने पर सिविल कारावास भी हो सकता है।"
       },
       {
-        "q": "कब्जा हुए 6 महीने से ज़्यादा हो गए, अब क्या?",
-        "a": "धारा 250 का आवेदन फिर भी किया जा सकता है, पर अंतरिम आदेश की सुविधा और धारा 6 का वाद 6 माह के भीतर के लिए ही है। सिविल न्यायालय में स्वत्व के आधार पर कब्जा वापसी का वाद भी दायर किया जा सकता है।"
+        "q": "ज़मीन पर कब्जा होने के बाद कितने समय में कदम उठाना चाहिए?",
+        "a": "जितनी जल्दी हो सके, और बेहतर है छह महीने के भीतर। बेदखली के छह महीने के भीतर धारा 250 का आवेदन करने पर तहसीलदार मामला तय होने तक अंतरिम आदेश दे सकता है। यही छह महीने विशिष्ट अनुतोष अधिनियम की धारा 6 के दावे की सीमा है, जिसमें केवल पहले का कब्जा और अवैध बेदखली साबित करनी होती है, स्वत्व नहीं। छह महीने बाद भी धारा 250 में आवेदन या स्वत्व के आधार पर कब्जे का नियमित दीवानी दावा हो सकता है, पर उसमें ज़्यादा समय लगता है और स्वामित्व का पूरा सबूत देना होता है। हर महीने की देरी मामला कमज़ोर करती है।"
       },
       {
-        "q": "क्या पुलिस कब्जा हटा सकती है?",
-        "a": "पुलिस अपराध (जैसे अतिचार, धमकी) पर कार्रवाई करती है। कब्जा किसका है, यह राजस्व अधिकारी या सिविल न्यायालय तय करते हैं।"
+        "q": "क्या तहसीलदार मकान या शहरी प्लॉट से अवैध कब्जा हटा सकता है?",
+        "a": "धारा 250 राजस्व रिकॉर्ड में दर्ज भूमिस्वामी की ज़मीन, मुख्य रूप से खेती की ज़मीन, के लिए है। शहर के मकान, फ्लैट, दुकान या प्लॉट के लिए सामान्य रास्ता दीवानी अदालत है। अगर बेदखली पिछले छह महीने में हुई है, तो विशिष्ट अनुतोष अधिनियम की धारा 6 का दावा स्वत्व साबित किए बिना कब्जा वापस दिला सकता है। छह महीने बाद अपने स्वत्व के आधार पर घोषणा और कब्जे का दावा करें, साथ में आगे निर्माण या बिक्री रोकने के लिए अस्थायी निषेधाज्ञा का आवेदन दें। जबरन घुसने या धमकी पर भारतीय न्याय संहिता की धारा 329 में आपराधिक अतिचार की पुलिस शिकायत भी कर सकते हैं।"
       },
       {
-        "q": "कब्जाधारी कहे कि उसने जमीन खरीदी है, तो?",
-        "a": "स्वत्व का विवादित प्रश्न सिविल न्यायालय तय करता है। ऐसी स्थिति में घोषणा और कब्जा वापसी का वाद उपयुक्त होता है।"
+        "q": "क्या पुलिस ज़मीन पर कब्जा करने वाले को हटा सकती है?",
+        "a": "मालिकाना हक तय करके नहीं। पुलिस अपराधों पर कार्रवाई करती है: जबरन घुसना, धमकी, फसल या बाड़ को नुकसान, और भारतीय न्याय संहिता की धारा 329 में आपराधिक अतिचार। फोटो और गवाहों के विवरण के साथ थाने में लिखित शिकायत दें। FIR दर्ज न हो, तो पुलिस अधीक्षक और फिर धारा 175(3) BNSS के तहत मजिस्ट्रेट के पास जाएँ। पर कब्जे का हकदार कौन है, यह धारा 250 में तहसीलदार या दीवानी अदालत तय करती है, इसलिए वह कार्यवाही भी करें। ज़मीन बलपूर्वक वापस लेने की कोशिश कभी न करें, क्योंकि इससे आप पर ही आपराधिक मामला बन सकता है।"
       },
       {
-        "q": "क्या कब्जाधारी से नुकसान की भरपाई मिल सकती है?",
-        "a": "धारा 250 में ₹10,000 प्रति हेक्टेयर प्रति वर्ष की दर से क्षतिपूर्ति का प्रावधान है। सिविल वाद में अंतःकालीन लाभ (mesne profits) भी माँगे जा सकते हैं।"
+        "q": "कब्जा करने वाला कहे कि उसने ज़मीन खरीदी है, तो क्या करें?",
+        "a": "अगर कब्जा करने वाला विक्रय पत्र दिखाए या मालिकाना हक का दावा करे, तो विवाद स्वत्व का हो जाता है, और तहसीलदार स्वत्व का अंतिम फैसला नहीं कर सकता। सही मंच दीवानी अदालत है, जहाँ स्वत्व की घोषणा, कब्जा वापसी और स्थायी निषेधाज्ञा का दावा किया जाता है, साथ में ज़मीन बेचने या उस पर निर्माण रोकने के लिए अस्थायी निषेधाज्ञा का आवेदन। अगर उसका विक्रय पत्र फर्जी कागज़ों पर बना है, तो दावे में विशिष्ट अनुतोष अधिनियम की धारा 31 के तहत उसे रद्द करने की माँग भी की जा सकती है, और पुलिस में जालसाज़ी की शिकायत दी जा सकती है। दाखिल करने से पहले अपने स्वत्व दस्तावेज़, खसरे का इतिहास और नामांतरण आदेश जुटाएँ।"
       },
       {
-        "q": "सरकारी जमीन पर अतिक्रमण की शिकायत कैसे करें?",
-        "a": "धारा 248 के अंतर्गत तहसीलदार को लिखित शिकायत दें, साथ में खसरा और मौके की फोटो।"
+        "q": "अवैध कब्जे की अवधि के लिए क्या मुआवज़ा मिल सकता है?",
+        "a": "हाँ। मध्य प्रदेश भू-राजस्व संहिता की धारा 250 के तहत तहसीलदार कब्जा करने वाले को अवैध कब्जे की अवधि के लिए ₹10,000 प्रति हेक्टेयर प्रति वर्ष की दर से मुआवज़ा देने का आदेश दे सकता है, जो भू-राजस्व के बकाये की तरह वसूला जाता है, और ₹50,000 तक जुर्माना भी लगा सकता है। कब्जे के दीवानी दावे में अंतःकालीन लाभ (मेस्ने प्रॉफिट) माँगा जा सकता है, यानी वह आय जो कब्जा करने वाले ने ज़मीन से कमाई या कमा सकता था, और राशि अदालत सबूतों पर तय करती है। फसल, क्षेत्र में किराये की दर और कब्जा शुरू होने की तारीख का रिकॉर्ड रखें, क्योंकि यही आपकी माँगी राशि का आधार बनते हैं।"
+      },
+      {
+        "q": "सरकारी या सार्वजनिक ज़मीन पर अतिक्रमण की शिकायत कैसे करें?",
+        "a": "मध्य प्रदेश भू-राजस्व संहिता की धारा 248 के तहत तहसीलदार को लिखित शिकायत दें। ज़मीन का विवरण, खसरा नंबर और गाँव लिखें, और फोटो तथा उपलब्ध हो तो नक्शा या सीमांकन रिपोर्ट लगाएँ। कोई भी व्यक्ति शिकायत कर सकता है; पड़ोसी ज़मीन का मालिक होना ज़रूरी नहीं। तहसीलदार अतिक्रमणकारी को बेदखल कर ₹1 लाख तक जुर्माना लगा सकता है। शिकायत की पावती रखें और कुछ न हो तो लिखित में फॉलो-अप करें। तालाब, सड़क या नाले जैसे गंभीर अतिक्रमण पर अधिकारी लंबे समय तक कार्रवाई न करें, तो निर्देश के लिए उच्च न्यायालय में रिट याचिका पर विचार किया जा सकता है।"
       }
     ],
     "sources": [
@@ -1332,10 +1512,10 @@
     "published": "2026-12-19",
     "updated": "2026-12-19",
     "title": "Someone has taken over your land? How do you get it back?",
-    "seoTitle": "Someone occupied your land? How to get it back (Section 250 MPLRC)",
+    "seoTitle": "Someone occupied your land? How to get it back",
     "short": "Illegal possession of land",
     "coverHi": "Illegal Possession",
-    "description": "Someone has occupied your land? How to get possession back through the Tehsildar under Section 250 MPLRC, a suit under Section 6 Specific Relief Act, a criminal trespass complaint under Section 329 BNS, documents and process.",
+    "description": "Someone has occupied your farmland? How the Tehsildar restores possession under Section 250 MPLRC, the time limits, the papers you need and civil remedies.",
     "keywords": [
       "illegal possession of land India",
       "remove encroachment from private land",
@@ -1351,28 +1531,32 @@
     ],
     "faqs": [
       {
-        "q": "Can the Tehsildar remove possession from a house or plot?",
-        "a": "Section 250 is for a bhumiswami's land. For an urban house, flat or plot, the civil court is usually the route."
+        "q": "How do I remove someone who has illegally occupied my agricultural land in Madhya Pradesh?",
+        "a": "Apply to the Tehsildar under Section 250 of the Madhya Pradesh Land Revenue Code, at the tehsil or on the revenue case portal, stating the date and manner of dispossession. Attach the current khasra, B-1, map extract, your sale deed, mutation order or inheritance papers, and photos, video or witness details of the occupation. The Tehsildar issues a show cause notice, gets a spot report from the Patwari or Revenue Inspector, and if the dispossession is found improper, orders possession restored to you. The order can include compensation, a fine of up to ₹50,000, a bond against re-entry, and civil prison if the occupant does not leave within seven days."
       },
       {
-        "q": "It has been more than six months. What now?",
-        "a": "You can still apply under Section 250, but interim orders and the Section 6 suit are limited to six months. A title-based suit for possession remains open."
+        "q": "How soon must I act after someone takes possession of my land?",
+        "a": "As soon as possible, and ideally within six months. If you apply under Section 250 within six months of dispossession, the Tehsildar can pass an interim order while the case is decided. The same six months is the limit for a suit under Section 6 of the Specific Relief Act, in which you need to prove only your earlier possession and the unlawful dispossession, not your title. After six months you can still apply under Section 250, or file a regular civil suit for possession based on title, which takes longer and needs full proof of ownership. Every month of delay weakens the case and makes evidence harder to gather."
       },
       {
-        "q": "Can the police remove the occupant?",
-        "a": "The police act on offences such as trespass or threats. Who is entitled to possession is decided by the revenue officer or the civil court."
+        "q": "Can the Tehsildar remove illegal possession from a house or urban plot?",
+        "a": "Section 250 is meant for a bhumiswami's land recorded in the revenue records, which mainly means agricultural land. For a house, flat, shop or plot in a city, the usual route is the civil court. If you were dispossessed within the last six months, a suit under Section 6 of the Specific Relief Act lets you recover possession without proving title. After six months, file a suit for declaration and possession based on your title, with an application for a temporary injunction to stop further construction or sale. For forcible entry or threats, you can also complain to the police for criminal trespass under Section 329 of the Bharatiya Nyaya Sanhita."
       },
       {
-        "q": "The occupant says they bought the land. Then?",
-        "a": "A disputed question of title is for the civil court; a suit for declaration and possession fits."
+        "q": "Can the police remove someone who has occupied my land?",
+        "a": "Not by deciding who owns it. The police act on offences: forcible entry, threats, damage to crops or fencing, and criminal trespass under Section 329 of the Bharatiya Nyaya Sanhita. Give a written complaint at the police station with photos and witness details. If no FIR is registered, approach the Superintendent of Police, and then the Magistrate under Section 175(3) BNSS. But the question of who is entitled to possession is decided by the Tehsildar under Section 250 or by the civil court, so file those proceedings too. Never try to take the land back by force, because that can lead to a criminal case against you."
       },
       {
-        "q": "Can I get compensation?",
-        "a": "Section 250 provides ₹10,000 per hectare per year. In a civil suit you can also claim mesne profits."
+        "q": "What if the person occupying my land says they bought it?",
+        "a": "If the occupant shows a sale deed or claims ownership, the dispute becomes one of title, and the Tehsildar cannot finally decide title. The proper forum is the civil court, through a suit for declaration of title, recovery of possession and permanent injunction, with an application for a temporary injunction to stop the land being sold or built on. If the occupant's sale deed was made on forged papers, the suit can also seek cancellation of that deed under Section 31 of the Specific Relief Act, and a forgery complaint can be filed with the police. Gather your title documents, the khasra history and the mutation orders before filing."
       },
       {
-        "q": "How do I report encroachment on government land?",
-        "a": "Give a written complaint to the Tehsildar under Section 248 with the khasra and photos."
+        "q": "Can I get compensation for the period my land was illegally occupied?",
+        "a": "Yes. Under Section 250 of the Madhya Pradesh Land Revenue Code, the Tehsildar can order the occupant to pay compensation at ₹10,000 per hectare per year for the period of illegal possession, recoverable as arrears of land revenue, and can impose a fine of up to ₹50,000. In a civil suit for possession, you can claim mesne profits, which means the income the occupant made or could have made from the land, and the court decides the amount on evidence. Keep records of crops, rent rates in the area and the date the occupation began, because these support the amount you claim."
+      },
+      {
+        "q": "How do I report encroachment on government or public land?",
+        "a": "Give a written complaint to the Tehsildar under Section 248 of the Madhya Pradesh Land Revenue Code. Describe the land, give the khasra number and village, and attach photographs and, if you have it, a map or demarcation report. Anyone can complain; you do not need to own neighbouring land. The Tehsildar can evict the encroacher and impose a fine of up to ₹1 lakh. Keep the acknowledgement of your complaint and follow up in writing if nothing happens. If the authorities do not act for a long time on a serious encroachment, such as on a pond, road or drain, a writ petition in the High Court seeking a direction can be considered."
       }
     ],
     "sources": [
@@ -1404,13 +1588,13 @@
     "published": "2026-12-19",
     "updated": "2026-12-19",
     "title": "आपके खिलाफ झूठी FIR दर्ज हुई है? क्या हाई कोर्ट उसे रद्द कर सकता है?",
-    "seoTitle": "झूठी FIR दर्ज हुई? हाई कोर्ट से रद्द कैसे कराएँ: BNSS धारा 528",
+    "seoTitle": "झूठी FIR दर्ज हुई? हाई कोर्ट से रद्द कैसे कराएँ",
     "short": "FIR रद्द (Quashing)",
     "coverHi": "FIR रद्द",
     "coverEn": "FIR Quashing",
     "titleEn": "Is a false FIR registered against you? Can the High Court quash it?",
     "summaryEn": "How the High Court quashes a false or baseless FIR: Section 528 BNSS, the Bhajan Lal categories, quashing on compromise, Article 226, documents and leading Supreme Court judgments.",
-    "description": "झूठी या आधारहीन FIR को उच्च न्यायालय से रद्द कराने का तरीका: BNSS धारा 528, भजन लाल के 7 आधार, समझौते से FIR रद्द, अनुच्छेद 226, दस्तावेज़ और सुप्रीम कोर्ट के प्रमुख निर्णय।",
+    "description": "झूठी या आधारहीन FIR को हाई कोर्ट BNSS धारा 528 में कब रद्द करता है, भजन लाल के आधार, समझौते से रद्दीकरण और याचिका की तैयारी।",
     "keywords": [
       "FIR रद्द कैसे करें",
       "झूठी FIR को कैसे खत्म करें",
@@ -1426,28 +1610,32 @@
     ],
     "faqs": [
       {
-        "q": "FIR रद्द करने की याचिका कहाँ दायर होती है?",
-        "a": "उस उच्च न्यायालय में जिसके क्षेत्राधिकार में FIR दर्ज हुई है।"
+        "q": "FIR कौन-सी अदालत रद्द कर सकती है, और याचिका कहाँ दाखिल होती है?",
+        "a": "FIR केवल हाई कोर्ट रद्द कर सकता है; मजिस्ट्रेट या सत्र न्यायालय नहीं। याचिका उस हाई कोर्ट में दाखिल होती है जिसके क्षेत्र में FIR दर्ज हुई, भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 528 के तहत, जिसने 1 जुलाई 2024 से पुरानी CrPC की धारा 482 की जगह ली है। हाई कोर्ट अनुच्छेद 226 के रिट क्षेत्राधिकार में भी FIR रद्द कर सकता है, खासकर शुरुआती चरण में जब पुलिस कार्रवाई साफ तौर पर मनमानी हो। मध्य प्रदेश उच्च न्यायालय में ऐसी याचिकाएँ आम तौर पर विविध आपराधिक प्रकरण (MCRC) के रूप में दर्ज होती हैं। FIR की प्रमाणित प्रति और अपने पक्ष के सभी कागज़ लगाएँ।"
       },
       {
-        "q": "क्या आरोप-पत्र दाखिल होने के बाद भी FIR रद्द हो सकती है?",
-        "a": "हाँ। आरोप-पत्र दाखिल होने के बाद भी उच्च न्यायालय पूरी कार्यवाही रद्द कर सकता है।"
+        "q": "हाई कोर्ट किन आधारों पर FIR रद्द कर सकता है?",
+        "a": "मुख्य मार्गदर्शक हरियाणा राज्य बनाम भजन लाल (1992) है, जिसमें सुप्रीम कोर्ट ने सात उदाहरणात्मक स्थितियाँ बताईं। FIR तब रद्द हो सकती है जब उसके आरोप सच मान लेने पर भी कोई अपराध न बनता हो; जब केवल असंज्ञेय अपराध बनता हो और मजिस्ट्रेट के आदेश के बिना जाँच हुई हो; जब आरोप इतने बेतुके हों कि कोई समझदार व्यक्ति उन पर विश्वास न करे; जब कोई कानून कार्यवाही पर रोक लगाता हो या अलग उपाय देता हो; या जब FIR साफ तौर पर दुर्भावनापूर्ण और निजी रंजिश से दर्ज हो। इस चरण पर अदालत सबूत नहीं तौलती। मोहम्मद वाजिद बनाम उत्तर प्रदेश राज्य (2023) में सुप्रीम कोर्ट ने कहा कि बदले की भावना वाली FIR में हाई कोर्ट को पंक्तियों के बीच पढ़ना चाहिए।"
       },
       {
-        "q": "क्या समझौते से हर FIR रद्द हो जाती है?",
-        "a": "नहीं। निजी प्रकृति के विवादों में हो सकती है; हत्या, बलात्कार, डकैती जैसे गंभीर अपराधों और समाज के विरुद्ध अपराधों में नहीं।"
+        "q": "क्या आरोप पत्र दाखिल होने के बाद भी FIR रद्द हो सकती है?",
+        "a": "हाँ। धारा 528 BNSS के तहत हाई कोर्ट का अधिकार पुलिस के आरोप पत्र दाखिल करने के बाद भी बना रहता है, और अगर पूरी सामग्री से अपराध न बनता हो या मामला प्रक्रिया का दुरुपयोग हो, तो वह आरोप पत्र और पूरी कार्यवाही रद्द कर सकता है। उस चरण पर अदालत केवल FIR नहीं, बल्कि आरोप पत्र और उसके दस्तावेज़ देखती है, इसलिए उन्हें याचिका के साथ लगाएँ। अगर हाई कोर्ट रद्द करने से इनकार करे, तो भी आरोप तय होते समय विचारण न्यायालय में उन्मोचन (डिस्चार्ज) का आवेदन कर सकते हैं कि आपके खिलाफ आगे बढ़ने का पर्याप्त आधार नहीं है।"
       },
       {
-        "q": "CrPC 482 और BNSS 528 में क्या अंतर है?",
-        "a": "प्रावधान का सार वही है; केवल धारा संख्या बदली है। CrPC 482 पर दिए गए निर्णय धारा 528 पर भी लागू होते हैं।"
+        "q": "क्या दोनों पक्षों में समझौता होने पर आपराधिक मामला रद्द हो सकता है?",
+        "a": "अक्सर हाँ, अगर विवाद मुख्य रूप से निजी हो। ज्ञान सिंह बनाम पंजाब राज्य (2012) में सुप्रीम कोर्ट ने कहा कि अशमनीय अपराध भी रद्द हो सकते हैं जहाँ विवाद मुख्यतः दीवानी, व्यापारिक, साझेदारी या वैवाहिक हो और पक्षों ने सच्चा समझौता किया हो। नरिंदर सिंह (2014) और परबतभाई आहीर (2017) ने जोड़ा कि हत्या, बलात्कार, डकैती और समाज के खिलाफ अपराध जैसे गंभीर अपराध केवल समझौते पर रद्द नहीं होते। शमनीय अपराधों का समझौता धारा 359 BNSS के तहत विचारण न्यायालय में होता है। समझौते पर रद्दीकरण के लिए लिखित समझौता और शिकायतकर्ता का शपथ पत्र चाहिए, और अदालत आम तौर पर दोनों पक्षों की मौजूदगी में समझौते की पुष्टि करती है।"
       },
       {
-        "q": "क्या याचिका दायर करने से गिरफ्तारी रुक जाती है?",
-        "a": "अपने-आप नहीं। अंतरिम संरक्षण अलग से माँगना होता है, या अग्रिम जमानत का आवेदन करना होता है।"
+        "q": "क्या धारा 528 BNSS का कानून धारा 482 CrPC से अलग है?",
+        "a": "नहीं, सार में वही है। धारा 528 BNSS हाई कोर्ट की उसी अंतर्निहित शक्ति को दोहराती है जो दंड प्रक्रिया संहिता की धारा 482 में थी: किसी आदेश को प्रभावी करने, किसी अदालत की प्रक्रिया का दुरुपयोग रोकने, या अन्यथा न्याय के उद्देश्य पूरे करने की शक्ति। केवल धारा संख्या बदली है। इसलिए धारा 482 CrPC के तहत दिए गए सुप्रीम कोर्ट के फैसले, जैसे भजन लाल, ज्ञान सिंह और नीहारिका इंफ्रास्ट्रक्चर, धारा 528 BNSS की याचिकाओं में भी मार्गदर्शन करते हैं। 1 जुलाई 2024 से पहले दर्ज FIR में, मामले के चरण के अनुसार, याचिका में CrPC का हवाला भी दिया जा सकता है।"
       },
       {
-        "q": "उच्च न्यायालय याचिका निरस्त कर दे तो?",
-        "a": "सर्वोच्च न्यायालय में विशेष अनुमति याचिका दायर की जा सकती है, या ट्रायल में आरोप तय होने के स्तर पर उन्मोचन (discharge) का आवेदन दिया जा सकता है।"
+        "q": "क्या FIR रद्दीकरण की याचिका दाखिल करने से गिरफ्तारी रुक जाती है?",
+        "a": "अपने-आप नहीं। याचिका दाखिल करने से जाँच नहीं रुकती, और कानून अनुमति दे तो पुलिस आगे बढ़ सकती है, गिरफ्तारी सहित। नीहारिका इंफ्रास्ट्रक्चर बनाम महाराष्ट्र राज्य (2021) में सुप्रीम कोर्ट ने कहा कि हाई कोर्ट को बिना कारण नियमित रूप से 'कोई दंडात्मक कार्रवाई नहीं' के आदेश नहीं देने चाहिए। आप याचिका में कारण बताते हुए अंतरिम सुरक्षा माँग सकते हैं, और उचित मामले में अदालत यह दे सकती है। गिरफ्तारी का वास्तविक खतरा हो, तो सुरक्षित रास्ता है रद्दीकरण याचिका के साथ सत्र न्यायालय में धारा 482 BNSS के तहत अग्रिम जमानत का आवेदन। याचिका लंबित रहने के दौरान पुलिस नोटिस का पालन करते रहें।"
+      },
+      {
+        "q": "अगर हाई कोर्ट FIR रद्दीकरण की याचिका खारिज कर दे, तो क्या करें?",
+        "a": "हाई कोर्ट के आदेश के खिलाफ सुप्रीम कोर्ट में विशेष अनुमति याचिका दाखिल कर सकते हैं, आम तौर पर 90 दिन के भीतर। याचिका खारिज होने से आपका दोष तय नहीं होता। मामला विचारण न्यायालय में आगे चलता है, जहाँ आरोप तय होते समय उन्मोचन का आवेदन कर सकते हैं कि सामग्री से आगे बढ़ने का पर्याप्त आधार नहीं दिखता। विचारण में आप जिरह से सबूतों को परख सकते हैं और अपना बचाव पेश कर सकते हैं। अगर अब तक नहीं किया है, तो गिरफ्तारी हुई है या नहीं, उसके अनुसार अग्रिम या नियमित जमानत का आवेदन करें। जिन कागज़ों पर भरोसा किया था उन्हें संभालकर रखें, वे विचारण में काम आते हैं।"
       }
     ],
     "sources": [
@@ -1495,10 +1683,10 @@
     "published": "2026-12-19",
     "updated": "2026-12-19",
     "title": "Is a false FIR registered against you? Can the High Court quash it?",
-    "seoTitle": "False FIR against you? How to get it quashed (Section 528 BNSS)",
+    "seoTitle": "False FIR against you? How to get it quashed",
     "short": "FIR quashing",
     "coverHi": "FIR Quashing",
-    "description": "How the High Court quashes a false or baseless FIR: Section 528 BNSS, the Bhajan Lal categories, quashing on compromise, Article 226, documents and leading Supreme Court judgments.",
+    "description": "When the High Court quashes a false or baseless FIR under Section 528 BNSS, the Bhajan Lal grounds, quashing on compromise and how to prepare the petition.",
     "keywords": [
       "FIR quashing High Court",
       "section 528 BNSS",
@@ -1514,28 +1702,32 @@
     ],
     "faqs": [
       {
-        "q": "Where is a quashing petition filed?",
-        "a": "In the High Court within whose jurisdiction the FIR was registered."
+        "q": "Which court can quash an FIR, and where is the petition filed?",
+        "a": "Only the High Court can quash an FIR. A Magistrate or Sessions Court cannot. The petition is filed in the High Court within whose territorial jurisdiction the FIR was registered, under Section 528 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), which since 1 July 2024 has replaced Section 482 of the old CrPC. The High Court can also quash an FIR in its writ jurisdiction under Article 226, especially at an early stage where police action is plainly arbitrary. In the Madhya Pradesh High Court, quashing petitions are usually registered as Miscellaneous Criminal Cases (MCRC). Attach a certified copy of the FIR and every document that supports your case."
       },
       {
-        "q": "Can an FIR be quashed after the charge-sheet?",
-        "a": "Yes. The High Court can quash the entire proceeding even after the charge-sheet is filed."
+        "q": "On what grounds can the High Court quash an FIR?",
+        "a": "The main guide is State of Haryana v. Bhajan Lal (1992), where the Supreme Court listed seven illustrative situations. An FIR can be quashed where its allegations, even taken as true, disclose no offence; where they disclose only a non-cognizable offence investigated without a Magistrate's order; where they are so absurd that no prudent person would believe them; where a law bars the proceedings or gives a specific remedy; or where the FIR is plainly malicious and filed out of a private grudge. The court does not weigh evidence at this stage. In Mohammad Wajid v. State of U.P. (2023), the Supreme Court said the High Court should read between the lines where an FIR looks vengeful."
       },
       {
-        "q": "Does every compromise lead to quashing?",
-        "a": "No. It can for private disputes; not for grave offences such as murder, rape or dacoity, or offences against society."
+        "q": "Can an FIR be quashed after the charge-sheet has been filed?",
+        "a": "Yes. The High Court's power under Section 528 BNSS continues after the police file the charge-sheet, and it can quash the charge-sheet and the entire proceeding if the material, read as a whole, does not make out an offence or the case is an abuse of process. At that stage the court looks at the charge-sheet and its documents rather than just the FIR, so attach them to the petition. If the High Court declines to quash, you can still apply for discharge before the trial court when charges are framed, arguing that there is no sufficient ground to proceed against you."
       },
       {
-        "q": "What is the difference between Section 482 CrPC and Section 528 BNSS?",
-        "a": "The substance is the same; only the section number changed. Judgments under Section 482 CrPC apply to Section 528."
+        "q": "Can a criminal case be quashed if both parties settle?",
+        "a": "Often, yes, if the dispute is mainly private. In Gian Singh v. State of Punjab (2012), the Supreme Court held that even non-compoundable offences can be quashed where the dispute is predominantly civil, commercial, partnership or matrimonial in nature and the parties have genuinely settled. Narinder Singh (2014) and Parbatbhai Aahir (2017) added that grave offences such as murder, rape, dacoity and offences against society are not quashed merely on settlement. Compoundable offences are settled before the trial court under Section 359 BNSS. For quashing on compromise, a written settlement and the complainant's affidavit are needed, and the court usually verifies the settlement with both parties present."
       },
       {
-        "q": "Does filing the petition stop arrest?",
-        "a": "Not by itself. Interim protection must be sought, or anticipatory bail applied for."
+        "q": "Is the law different under Section 528 BNSS compared to Section 482 CrPC?",
+        "a": "No, in substance it is the same. Section 528 BNSS reproduces the High Court's inherent power that was in Section 482 of the Code of Criminal Procedure: to give effect to any order, to prevent abuse of the process of any court, or otherwise to secure the ends of justice. Only the section number has changed. So the Supreme Court's judgments decided under Section 482 CrPC, such as Bhajan Lal, Gian Singh and Neeharika Infrastructure, continue to guide quashing petitions filed under Section 528 BNSS. For FIRs registered before 1 July 2024, the petition may still refer to the CrPC, depending on the stage of the case."
       },
       {
-        "q": "What if the High Court dismisses the petition?",
-        "a": "A special leave petition can be filed in the Supreme Court, or a discharge application can be made at the stage of framing charges."
+        "q": "Does filing a quashing petition protect me from arrest?",
+        "a": "Not automatically. Filing the petition does not stay the investigation, and the police can continue, including arresting you if the law allows. In Neeharika Infrastructure v. State of Maharashtra (2021), the Supreme Court said High Courts should not routinely pass 'no coercive steps' orders without reasons. You can ask the High Court for interim protection in the petition, explaining why, and the court may grant it in a fit case. If arrest is a real risk, the safer course is to apply for anticipatory bail under Section 482 BNSS in the Sessions Court alongside the quashing petition. Keep answering police notices while the petition is pending."
+      },
+      {
+        "q": "What can I do if the High Court dismisses my quashing petition?",
+        "a": "You can file a special leave petition before the Supreme Court against the High Court's order, usually within 90 days. Dismissal of the quashing petition does not decide your guilt. The case then continues before the trial court, where you can apply for discharge when charges are framed, arguing that the material does not show sufficient ground to proceed. At trial you can test the evidence through cross-examination and lead your own defence. If you have not already done so, apply for anticipatory or regular bail depending on whether you have been arrested. Keep all the documents you relied on, because they remain useful at trial."
       }
     ],
     "sources": [
@@ -1583,13 +1775,13 @@
     "published": "2026-12-17",
     "updated": "2026-12-17",
     "title": "जमीन खरीदी या विरासत में मिली, पर रिकॉर्ड में नाम नहीं चढ़ा? नामांतरण कैसे कराएँ?",
-    "seoTitle": "रिकॉर्ड में नाम नहीं चढ़ा? MP में नामांतरण कैसे कराएँ (धारा 109-110)",
+    "seoTitle": "रिकॉर्ड में नाम नहीं चढ़ा? MP में नामांतरण कैसे कराएँ",
     "short": "नामांतरण (Mutation) की प्रक्रिया",
     "coverHi": "नामांतरण",
     "coverEn": "Mutation",
     "titleEn": "Land record still in the old owner's name? How do you get your name entered?",
     "summaryEn": "How land records are updated after a sale deed, inheritance or Will: who must report and when, the time limits for the Tehsildar, Cyber Tehsil, and the 45-day appeal to the SDO.",
-    "description": "रजिस्ट्री, विरासत या वसीयत के बाद मध्य प्रदेश में जमीन का नामांतरण कैसे होता है: धारा 109 व 110, नियम 2018, साइबर तहसील, आवश्यक दस्तावेज़, हर चरण की समय-सीमा, आपत्ति और SDO के समक्ष 45 दिन में अपील।",
+    "description": "रजिस्ट्री, विरासत या वसीयत के बाद मध्य प्रदेश में जमीन का नामांतरण: धारा 109-110, ऑनलाइन आवेदन, ज़रूरी कागज़, समय और आपत्ति या अपील।",
     "keywords": [
       "नामांतरण",
       "नामांतरण कैसे करें",
@@ -1608,28 +1800,32 @@
     ],
     "faqs": [
       {
-        "q": "मध्य प्रदेश में नामांतरण कितने दिन में हो जाता है?",
-        "a": "धारा 110 के अनुसार निर्विवाद मामले में आदेश प्रकरण दर्ज होने के 30 दिन में और विवादित मामले में 5 माह में होना चाहिए। पूरी प्रक्रिया निर्विवाद मामले में 2 माह और विवादित मामले में 6 माह में पूरी होनी चाहिए। साइबर तहसील में रजिस्ट्री आधारित निर्विवाद मामले औसतन लगभग 20 दिन में निपटने की जानकारी शासकीय दस्तावेज़ में दी गई है।"
+        "q": "मध्य प्रदेश में ज़मीन का नामांतरण कितने समय में होता है?",
+        "a": "मध्य प्रदेश भू-राजस्व संहिता की धारा 110 हर चरण की समय-सीमा तय करती है। प्रकरण दर्ज होने के बाद तहसीलदार को अविवादित नामांतरण 30 दिन में और विवादित 5 महीने में तय करना चाहिए। सभी चरण मिलाकर अविवादित मामला लगभग 2 महीने और विवादित लगभग 6 महीने में पूरा होना चाहिए। साइबर तहसील पर भारत सरकार के एक दस्तावेज़ के अनुसार, रजिस्ट्री आधारित अविवादित मामले औसतन लगभग 20 दिन में तय होते हैं। समय-सीमा से ज़्यादा लंबित मामलों की रिपोर्ट हर तिमाही कलेक्टर को जाती है। देरी हो तो तहसीलदार, फिर SDO या कलेक्टर को लिखित स्मरण पत्र आम तौर पर काम करता है।"
       },
       {
-        "q": "क्या रजिस्ट्री के बाद नामांतरण के लिए अलग से आवेदन देना पड़ता है?",
-        "a": "पंजीकृत दस्तावेज़ के मामले में पंजीयन अधिकारी 10 दिन में तहसीलदार को सूचना भेजता है और साइबर तहसील में प्रकरण अपने आप दर्ज होता है। फिर भी धारा 109 के अनुसार 6 माह में सूचना देने का दायित्व अधिकार पाने वाले का है, इसलिए स्थिति की जाँच करते रहें और ज़रूरत हो तो स्वयं सूचना दें।"
+        "q": "रजिस्ट्री के बाद क्या नामांतरण के लिए अलग से आवेदन करना पड़ता है?",
+        "a": "आम तौर पर नहीं, पर स्थिति देखते रहें। नामांतरण नियम, 2018 के नियम 4 के अनुसार पंजीयन अधिकारी 10 दिन के भीतर पंजीकृत दस्तावेज़ की सूचना तहसीलदार को भेजता है। 29 फरवरी 2024 से पूरे मध्य प्रदेश में साइबर तहसील रजिस्ट्री आधारित प्रकरण अपने-आप दर्ज करती है, पक्षकारों को SMS से सूचना देती है, और आपत्ति न आने पर ऑनलाइन आदेश देती है। फिर भी धारा 109 अधिकार पाने वाले व्यक्ति पर 6 महीने में सूचना देने की ज़िम्मेदारी डालती है। इसलिए राजस्व प्रकरण पोर्टल या तहसील में स्थिति देखें, और प्रकरण शुरू न हुआ हो तो निर्धारित प्रपत्र में खुद सूचना देकर पावती लें।"
       },
       {
-        "q": "पिता की मृत्यु के बाद जमीन का नामांतरण कैसे कराएँ?",
-        "a": "मृत्यु प्रमाण-पत्र, सभी वैध वारिसों की सूची, खसरे की प्रति और पहचान पत्र के साथ पटवारी या तहसीलदार को निर्धारित प्रारूप में सूचना दें। तहसीलदार सभी वारिसों को नोटिस और सार्वजनिक इश्तहार जारी कर नामांतरण आदेश करता है। किसी वारिस का नाम न छोड़ें।"
+        "q": "पिता की मृत्यु के बाद ज़मीन अपने नाम कैसे कराएँ?",
+        "a": "धारा 109 के अनुसार, हो सके तो 6 महीने के भीतर, निर्धारित प्रपत्र में पटवारी या तहसीलदार को उत्तराधिकार की सूचना दें। मृत्यु प्रमाण पत्र, सभी वारिसों की सूची और उनके हिस्से, वर्तमान खसरे की प्रति और पहचान पत्र लगाएँ। तहसीलदार प्रकरण दर्ज कर हर वारिस को नोटिस देता है और सार्वजनिक इश्तहार लगाता है। कोई आपत्ति न हो तो सभी वारिसों के नाम दर्ज हो जाते हैं। विवाहित बेटियों सहित किसी भी वारिस का नाम न छोड़ें, क्योंकि अधूरी सूची से आदेश को बाद में चुनौती दी जा सकती है। वारिस ज़मीन बाँटना चाहें, तो नामांतरण के बाद धारा 178 में बँटवारा अगला कदम है।"
       },
       {
-        "q": "क्या वसीयत के आधार पर नामांतरण हो सकता है?",
-        "a": "हाँ। मध्य प्रदेश उच्च न्यायालय की पूर्ण पीठ (फरवरी 2025) के अनुसार निर्विवाद वसीयत पर तहसीलदार वारिसों को नोटिस देकर नामांतरण कर सकता है, और मध्य प्रदेश में प्रोबेट अनिवार्य नहीं है। वसीयत पर विवाद हो तो उसकी वैधता सिविल न्यायालय तय करेगा।"
+        "q": "क्या मध्य प्रदेश में वसीयत के आधार पर नामांतरण हो सकता है?",
+        "a": "हाँ, अगर वसीयत अविवादित है। आनंद चौधरी बनाम मध्य प्रदेश राज्य (पूर्ण पीठ, 14 फरवरी 2025) में मध्य प्रदेश उच्च न्यायालय ने कहा कि तहसीलदार केवल इसलिए आवेदन खारिज नहीं कर सकता कि वह वसीयत पर आधारित है। वसीयत अविवादित हो तो तहसीलदार वारिसों की पुष्टि कर उन्हें नोटिस देता है और नामांतरण करता है। मध्य प्रदेश में वसीयत का प्रोबेट अनिवार्य नहीं है। पर अगर कोई वारिस वसीयत पर विवाद करे, तो तहसीलदार साक्ष्य लेकर उसकी वैधता तय नहीं कर सकता; वसीयत के आधार पर दावा करने वाले को दीवानी अदालत जाना होगा। मूल वसीयत, मृत्यु प्रमाण पत्र और सभी वारिसों का विवरण तैयार रखें।"
       },
       {
-        "q": "नामांतरण आदेश के खिलाफ अपील कहाँ और कितने दिन में करें?",
-        "a": "तहसीलदार के आदेश के विरुद्ध धारा 44 के अंतर्गत अनुविभागीय अधिकारी (SDO) के समक्ष प्रथम अपील होती है, जो धारा 47 के अनुसार आदेश की तारीख से 45 दिन के भीतर दायर करनी होती है।"
+        "q": "कोई गलत तरीके से अपने नाम नामांतरण करा रहा हो, तो आपत्ति कैसे करें?",
+        "a": "सार्वजनिक इश्तहार या नोटिस में दी गई तारीख से पहले तहसीलदार के सामने लिखित आपत्ति दें। इश्तहार (प्रपत्र 10) में साफ लिखा होता है कि उस तारीख के बाद मिली आपत्तियों पर विचार नहीं होगा, इसलिए प्रकरण की जानकारी मिलते ही जल्दी कदम उठाएँ। अपने दावे के कागज़ लगाएँ, जैसे पंजीकृत दस्तावेज़, वंशवृक्ष, उत्तराधिकार के कागज़ या लंबित दीवानी दावे की प्रति। आपत्ति देते ही प्रकरण विवादित हो जाता है, और तहसीलदार को आदेश से पहले दोनों पक्षों को सुनना होता है। अगर विवाद असल में स्वामित्व का है, तो तहसीलदार की प्रविष्टि अंतिम नहीं होती और मालिकाना हक दीवानी अदालत तय करती है।"
       },
       {
-        "q": "क्या नामांतरण होने से जमीन का मालिकाना हक मिल जाता है?",
-        "a": "नामांतरण स्वामित्व का अंतिम प्रमाण नहीं है; स्वामित्व का विवाद सिविल न्यायालय तय करता है। फिर भी मध्य प्रदेश में नामांतरण से जमीन के अंतरण जैसे महत्वपूर्ण अधिकार जुड़े हैं, इसलिए इसे समय पर कराना ज़रूरी है।"
+        "q": "नामांतरण आदेश के खिलाफ अपील कहाँ और कितने दिन में होती है?",
+        "a": "तहसीलदार या नायब तहसीलदार के आदेश के खिलाफ पहली अपील मध्य प्रदेश भू-राजस्व संहिता की धारा 44 के तहत अनुविभागीय अधिकारी (राजस्व) के पास होती है। धारा 47 के अनुसार यह आदेश की तारीख से 45 दिन के भीतर दाखिल करनी होती है। आदेश की प्रमाणित प्रति लगाएँ, जो तहसीलदार को 30 दिन के भीतर निःशुल्क देनी होती है। देर हो जाए तो हर दिन की देरी का पर्याप्त कारण बताते हुए विलंब माफी का आवेदन देना होगा। दूसरी अपील या धारा 50 में निगरानी जैसे आगे के उपाय तथ्यों पर निर्भर करते हैं। आदेश की जानकारी मिलते ही कदम उठाएँ।"
+      },
+      {
+        "q": "क्या खसरे में नामांतरण से मैं ज़मीन का मालिक बन जाता हूँ?",
+        "a": "अपने-आप नहीं। सुप्रीम कोर्ट ने जितेंद्र सिंह बनाम मध्य प्रदेश राज्य (2021) सहित कई फैसलों में कहा है कि नामांतरण प्रविष्टि से स्वत्व नहीं मिलता, और स्वामित्व के विवाद दीवानी अदालत तय करती है। साथ ही, मध्य प्रदेश उच्च न्यायालय की पूर्ण पीठ ने 2025 में कहा कि इस राज्य में नामांतरण केवल राजस्व वसूली का रिकॉर्ड नहीं है, क्योंकि ज़मीन आगे बेचने जैसे अहम अधिकार उस पर निर्भर करते हैं। इसलिए नामांतरण समय पर कराएँ, पर ज़मीन खरीदते समय केवल खसरे में नाम पर भरोसा न करें। स्वत्व दस्तावेज़ों की पूरी श्रृंखला की जाँच कराएँ।"
       }
     ],
     "sources": [
@@ -1669,13 +1865,13 @@
     "published": "2026-12-17",
     "updated": "2026-12-17",
     "title": "पड़ोसी आपकी जमीन में घुस आया? मेड़ की सरकारी नाप कैसे कराएँ?",
-    "seoTitle": "पड़ोसी से मेड़ का विवाद? MP में सीमांकन कैसे कराएँ (धारा 129)",
+    "seoTitle": "पड़ोसी से मेड़ का विवाद? MP में सीमांकन कैसे कराएँ",
     "short": "सीमांकन (Demarcation) की प्रक्रिया",
     "coverHi": "सीमांकन",
     "coverEn": "Demarcation",
     "titleEn": "Neighbour pushing into your land? How do you get the boundary measured officially?",
     "summaryEn": "How to get your land measured under Section 129 of the MP Land Revenue Code, why possession is not required, the 45-day remedy before the SDO, and what to do if encroachment is found.",
-    "description": "मध्य प्रदेश में जमीन का सीमांकन धारा 129 के अंतर्गत कैसे होता है: कौन आवेदन दे सकता है, पड़ोसियों को सूचना, प्रतिवेदन और तहसीलदार की पुष्टि, SDO के समक्ष 45 दिन में चुनौती, और अतिक्रमण निकलने पर आगे के कानूनी रास्ते।",
+    "description": "मध्य प्रदेश में धारा 129 के तहत जमीन का सीमांकन: ऑनलाइन आवेदन, फीस, पड़ोसियों को नोटिस, सीमांकन रिपोर्ट और उससे असहमति पर अपील।",
     "keywords": [
       "सीमांकन",
       "जमीन का सीमांकन कैसे कराएं",
@@ -1693,24 +1889,32 @@
     ],
     "faqs": [
       {
-        "q": "मध्य प्रदेश में जमीन का सीमांकन किस धारा में होता है?",
-        "a": "मध्य प्रदेश भू-राजस्व संहिता, 1959 की धारा 129 के अंतर्गत। आवेदन तहसीलदार को दिया जाता है, जो राजस्व निरीक्षक, पटवारी या नगर सर्वेक्षक से सीमांकन कराता है और सुनवाई के बाद प्रतिवेदन की पुष्टि करता है।"
+        "q": "मध्य प्रदेश में ज़मीन का सीमांकन किस धारा में होता है, और कौन करता है?",
+        "a": "सीमांकन मध्य प्रदेश भू-राजस्व संहिता, 1959 की धारा 129 के तहत होता है। आप तहसीलदार को आवेदन देते हैं, जो राजस्व निरीक्षक, पटवारी या नगर सर्वेक्षक को राजस्व नक्शे से खसरा नंबर, बटांक या प्लॉट नापने और सीमा चिह्न लगाने के लिए भेजता है। पड़ोसी भूमिधारकों को नोटिस देना अनिवार्य है, और रिपोर्ट में यह भी लिखा जाता है कि भूमिस्वामी के अलावा कौन कब्जे में है। फिर तहसीलदार सभी हितबद्ध पक्षों को सुनकर रिपोर्ट की पुष्टि करता है या उचित आदेश देता है। 2018 के संशोधन के बाद नापजोख में किसी एजेंसी की मदद भी ली जा सकती है। जहाँ उपलब्ध हो, राजस्व प्रकरण पोर्टल पर ऑनलाइन आवेदन करें और पावती रखें।"
       },
       {
-        "q": "क्या जमीन पर कब्ज़ा न होने पर भी सीमांकन कराया जा सकता है?",
-        "a": "हाँ। मध्य प्रदेश उच्च न्यायालय (कंचन मोटियानी, 2024) ने कहा है कि धारा 129 में आवेदक का काबिज़ होना ज़रूरी नहीं है।"
+        "q": "ज़मीन के सीमांकन के आवेदन के लिए कौन-से कागज़ चाहिए?",
+        "a": "वर्तमान खसरे की प्रति, राजस्व नक्शे की प्रति, आपका स्वत्व दस्तावेज़ जैसे विक्रय पत्र, उत्तराधिकार के कागज़ या बँटवारे का आदेश, और सभी पड़ोसी खसरों के धारकों के नाम-पते लगाएँ। निर्धारित शुल्क जमा करें और लिखित पावती लें। पड़ोसियों की सही जानकारी सबसे ज़रूरी है, क्योंकि पड़ोसी को नोटिस न मिलना बाद में सीमांकन रद्द होने का सबसे आम कारण है। अगर खसरे के एक हिस्से का सीमांकन चाहिए, तो उस हिस्से का नज़री नक्शा टीम के काम आता है। जो भी दाखिल करें उसकी प्रति रखें, और सीमांकन पूरा होने पर पंचनामा, रिपोर्ट, नक्शा और पुष्टि आदेश की प्रमाणित प्रतियाँ लें।"
       },
       {
-        "q": "सीमांकन रिपोर्ट गलत हो तो क्या करें?",
-        "a": "तहसीलदार द्वारा पुष्टि के विरुद्ध धारा 129(5) के अंतर्गत SDO के समक्ष आवेदन करें। यह पुष्टि की तारीख या उसकी जानकारी की तारीख, जो बाद में हो, से 45 दिन के भीतर देना होता है।"
+        "q": "अगर ज़मीन पर किसी और का कब्जा है, तो क्या सीमांकन हो सकता है?",
+        "a": "हाँ। श्रीमती कंचन मोटियानी बनाम मध्य प्रदेश राज्य (WP 8333/2023, 19 अप्रैल 2024) में मध्य प्रदेश उच्च न्यायालय की इंदौर खंडपीठ ने कहा कि धारा 129 में आवेदक का कब्जे में होना ज़रूरी नहीं है। जिस भूमिस्वामी की ज़मीन पर कोई और काबिज़ है, वह भी यह जानने के लिए सीमांकन माँग सकता है कि कितनी ज़मीन पर कब्जा हुआ है। इसी फैसले में कहा गया कि शुरुआती चरण में पड़ोसी आपत्ति करके सीमांकन नहीं रोक सकते; वे नापजोख में मौजूद रह सकते हैं और पुष्टि के चरण पर आपत्ति कर सकते हैं। विक्रय पत्र की वैधता जैसे स्वत्व के सवाल दीवानी अदालत तय करती है, सीमांकन की कार्यवाही नहीं।"
       },
       {
-        "q": "क्या सीमांकन आदेश के खिलाफ अपील होती है?",
-        "a": "नहीं। धारा 129(8) के अनुसार इस धारा के आदेशों के विरुद्ध धारा 44 की अपील या धारा 50 का पुनरीक्षण नहीं होता। उपाय धारा 129(5) का SDO के समक्ष आवेदन है।"
+        "q": "मध्य प्रदेश में ज़मीन का सीमांकन कितने समय में होता है?",
+        "a": "संहिता पूरे सीमांकन के लिए एक तय समय-सीमा नहीं देती। व्यवहार में यह तहसील के कामकाज, राजस्व निरीक्षक या पटवारी की उपलब्धता और पड़ोसियों तक नोटिस पहुँचने की गति पर निर्भर करता है, और अक्सर कुछ हफ्तों से कुछ महीनों तक लगता है। पड़ोसियों की पूरी जानकारी देने, समय पर शुल्क जमा करने और तय तारीख पर कागज़ों के साथ मौजूद रहने से काम जल्दी होता है। अगर आवेदन बिना कारण लंबे समय तक लंबित रहे, तो तहसीलदार को लिखित स्मरण पत्र और फिर SDO या कलेक्टर को शिकायत आम तौर पर मदद करती है। गंभीर देरी में उच्च न्यायालय तय समय में निर्णय का निर्देश दे सकता है।"
       },
       {
-        "q": "सीमांकन में पड़ोसी का अतिक्रमण निकले तो कब्ज़ा कैसे वापस मिलेगा?",
-        "a": "सीमांकन स्वयं कब्ज़ा नहीं दिलाता। परिस्थिति के अनुसार धारा 250 के अंतर्गत तहसीलदार के समक्ष कब्ज़ा वापसी का आवेदन या सिविल न्यायालय में वाद करना होता है। स्वामित्व पर विवाद हो तो सिविल न्यायालय उचित मंच है।"
+        "q": "सीमांकन रिपोर्ट गलत हो या नोटिस न मिला हो, तो क्या करें?",
+        "a": "तहसीलदार की पुष्टि को रद्द कराने के लिए धारा 129(5) के तहत अनुविभागीय अधिकारी (SDO) को आवेदन दें। आधार हो सकते हैं: सीमांकन का नोटिस न मिलना, पुष्टि से पहले सुनवाई न होना, गलत संदर्भ बिंदु से नापजोख, नक्शे से मेल न खाना, या रिकॉर्ड की गलती। आवेदन पुष्टि की तारीख या उसकी जानकारी मिलने की तारीख, जो बाद में हो, से 45 दिन के भीतर देना होता है। SDO मूल रिपोर्ट की पुष्टि कर सकता है या निर्धारित दल से दोबारा सीमांकन करा सकता है। मनोहर सिंह बनाम कलेक्टर (इंदौर खंडपीठ, 8 जनवरी 2025) में उच्च न्यायालय ने कहा कि समय पर चुनौती न दिया गया सीमांकन अंतिम हो जाता है।"
+      },
+      {
+        "q": "क्या मध्य प्रदेश में सीमांकन आदेश के खिलाफ अपील होती है?",
+        "a": "सामान्य अपील या निगरानी नहीं होती। धारा 129(8) कहती है कि संहिता की धारा 44 और 50 के बावजूद धारा 129 के किसी आदेश या कार्यवाही के खिलाफ अपील या निगरानी नहीं होगी। एकमात्र राजस्व उपाय धारा 129(5) में SDO को आवेदन है, जो पुष्टि या उसकी जानकारी से 45 दिन के भीतर देना होता है। SDO के आदेश के खिलाफ भी राजस्व अपील नहीं होती। गंभीर कानूनी गलती, जैसे सुनवाई का पूरी तरह न होना, में उच्च न्यायालय का अनुच्छेद 226 का रिट क्षेत्राधिकार बचता है। यह विवेकाधीन उपाय है और तथ्यों को परखकर ही अपनाना चाहिए, इसलिए जहाँ तक हो सके 45 दिन के भीतर कदम उठाएँ।"
+      },
+      {
+        "q": "सीमांकन में पड़ोसी का कब्जा निकले, तो ज़मीन वापस कैसे मिलेगी?",
+        "a": "सीमांकन यह बताता है कि सीमा कहाँ है; वह अपने-आप कब्जा नहीं लौटाता। अगर आपको गलत तरीके से बेदखल किया गया है, तो संहिता की धारा 250 के तहत तहसीलदार को कब्जा वापसी का आवेदन दे सकते हैं, और पुष्ट सीमांकन इसमें मज़बूत सबूत है। अगर आपका स्वत्व ही विवादित है, या कब्जा पुराना या उलझा हुआ है, तो सही मंच दीवानी अदालत में घोषणा, कब्जा वापसी और स्थायी निषेधाज्ञा का दावा है। सरकारी ज़मीन पर कब्जे की सूचना तहसीलदार को दी जा सकती है। कौन-सा रास्ता सही है, यह कब्जे की अवधि और आपके कागज़ों पर निर्भर करता है, इसलिए दाखिल करने से पहले सलाह लें।"
       }
     ],
     "sources": [
@@ -1741,13 +1945,13 @@
     "published": "2026-12-18",
     "updated": "2026-12-18",
     "title": "परिवार खेती की जमीन का बँटवारा नहीं कर रहा? अपना हिस्सा अलग कैसे कराएँ?",
-    "seoTitle": "खेती की जमीन में अपना हिस्सा अलग कैसे कराएँ? धारा 178 भू-राजस्व संहिता",
+    "seoTitle": "खेती की जमीन में अपना हिस्सा अलग कैसे कराएँ?",
     "short": "बँटवारा (Partition) की प्रक्रिया",
     "coverHi": "बँटवारा",
     "coverEn": "Partition",
     "titleEn": "Family won't divide the farmland? How do you get your share separated?",
     "summaryEn": "How to get joint agricultural land partitioned by the Tehsildar in Madhya Pradesh under Sections 178 and 178-A MPLRC: application, documents, title disputes, daughters' share and appeal.",
-    "description": "मध्य प्रदेश में संयुक्त खेती की जमीन का बँटवारा (Partition) तहसीलदार से कैसे कराएँ: धारा 178 और 178-A, आवेदन, दस्तावेज़, स्वत्व विवाद पर 3 माह की रोक, बेटियों का हिस्सा और अपील।",
+    "description": "मध्य प्रदेश में संयुक्त खेती की जमीन का बँटवारा धारा 178 में तहसीलदार से कैसे कराएँ: आवेदन, कागज़, आपत्ति, समय-सीमा और बेटियों का हिस्सा।",
     "keywords": [
       "जमीन का बँटवारा कैसे करें",
       "खेती की जमीन का बटवारा",
@@ -1764,28 +1968,32 @@
     ],
     "faqs": [
       {
-        "q": "क्या सभी हिस्सेदारों की सहमति ज़रूरी है?",
-        "a": "नहीं। कोई एक सह-भूमिस्वामी भी आवेदन कर सकता है। सहमति हो तो प्रक्रिया जल्दी पूरी होती है, पर असहमति में भी तहसीलदार सुनवाई के बाद बँटवारा कर सकता है।"
+        "q": "मध्य प्रदेश में साझी खेती की ज़मीन का बँटवारा कैसे कराएँ?",
+        "a": "मध्य प्रदेश भू-राजस्व संहिता, 1959 की धारा 178 के तहत तहसील में या राजस्व प्रकरण पोर्टल पर तहसीलदार को आवेदन दें। सभी सहखातेदारों के नाम, पते और प्रस्तावित हिस्से लिखें, और वर्तमान खसरा, B-1, नक्शे का अंश, नामांतरण आदेश तथा विरासत की ज़मीन के लिए मृत्यु प्रमाण पत्र और वंशवृक्ष लगाएँ। तहसीलदार हर सहखातेदार को नोटिस देता है, इश्तहार लगाता है, आपत्तियाँ सुनता है और पटवारी से मौके पर प्रस्तावित बँटवारा (फर्द बँटवारा) तैयार कराता है। अंतिम आदेश में हर सहस्वामी को अलग बटांक नंबर, नक्शे का हिस्सा और खाता मिलता है। स्वत्व पर विवाद न हो तो दीवानी दावे की ज़रूरत नहीं।"
       },
       {
-        "q": "बँटवारे में कितना समय लगता है?",
-        "a": "यह आपत्तियों, पटवारी रिपोर्ट और सुनवाई की तारीखों पर निर्भर है। सहमति वाले मामलों में यह अपेक्षाकृत जल्दी होता है; स्वत्व विवाद होने पर लंबा खिंच सकता है।"
+        "q": "क्या बँटवारे के लिए सभी सहस्वामियों की सहमति ज़रूरी है?",
+        "a": "नहीं। धारा 178 के तहत कोई भी एक सह-भूमिस्वामी अपने हिस्से के बँटवारे का आवेदन कर सकता है, चाहे बाकी सहमत न हों। सहमति से मामला काफी तेज़ चलता है, खासकर तब जब परिवार हस्ताक्षरित बँटवारा प्रस्ताव दाखिल करे। अगर असहमति केवल इस पर है कि किसे कौन-सा हिस्सा मिले, तो तहसीलदार सबको सुनकर दर्ज हिस्सों के अनुसार बँटवारा करता है, और रास्ता, कुआँ तथा मौजूदा कब्जा ध्यान में रखता है। अगर कोई स्वत्व पर ही विवाद करे, जैसे यह कि दूसरा व्यक्ति सहखातेदार नहीं है, तो तहसीलदार दीवानी दावा दाखिल करने के लिए तीन महीने तक कार्यवाही रोक सकता है।"
       },
       {
-        "q": "क्या पिता अपने जीवनकाल में बँटवारा कर सकते हैं?",
-        "a": "हाँ, धारा 178-A के अंतर्गत भूमिस्वामी अपने कानूनी वारिसों में जीवनकाल में बँटवारे के लिए आवेदन कर सकता है।"
+        "q": "मध्य प्रदेश में ज़मीन का बँटवारा कितने समय में होता है?",
+        "a": "कोई एक तय अवधि नहीं है। सहमति वाला बँटवारा, जिसमें सभी सहखातेदार राज़ी हों और नामांतरण पहले हो चुका हो, पटवारी रिपोर्ट और सुनवाई की तारीखों के हिसाब से कुछ महीनों में पूरा हो सकता है। विवादित मामले में ज़्यादा समय लगता है, और कोई पक्ष स्वत्व का विवाद उठाए तो तहसीलदार दीवानी दावे के लिए तीन महीने तक कार्यवाही रोक सकता है। पहले नामांतरण पूरा करने, हर सहखातेदार का नाम सही देने, जहाँ हो सके पारिवारिक सहमति या बँटवारा प्रस्ताव लगाने और हर सुनवाई में मौजूद रहने से समय बचता है। बिना कारण देरी हो तो तहसीलदार को लिखित अनुरोध या SDO को शिकायत आम तौर पर मदद करती है।"
       },
       {
-        "q": "क्या शादीशुदा बेटी को भी हिस्सा मिलेगा?",
-        "a": "हिंदू उत्तराधिकार अधिनियम के अनुसार विवाह से बेटी का अधिकार समाप्त नहीं होता। उसे बँटवारे की कार्यवाही में पक्षकार बनाना आवश्यक है।"
+        "q": "क्या पिता अपने जीवनकाल में खेती की ज़मीन बच्चों में बाँट सकते हैं?",
+        "a": "हाँ। मध्य प्रदेश भू-राजस्व संहिता की धारा 178-A भूमिस्वामी को अपने जीवनकाल में ही अपनी कृषि भूमि अपने वैध वारिसों में बाँटने के लिए तहसीलदार को आवेदन देने की अनुमति देती है। आदेश से पहले सभी वारिसों को नोटिस देकर सुनना ज़रूरी है। इससे मृत्यु के बाद होने वाले बहुत-से विवाद रुकते हैं, क्योंकि पिता की मौजूदगी में हर बच्चे का हिस्सा अलग दर्ज हो जाता है। पिता को विवाहित बेटियों सहित सभी वारिसों को शामिल करना चाहिए, क्योंकि किसी को छोड़ने से चुनौती हो सकती है। अगर वे असमान हिस्से देना या कुछ ज़मीन अपने पास रखना चाहें, तो आवेदन में साफ लिखें।"
       },
       {
-        "q": "क्या तहसीलदार यह तय कर सकता है कि जमीन किसकी है?",
-        "a": "नहीं। स्वत्व का विवादित प्रश्न सिविल न्यायालय तय करता है; तहसीलदार दर्ज हिस्सों के आधार पर बँटवारा करता है।"
+        "q": "क्या खेती की ज़मीन के बँटवारे में विवाहित बेटी को हिस्सा मिलता है?",
+        "a": "हाँ, अगर वह वारिस है। संहिता की धारा 164 के अनुसार कृषि भूमि का उत्तराधिकार मृतक के व्यक्तिगत कानून से तय होता है, और हिंदू परिवारों के लिए वह हिंदू उत्तराधिकार अधिनियम, 1956 है। 2005 के संशोधन के बाद बेटी जन्म से सहदायिक है, और विनीता शर्मा बनाम राकेश शर्मा (2020) में सुप्रीम कोर्ट ने कहा कि यह अधिकार पिता के 2005 में जीवित होने पर निर्भर नहीं है। विवाह से उसके अधिकार खत्म नहीं होते। बेटी को छोड़कर किया गया बँटवारा चुनौती योग्य है, और अदालतों ने कार्यवाही में पक्षकार न बनाए गए व्यक्ति की देरी माफ भी की है। इसलिए उसका नाम लिखें और नोटिस दें।"
       },
       {
-        "q": "बँटवारे के बाद क्या अलग से सीमांकन कराना पड़ता है?",
-        "a": "ज़मीन पर पक्की सीमाएँ तय करनी हों तो धारा 129 के अंतर्गत सीमांकन कराया जा सकता है।"
+        "q": "क्या बँटवारे के मामले में तहसीलदार ज़मीन का मालिकाना हक तय कर सकता है?",
+        "a": "नहीं। तहसीलदार राजस्व रिकॉर्ड में दर्ज हिस्सों के आधार पर बँटवारा करता है। शिव कुमार वैश्य बनाम शुभकरण वैश्य (WP 504/2013, 2026 में निर्णीत) में मध्य प्रदेश उच्च न्यायालय ने कहा कि धारा 178 के तहत राजस्व अधिकारी स्वत्व के विवादित प्रश्न तय नहीं कर सकते। जो व्यक्ति भूमिस्वामी के रूप में दर्ज नहीं है, या वसीयत, दान पत्र या पारिवारिक समझौते के आधार पर बड़ा हिस्सा माँगता है, उसे पहले दीवानी अदालत से घोषणा लेनी होगी। धारा 178 का परंतुक तहसीलदार को इस दावे के लिए तीन महीने तक कार्यवाही रोकने देता है। समय पर दावा न हो, तो तहसीलदार बँटवारा कर सकता है।"
+      },
+      {
+        "q": "बँटवारा आदेश के खिलाफ अपील कैसे और कितने समय में करें?",
+        "a": "तहसीलदार के बँटवारा आदेश से असंतुष्ट पक्ष संहिता की धारा 44 के तहत अनुविभागीय अधिकारी को अपील कर सकता है, और धारा 50 में निगरानी का रास्ता है। पहली अपील आम तौर पर आदेश के 45 दिन के भीतर, प्रमाणित प्रति के साथ, दाखिल करनी होती है। देर हो जाए तो कारण बताते हुए विलंब माफी का आवेदन दें। उधम सिंह बनाम कमल सिंह (WP 37832/2024, 31 अक्टूबर 2025) में मध्य प्रदेश उच्च न्यायालय ने उस पक्ष की देरी माफ की जिसे बँटवारे की कार्यवाही में पक्षकार ही नहीं बनाया गया था, और अपील पर फिर से निर्णय के लिए भेजा। आदेश अंतिम होने पर सीमाएँ तय करने के लिए धारा 129 में सीमांकन कराएँ।"
       }
     ],
     "sources": [
@@ -1819,10 +2027,10 @@
     "published": "2026-12-18",
     "updated": "2026-12-18",
     "title": "Family won't divide the farmland? How do you get your share separated?",
-    "seoTitle": "How to get your share of family farmland separated (Section 178 MPLRC)",
+    "seoTitle": "How to get your share of family farmland?",
     "short": "Partition of agricultural land",
     "coverHi": "Partition",
-    "description": "How to get joint agricultural land partitioned by the Tehsildar in Madhya Pradesh under Sections 178 and 178-A MPLRC: application, documents, title disputes, daughters' share and appeal.",
+    "description": "How to get joint farmland partitioned by the Tehsildar under Section 178 MPLRC in Madhya Pradesh: the application, papers, objections and daughters' shares.",
     "keywords": [
       "partition of agricultural land MP",
       "section 178 MPLRC",
@@ -1837,28 +2045,32 @@
     ],
     "faqs": [
       {
-        "q": "Do all co-owners have to agree?",
-        "a": "No. Any one co-bhumiswami can apply. Consent makes it faster, but the Tehsildar can partition after hearing objections."
+        "q": "How do I get jointly owned agricultural land partitioned in Madhya Pradesh?",
+        "a": "Apply to the Tehsildar under Section 178 of the Madhya Pradesh Land Revenue Code, 1959, at the tehsil or on the revenue case portal. Give the names, addresses and proposed shares of all co-sharers, with the current khasra, B-1, map extract, the mutation order and, for inherited land, the death certificate and family tree. The Tehsildar notifies every co-sharer, puts up a public proclamation, hears objections and asks the Patwari to prepare a proposed division on site. The final order gives each co-owner a separate khasra (bataank) number, map portion and khata. No civil suit is needed where there is no dispute about title."
       },
       {
-        "q": "How long does partition take?",
-        "a": "It depends on objections, the patwari report and hearing dates. Agreed cases move faster; title disputes take longer."
+        "q": "Do all co-owners have to agree before land can be partitioned?",
+        "a": "No. Under Section 178, any one co-bhumiswami can apply for partition of their share, even if the others do not agree. Agreement makes the case much faster, especially if the family files a signed draft of how the land should be divided. Where co-sharers disagree only about who gets which part, the Tehsildar hears everyone and divides the land according to the recorded shares, keeping in mind access, wells and existing possession. If someone disputes title itself, for example by claiming that another person is not a co-sharer, the Tehsildar may stay the case for three months so that a civil suit can be filed."
       },
       {
-        "q": "Can a father partition land in his lifetime?",
-        "a": "Yes, under Section 178-A among his legal heirs."
+        "q": "How long does land partition take in Madhya Pradesh?",
+        "a": "There is no single fixed period. An agreed partition, with all co-sharers consenting and the mutation already done, can finish within a few months, depending on the Patwari's report and hearing dates. A contested case takes longer, and if a party raises a title dispute, the Tehsildar can stay the proceedings for three months for a civil suit. You can save time by completing mutation first, naming every co-sharer correctly, attaching a family consent or draft division where possible, and attending each hearing. If the case is pending without reason, a written request to the Tehsildar or a complaint to the SDO usually helps."
       },
       {
-        "q": "Does a married daughter get a share?",
-        "a": "Marriage does not end a daughter's rights under the Hindu Succession Act. She must be made a party."
+        "q": "Can a father partition his agricultural land among his children during his lifetime?",
+        "a": "Yes. Section 178-A of the Madhya Pradesh Land Revenue Code allows a bhumiswami to apply to the Tehsildar to partition their agricultural land among their legal heirs while they are still alive. All heirs must be notified and heard before the order is passed. This route prevents many disputes after death, because each child's share is recorded separately in the father's presence. The father should include all heirs, including married daughters, because leaving anyone out can lead to a challenge. If he wishes to give unequal shares or keep some land for himself, that should be stated clearly in the application."
       },
       {
-        "q": "Can the Tehsildar decide who owns the land?",
-        "a": "No. Disputed title is for the civil court; the Tehsildar partitions on recorded shares."
+        "q": "Does a married daughter get a share when agricultural land is partitioned?",
+        "a": "Yes, if she is an heir. Under Section 164 of the Code, succession to agricultural land follows the personal law of the deceased, and for Hindu families that is the Hindu Succession Act, 1956. Since the 2005 amendment, a daughter is a coparcener by birth, and in Vineeta Sharma v. Rakesh Sharma (2020) the Supreme Court held this right does not depend on the father being alive in 2005. Marriage does not end her rights. A partition that leaves out a daughter can be challenged, and the courts have condoned delay where a party was never made part of the proceedings. So she must be named and given notice."
       },
       {
-        "q": "Is demarcation needed after partition?",
-        "a": "If you want fixed boundaries on the ground, apply for demarcation under Section 129."
+        "q": "Can the Tehsildar decide who owns the land in a partition case?",
+        "a": "No. The Tehsildar partitions on the basis of shares recorded in the revenue record. In Shiv Kumar Vaishya v. Shubhkaran Vaishya (WP 504/2013, decided in 2026), the Madhya Pradesh High Court held that revenue authorities acting under Section 178 cannot decide disputed questions of title. A person who is not recorded as bhumiswami, or who claims a larger share under a Will, gift deed or family settlement, must first get a declaration from the civil court. The proviso to Section 178 lets the Tehsildar stay the case for three months for that suit. If no suit is filed in time, the Tehsildar may go ahead with the partition."
+      },
+      {
+        "q": "How do I appeal against a land partition order, and within what time?",
+        "a": "A party aggrieved by the Tehsildar's partition order can appeal to the Sub-Divisional Officer under Section 44 of the Code, and revision is available under Section 50. The first appeal must ordinarily be filed within 45 days of the order, with a certified copy attached. If you are late, file an application for condonation of delay explaining the reason. In Udham Singh v. Kamal Singh (WP 37832/2024, decided 31 October 2025), the Madhya Pradesh High Court condoned delay for a party who had never been made part of the partition proceedings and sent the appeal back for decision. Once the order is final, apply for demarcation under Section 129 to fix boundaries."
       }
     ],
     "sources": [
@@ -1892,13 +2104,13 @@
     "published": "2026-12-18",
     "updated": "2026-12-18",
     "title": "गिरफ्तारी का डर है? क्या गिरफ्तारी से पहले ही जमानत मिल सकती है?",
-    "seoTitle": "गिरफ्तारी का डर? अग्रिम जमानत कैसे मिलती है: BNSS धारा 482",
+    "seoTitle": "गिरफ्तारी का डर? अग्रिम जमानत कैसे मिलती है",
     "short": "अग्रिम जमानत (Anticipatory Bail)",
     "coverHi": "अग्रिम जमानत",
     "coverEn": "Anticipatory Bail",
     "titleEn": "Worried you might be arrested? Can you get bail in advance?",
     "summaryEn": "Anticipatory bail under Section 482 BNSS (old Section 438 CrPC): when to apply, Sessions Court or High Court, documents, conditions, exclusions and leading Supreme Court judgments.",
-    "description": "गिरफ्तारी की आशंका हो तो अग्रिम जमानत: BNSS धारा 482 (पुरानी CrPC 438), सत्र न्यायालय या उच्च न्यायालय, दस्तावेज़, शर्तें, किन मामलों में नहीं मिलती और सुप्रीम कोर्ट के प्रमुख निर्णय।",
+    "description": "गिरफ्तारी की आशंका हो तो BNSS धारा 482 (पुरानी CrPC 438) में अग्रिम जमानत: कहाँ आवेदन करें, कागज़, शर्तें और सुप्रीम कोर्ट के प्रमुख फैसले।",
     "keywords": [
       "अग्रिम जमानत कैसे मिलती है",
       "अग्रिम जमानत धारा 482 BNSS",
@@ -1915,27 +2127,31 @@
     "faqs": [
       {
         "q": "क्या FIR दर्ज होने से पहले अग्रिम जमानत मिल सकती है?",
-        "a": "हाँ, यदि गिरफ्तारी की आशंका ठोस तथ्यों पर आधारित है, तो FIR से पहले भी आवेदन किया जा सकता है।"
+        "a": "हाँ, अगर गिरफ्तारी का डर ठोस तथ्यों पर आधारित हो, केवल अनुमान पर नहीं। भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 482 उस व्यक्ति को आवेदन की अनुमति देती है जिसे अजमानतीय अपराध में गिरफ्तारी की आशंका का कारण हो, और गुरबख्श सिंह सिब्बिया बनाम पंजाब राज्य (1980) में सुप्रीम कोर्ट ने कहा कि यह आशंका विशिष्ट तथ्यों पर आधारित होनी चाहिए। आपके खिलाफ पुलिस शिकायत, कोई नोटिस, फँसाने की धमकी, या ऐसा विवाद जो आपराधिक रूप ले सकता है, ऐसे तथ्य हो सकते हैं। धमकी दिखाने वाले कागज़, जैसे शिकायत की प्रति या संदेश, लगाएँ और बताएँ कि गिरफ्तारी क्यों ज़रूरी नहीं।"
       },
       {
-        "q": "अग्रिम जमानत कितने समय तक वैध रहती है?",
-        "a": "सुशीला अग्रवाल के अनुसार सामान्यतः यह मुकदमे के अंत तक रह सकती है, जब तक न्यायालय विशेष कारणों से अवधि सीमित न करे।"
+        "q": "अग्रिम जमानत के लिए किस अदालत में आवेदन करें, सत्र न्यायालय या हाई कोर्ट?",
+        "a": "धारा 482 BNSS के तहत सत्र न्यायालय और हाई कोर्ट दोनों को अधिकार है, पर सामान्य रास्ता है पहले उस ज़िले के सत्र न्यायालय में आवेदन करना जहाँ मामला दर्ज है। सत्र न्यायालय से इनकार हो तो हाई कोर्ट में आवेदन कर सकते हैं। मोहम्मद रसल सी. बनाम केरल राज्य (2025) में सुप्रीम कोर्ट ने कहा कि ऐसे आवेदन आम तौर पर सत्र न्यायालय से शुरू होने चाहिए, जबकि सीधे हाई कोर्ट जाने का प्रश्न अभी विचाराधीन है। सीधे हाई कोर्ट जाना विशेष परिस्थितियों में ही स्वीकार होता है, इसलिए वह रास्ता अपनाएँ तो आवेदन में वे परिस्थितियाँ बताएँ।"
       },
       {
-        "q": "क्या सीधे उच्च न्यायालय जा सकते हैं?",
-        "a": "कानूनन दोनों न्यायालयों को अधिकार है, पर सामान्य प्रक्रिया पहले सत्र न्यायालय जाने की है।"
+        "q": "अग्रिम जमानत मिलने के बाद कितने समय तक चलती है?",
+        "a": "सामान्यतः मुकदमे के अंत तक। सुशीला अग्रवाल बनाम राज्य (दिल्ली) (2020) में सुप्रीम कोर्ट की संविधान पीठ ने कहा कि अग्रिम जमानत किसी तय अवधि तक सीमित नहीं होती और आरोप पत्र दाखिल होने या आरोपी को समन होने पर अपने-आप खत्म नहीं होती। अदालत उसे तय अवधि या मामले के किसी चरण तक सीमित कर सकती है, पर केवल विशेष कारणों से जिन्हें वह दर्ज करे। जब तक आप शर्तें मानते हैं, जैसे बुलाने पर जाँच में शामिल होना और गवाहों से संपर्क न करना, सुरक्षा बनी रहती है। शर्त तोड़ने पर अदालत जमानत रद्द कर सकती है।"
       },
       {
-        "q": "CrPC 438 और BNSS 482 में क्या अंतर है?",
-        "a": "मूल अधिकार वही है। BNSS में धारा 482(4) में बालिकाओं के विरुद्ध गंभीर यौन अपराधों पर रोक बनी हुई है और प्रावधान की भाषा सरल की गई है।"
+        "q": "किन अपराधों में अग्रिम जमानत नहीं मिलती?",
+        "a": "धारा 482(4) BNSS के अनुसार भारतीय न्याय संहिता की धारा 65 (16 या 12 वर्ष से कम आयु की बालिका से बलात्कार) और धारा 70(2) (18 वर्ष से कम आयु की बालिका से सामूहिक बलात्कार) के आरोपों में अग्रिम जमानत लागू नहीं होती। SC/ST (अत्याचार निवारण) अधिनियम की धारा 18 भी अग्रिम जमानत पर रोक लगाती है, पर पृथ्वी राज चौहान बनाम भारत संघ (2020) में सुप्रीम कोर्ट ने कहा कि जहाँ FIR से उस अधिनियम का प्रथम दृष्टया अपराध न बनता हो, वहाँ यह रोक लागू नहीं होती। बाकी अजमानतीय अपराधों में अदालत आरोप की प्रकृति, आपके रिकॉर्ड और मामले के अपमानित करने के उद्देश्य जैसे तथ्यों पर फैसला करती है।"
       },
       {
-        "q": "अग्रिम जमानत निरस्त हो जाए तो?",
-        "a": "सत्र न्यायालय से निरस्त होने पर उच्च न्यायालय में, और फिर सर्वोच्च न्यायालय में विशेष अनुमति याचिका का विकल्प रहता है।"
+        "q": "अग्रिम जमानत के साथ अदालत आम तौर पर कौन-सी शर्तें लगाती है?",
+        "a": "धारा 482(2) BNSS के तहत अदालत उचित शर्तें लगा सकती है। आम शर्तें हैं: ज़रूरत पड़ने पर पुलिस पूछताछ में हाज़िर होना; शिकायतकर्ता या गवाहों को धमकाना, लालच देना या प्रभावित न करना; अदालत की अनुमति के बिना भारत न छोड़ना; और गिरफ्तारी होने पर एक या दो ज़मानतदारों के साथ निजी मुचलका देना। मामले के अनुसार अदालत पासपोर्ट जमा करने या किसी जगह न जाने जैसी शर्तें भी जोड़ सकती है। हर शर्त का सख्ती से पालन करें, आदेश की प्रतियाँ रखें, और धारा 35 BNSS के तहत हाज़िरी के किसी नोटिस का पालन करें। उल्लंघन से जमानत रद्द होकर गिरफ्तारी हो सकती है।"
       },
       {
-        "q": "क्या अग्रिम जमानत मिलने पर जाँच रुक जाती है?",
-        "a": "नहीं। जाँच जारी रहती है; केवल गिरफ्तारी की स्थिति में रिहाई का संरक्षण मिलता है।"
+        "q": "अगर अग्रिम जमानत का आवेदन खारिज हो जाए, तो क्या करें?",
+        "a": "सत्र न्यायालय से खारिज होने पर उसी धारा 482 BNSS के तहत, खारिजी आदेश लगाकर, हाई कोर्ट में आवेदन कर सकते हैं। हाई कोर्ट से भी इनकार हो, तो सुप्रीम कोर्ट में विशेष अनुमति याचिका दाखिल हो सकती है। आवेदन लंबित रहने तक अदालतें कभी-कभी अगली तारीख तक गिरफ्तारी से अंतरिम सुरक्षा देती हैं, इसलिए गिरफ्तारी का खतरा नज़दीक हो तो आवेदन में यह माँगें। खारिजी के बाद गिरफ्तारी हो जाए, तो भी मजिस्ट्रेट या सत्र न्यायालय में नियमित जमानत का आवेदन कर सकते हैं। अग्रिम जमानत खारिज होने से यह साबित करने का रास्ता बंद नहीं होता कि आरोप झूठा है।"
+      },
+      {
+        "q": "क्या अग्रिम जमानत से पुलिस जाँच या मामला रुक जाता है?",
+        "a": "नहीं। अग्रिम जमानत केवल यह सुरक्षा देती है कि उस मामले में गिरफ्तारी होने पर आपको हिरासत में नहीं भेजा जाएगा; पुलिस जाँच सामान्य रूप से चलती रहती है। आपको सहयोग करना, बुलाने पर जाना और प्रश्नों के उत्तर देना होता है, और पुलिस आरोप पत्र भी दाखिल कर सकती है। अगर FIR ही झूठी है या उससे कोई अपराध नहीं बनता, तो मामला खत्म करने का उपाय अलग है: धारा 528 BNSS के तहत FIR रद्द कराने के लिए हाई कोर्ट में याचिका। तथ्यों और सबूतों के आधार पर कई लोग दोनों करते हैं, तुरंत सुरक्षा के लिए अग्रिम जमानत और मामला खत्म करने के लिए FIR रद्दीकरण।"
       }
     ],
     "sources": [
@@ -1983,10 +2199,10 @@
     "published": "2026-12-18",
     "updated": "2026-12-18",
     "title": "Worried you might be arrested? Can you get bail in advance?",
-    "seoTitle": "Fear of arrest? How to get anticipatory bail (Section 482 BNSS)",
+    "seoTitle": "Fear of arrest? How to get anticipatory bail",
     "short": "Anticipatory bail",
     "coverHi": "Anticipatory Bail",
-    "description": "Anticipatory bail under Section 482 BNSS (old Section 438 CrPC): when to apply, Sessions Court or High Court, documents, conditions, exclusions and leading Supreme Court judgments.",
+    "description": "Anticipatory bail under Section 482 BNSS (old Section 438 CrPC): where to apply, the papers, the usual conditions, and the key Supreme Court rulings.",
     "keywords": [
       "anticipatory bail process",
       "anticipatory bail BNSS 482",
@@ -2001,28 +2217,32 @@
     ],
     "faqs": [
       {
-        "q": "Can I get anticipatory bail before an FIR?",
-        "a": "Yes, if the fear of arrest rests on concrete facts."
+        "q": "Can I get anticipatory bail before an FIR is registered?",
+        "a": "Yes, if your fear of arrest rests on concrete facts and not a vague worry. Section 482 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) allows a person who has reason to believe they may be arrested for a non-bailable offence to apply, and in Gurbaksh Singh Sibbia v. State of Punjab (1980) the Supreme Court held that the belief must rest on specific facts. A police complaint against you, a notice, a threat to implicate you, or a dispute that is likely to turn criminal can be such facts. Attach whatever shows the threat, such as the complaint copy or messages, and explain why arrest is unnecessary."
       },
       {
-        "q": "How long does it last?",
-        "a": "Under Sushila Aggarwal, ordinarily until the end of trial unless the court limits it for special reasons."
+        "q": "Which court do I apply to for anticipatory bail, the Sessions Court or the High Court?",
+        "a": "Both the Sessions Court and the High Court have power under Section 482 BNSS, but the usual route is to apply first to the Sessions Court of the district where the case is registered. If the Sessions Court refuses, you can apply to the High Court. In Mohd. Rasal C. v. State of Kerala (2025), the Supreme Court said such applications should ordinarily begin in the Sessions Court, while the question of going straight to the High Court is still being considered. Going directly to the High Court is accepted only in special circumstances, so explain them in the application if you take that route."
       },
       {
-        "q": "Can I go directly to the High Court?",
-        "a": "Both courts have power, but the usual route is the Sessions Court first."
+        "q": "How long does anticipatory bail last once it is granted?",
+        "a": "Ordinarily until the end of the trial. In Sushila Aggarwal v. State (NCT of Delhi) (2020), a Constitution Bench of the Supreme Court held that anticipatory bail is not limited to a fixed period and does not end automatically when the charge-sheet is filed or the accused is summoned. A court can limit it to a set period or to a stage of the case, but only for special reasons that it records. The protection continues as long as you keep the conditions, such as joining the investigation when called and not contacting witnesses. Breaking a condition can lead the court to cancel the bail."
       },
       {
-        "q": "What changed from Section 438 CrPC to Section 482 BNSS?",
-        "a": "The core right is the same. Section 482(4) keeps the bar for grave sexual offences against girls, and the wording is simplified."
+        "q": "For which offences is anticipatory bail not available?",
+        "a": "Section 482(4) BNSS says anticipatory bail does not apply to accusations under Section 65 of the Bharatiya Nyaya Sanhita (rape of a girl under 16 or 12) and Section 70(2) (gang rape of a girl under 18). Section 18 of the SC/ST (Prevention of Atrocities) Act also bars anticipatory bail, but in Prathvi Raj Chauhan v. Union of India (2020) the Supreme Court held that the bar does not apply where the FIR does not disclose a prima facie offence under that Act. For all other non-bailable offences, the court decides on the facts, looking at the nature of the accusation, your record and whether the case seems aimed at humiliating you."
       },
       {
-        "q": "What if it is rejected?",
-        "a": "After the Sessions Court, apply to the High Court, and then by special leave petition to the Supreme Court."
+        "q": "What conditions does the court usually impose with anticipatory bail?",
+        "a": "Under Section 482(2) BNSS, the court can impose conditions that it thinks fit. The common ones are: appear for police questioning when required; do not threaten, induce or influence the complainant or witnesses; do not leave India without the court's permission; and furnish a personal bond with one or two sureties if arrested. Courts sometimes add conditions suited to the case, such as surrendering a passport or not visiting a particular place. Follow every condition strictly, keep copies of the order, and comply with any notice of appearance under Section 35 BNSS. A breach can lead to cancellation and arrest."
       },
       {
-        "q": "Does anticipatory bail stop the investigation?",
-        "a": "No. Investigation continues; you are only protected by release if arrested."
+        "q": "What happens if my anticipatory bail application is rejected?",
+        "a": "If the Sessions Court rejects it, you can apply to the High Court under the same Section 482 BNSS, attaching the rejection order. If the High Court also refuses, a special leave petition can be filed before the Supreme Court. While the application is pending, courts sometimes grant interim protection from arrest until the next date, so ask for it in the application if arrest is imminent. If you are arrested after a rejection, you can still apply for regular bail before the Magistrate or the Sessions Court. Rejection of anticipatory bail does not stop you from showing later that the accusation is false."
+      },
+      {
+        "q": "Does anticipatory bail stop the police investigation or the case?",
+        "a": "No. Anticipatory bail only protects you from being sent to custody if you are arrested in that case; the police investigation continues as usual. You must cooperate, appear when called and answer questions, and the police can still file a charge-sheet. If the FIR itself is false or does not disclose any offence, the remedy to end the case is different: a petition to the High Court to quash the FIR under Section 528 BNSS. Many people file both, anticipatory bail for immediate protection and quashing to end the case, depending on the facts and the strength of the material."
       }
     ],
     "sources": [
@@ -2070,10 +2290,10 @@
     "published": "2026-12-17",
     "updated": "2026-12-18",
     "title": "Land record still in the old owner's name? How do you get your name entered?",
-    "seoTitle": "Land record in the old owner's name? How to get mutation done in MP",
+    "seoTitle": "Old owner's name in records? How to get mutation",
     "short": "Land mutation process",
     "coverHi": "Mutation",
-    "description": "How land records are updated in Madhya Pradesh after a sale deed, inheritance or Will: Sections 109 and 110 MPLRC, the 2018 Rules, Cyber Tehsil, documents, time limits at each stage, objections and the 45-day appeal to the SDO.",
+    "description": "How land records are updated in Madhya Pradesh after a sale, inheritance or Will: Sections 109-110, the online application, papers, timelines and appeals.",
     "keywords": [
       "land mutation Madhya Pradesh",
       "mutation process MP",
@@ -2090,28 +2310,32 @@
     ],
     "faqs": [
       {
-        "q": "How long does mutation take in Madhya Pradesh?",
-        "a": "Under Section 110, an undisputed case should be decided within 30 days of registration of the case and a disputed one within 5 months. The whole process should finish in 2 months for an undisputed case and 6 months for a disputed one. A government document reports that the Cyber Tehsil decides undisputed, registry-based cases in about 20 days on average."
+        "q": "How long does land mutation take in Madhya Pradesh?",
+        "a": "Section 110 of the Madhya Pradesh Land Revenue Code sets a time limit for each stage. Once the case is registered, the Tehsildar should decide an undisputed mutation within 30 days and a disputed one within 5 months. Counting every stage, an undisputed case should finish in about 2 months and a disputed one in about 6 months. A Government of India document on the Cyber Tehsil reports that undisputed, registry-based cases are decided in about 20 days on average. Cases pending beyond the limit are reported to the Collector every quarter. If yours is delayed, a written reminder to the Tehsildar, and then the SDO or Collector, usually moves it."
       },
       {
-        "q": "Do I need to apply separately for mutation after the registry?",
-        "a": "For a registered document, the registering officer informs the Tehsildar within 10 days, and the Cyber Tehsil registers the case automatically. Even so, Section 109 places the duty to report within 6 months on the person acquiring the right, so keep checking the status and report it yourself if needed."
+        "q": "Do I need to apply separately for mutation after my sale deed is registered?",
+        "a": "Usually not, but keep checking. Under Rule 4 of the Mutation Rules, 2018, the registering officer sends intimation of a registered document to the Tehsildar within 10 days. Since 29 February 2024, the Cyber Tehsil registers registry-based cases automatically across Madhya Pradesh, informs the parties by SMS and, if no objection comes, passes the order online. Even so, Section 109 places the duty to report the acquisition within 6 months on the person acquiring the right. So check the status on the revenue case portal or at the Tehsil, and if the case has not started, report it yourself in the prescribed form and take an acknowledgement."
       },
       {
-        "q": "How do I get land mutated after my father's death?",
-        "a": "Report it to the Patwari or Tehsildar in the prescribed form with the death certificate, a list of all legal heirs, a copy of the khasra and identity proof. The Tehsildar issues notice to all heirs and a public proclamation, then passes the mutation order. Do not leave out any heir."
+        "q": "How do I get land mutated in my name after my father's death?",
+        "a": "Report the inheritance to the Patwari or Tehsildar in the prescribed form, ideally within 6 months as Section 109 requires. Attach the death certificate, a list of all legal heirs with their shares, a copy of the current khasra, and identity proof. The Tehsildar registers the case, issues notice to every heir and puts up a public proclamation. If no one objects, the names of all heirs are entered. Do not leave out any heir, including married daughters, because an incomplete list lets the order be challenged later. If the heirs want the land divided, the next step is partition under Section 178 after mutation."
       },
       {
-        "q": "Can land be mutated on the basis of a Will?",
-        "a": "Yes. Under the Madhya Pradesh High Court Full Bench ruling of February 2025, the Tehsildar may mutate land on an undisputed Will after notice to the heirs, and probate is not compulsory in Madhya Pradesh. If the Will is disputed, its validity is for the civil court."
+        "q": "Can land be mutated on the basis of a Will in Madhya Pradesh?",
+        "a": "Yes, if the Will is undisputed. In Anand Choudhary v. State of Madhya Pradesh (Full Bench, 14 February 2025), the Madhya Pradesh High Court held that the Tehsildar cannot reject an application merely because it is based on a Will. Where the Will is undisputed, the Tehsildar verifies the legal heirs, gives them notice and mutates the land. Probate is not compulsory in Madhya Pradesh. But if any heir disputes the Will, the Tehsildar cannot take evidence and decide its validity; the person claiming under the Will must go to the civil court. Keep the original Will, the death certificate and details of all heirs ready."
       },
       {
-        "q": "Where and within how many days do I appeal a mutation order?",
-        "a": "The first appeal against the Tehsildar's order lies to the Sub-Divisional Officer (SDO) under Section 44, and under Section 47 it must be filed within 45 days of the date of the order."
+        "q": "How do I object if someone is getting land wrongly mutated in their name?",
+        "a": "File a written objection before the Tehsildar before the date given in the public proclamation or notice. The proclamation (Form 10) states that objections received after that date will not be considered, so act quickly once you learn of the case. Attach the documents behind your claim, such as a registered deed, a family tree, inheritance papers or a copy of a pending civil suit. Once you object, the case becomes a disputed one, and the Tehsildar must hear both sides before passing an order. If the dispute is really about title, the Tehsildar's entry is not final, and the civil court decides who owns the land."
       },
       {
-        "q": "Does mutation give ownership of the land?",
-        "a": "Mutation is not final proof of ownership; title disputes are decided by the civil court. Even so, in Madhya Pradesh important rights such as transfer of the land depend on mutation, so it should be done on time."
+        "q": "Where and within how many days can I appeal against a mutation order?",
+        "a": "The first appeal against the order of the Tehsildar or Naib Tehsildar lies to the Sub-Divisional Officer (Revenue) under Section 44 of the Madhya Pradesh Land Revenue Code. Under Section 47, it must be filed within 45 days of the date of the order. Attach a certified copy of the order, which the Tehsildar must give free within 30 days. If you are late, you must file an application for condonation of delay explaining sufficient cause for each day. Further remedies, such as a second appeal or a revision under Section 50, depend on the facts. Act as soon as you learn of the order."
+      },
+      {
+        "q": "Does mutation in the land records make me the owner of the land?",
+        "a": "No, not by itself. The Supreme Court has held in many judgments, including Jitendra Singh v. State of Madhya Pradesh (2021), that a mutation entry does not confer title, and disputes about ownership are decided by the civil court. At the same time, the Madhya Pradesh High Court Full Bench said in 2025 that in this State mutation is more than a record for collecting revenue, because important rights, such as transferring the land further, depend on it. So get mutation done on time, but when buying land do not rely only on the name in the khasra. Have the full chain of title documents checked."
       }
     ],
     "sources": [
@@ -2151,10 +2375,10 @@
     "published": "2026-12-17",
     "updated": "2026-12-18",
     "title": "Neighbour pushing into your land? How do you get the boundary measured officially?",
-    "seoTitle": "Boundary dispute with a neighbour? How to get land demarcation in MP (Section 129)",
+    "seoTitle": "Boundary dispute? How to get land demarcation",
     "short": "Land demarcation process",
     "coverHi": "Demarcation",
-    "description": "How land is demarcated in Madhya Pradesh under Section 129 MPLRC: who can apply, notice to neighbours, the report and its confirmation by the Tehsildar, the 45-day challenge before the SDO, and what to do if encroachment is found.",
+    "description": "How land is demarcated in Madhya Pradesh under Section 129 MPLRC: the online application, fees, notice to neighbours, the report and how to appeal it.",
     "keywords": [
       "land demarcation Madhya Pradesh",
       "section 129 MPLRC",
@@ -2171,24 +2395,32 @@
     ],
     "faqs": [
       {
-        "q": "Under which section is land demarcated in Madhya Pradesh?",
-        "a": "Section 129 of the Madhya Pradesh Land Revenue Code, 1959. The application goes to the Tehsildar, who has the land demarcated by a Revenue Inspector, Patwari or Town Surveyor and confirms the report after a hearing."
+        "q": "Under which section is land demarcated in Madhya Pradesh, and who does it?",
+        "a": "Land is demarcated under Section 129 of the Madhya Pradesh Land Revenue Code, 1959. You apply to the Tehsildar, who deputes a Revenue Inspector, Patwari or Town Surveyor to measure the survey number (khasra), sub-division or plot from the revenue map and fix boundary marks. Notice to the neighbouring holders is compulsory, and the officer's report also records who, other than the bhumiswami, is in possession. The Tehsildar then hears the interested parties and confirms the report or passes another suitable order. Since the 2018 amendment, the State can also engage an agency to help with measurement. Apply online on the revenue case portal where it is available, and keep the acknowledgement."
       },
       {
-        "q": "Can I get my land demarcated if I am not in possession?",
-        "a": "Yes. The Madhya Pradesh High Court (Kanchan Motiani, 2024) held that Section 129 does not require the applicant to be in possession."
+        "q": "What documents do I need to apply for demarcation of my land?",
+        "a": "Attach the current khasra copy, a copy of the revenue map, your title document such as the sale deed, inheritance papers or partition order, and the names and addresses of the holders of all neighbouring khasras. Pay the prescribed fee and take a written acknowledgement. Correct neighbour details matter most, because lack of notice to a neighbour is the most common reason a demarcation is later set aside. If you are applying for part of a khasra, a sketch of that part helps the team. Keep copies of everything you file, and ask for certified copies of the panchnama, report, map and confirmation order once the demarcation is complete."
       },
       {
-        "q": "What if the demarcation report is wrong?",
-        "a": "Apply to the SDO under Section 129(5) against the Tehsildar's confirmation, within 45 days of the confirmation or of learning of it, whichever is later."
+        "q": "Can I get my land demarcated if someone else is occupying it?",
+        "a": "Yes. In Smt. Kanchan Motiani v. State of Madhya Pradesh (WP 8333/2023, 19 April 2024), the Indore Bench of the Madhya Pradesh High Court held that Section 129 does not require the applicant to be in possession. A bhumiswami whose land is occupied by someone else can ask for demarcation to find out how much has been encroached. The same ruling held that neighbours cannot object at the opening stage and stop the demarcation; they can attend the measurement and object when the Tehsildar considers confirming the report. Questions of title, such as whether a sale deed is valid, are for the civil court and not for demarcation proceedings."
       },
       {
-        "q": "Is there an appeal against a demarcation order?",
-        "a": "No. Under Section 129(8), no appeal under Section 44 or revision under Section 50 lies against orders under this section. The remedy is the application to the SDO under Section 129(5)."
+        "q": "How long does land demarcation take in Madhya Pradesh?",
+        "a": "The Code does not fix a single deadline for the whole demarcation. In practice it depends on the Tehsil's workload, the availability of the Revenue Inspector or Patwari, and how quickly notices reach the neighbours, and it often takes from a few weeks to a few months. You can speed it up by giving complete neighbour details, paying the fee promptly, and being present on the fixed date with your documents. If the application stays pending without reason for a long time, a written reminder to the Tehsildar, and then a complaint to the SDO or Collector, usually helps. In serious cases of delay, the High Court can direct the authority to decide within a fixed time."
       },
       {
-        "q": "If demarcation shows a neighbour's encroachment, how do I get possession back?",
-        "a": "Demarcation does not itself restore possession. Depending on the facts, apply to the Tehsildar for restoration of possession under Section 250, or file a civil suit. Where title is disputed, the civil court is the proper forum."
+        "q": "What can I do if the demarcation report is wrong or I was not given notice?",
+        "a": "Apply to the Sub-Divisional Officer (SDO) under Section 129(5) to set aside the Tehsildar's confirmation. Grounds include not receiving notice of the demarcation, not being heard before confirmation, measurement from a wrong reference point, a mismatch with the map, or an error in the record. The application must be filed within 45 days of the confirmation or of the day you learned of it, whichever is later. The SDO can confirm the original report or order a fresh demarcation by a prescribed team. In Manohar Singh v. Collector (Indore Bench, 8 January 2025), the High Court held that a demarcation not challenged in time becomes final."
+      },
+      {
+        "q": "Is there an appeal against a demarcation order in Madhya Pradesh?",
+        "a": "No ordinary appeal or revision lies. Section 129(8) says that, despite Sections 44 and 50 of the Code, no appeal or revision lies against an order or proceeding under Section 129. The only revenue remedy is the application to the SDO under Section 129(5), within 45 days of the confirmation or of learning of it. No revenue appeal lies against the SDO's order either. Where there is a serious legal error, such as a complete denial of hearing, the High Court's writ jurisdiction under Article 226 remains available. That remedy is discretionary and should be used only after weighing the facts, so act within the 45 days wherever possible."
+      },
+      {
+        "q": "If demarcation shows my neighbour has encroached, how do I get my land back?",
+        "a": "Demarcation shows where the boundary lies; it does not by itself restore possession. If you were wrongfully dispossessed, you can apply to the Tehsildar for restoration of possession under Section 250 of the Code, and a confirmed demarcation is strong evidence in those proceedings. Where your title itself is disputed, or the encroachment is old or complicated, the proper forum is a civil suit for declaration, recovery of possession and permanent injunction. Encroachment on government land can be reported to the Tehsildar for action under the Code. Which route is right depends on how long the possession has lasted and your documents, so take advice before you file."
       }
     ],
     "sources": [
