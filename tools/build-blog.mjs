@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '6';
+const CSS_VERSION = '7';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
@@ -31,6 +31,16 @@ const LISTING = { en: '/blog/', hi: '/blog/hi/' };
 const altOf = (p) => (p.alternate ? posts.find((o) => o.slug === p.alternate) : null);
 const authors = JSON.parse(readFileSync(join(ROOT, 'content/blog/authors.json'), 'utf8'));
 const categories = JSON.parse(readFileSync(join(ROOT, 'content/blog/categories.json'), 'utf8'));
+// Cover themes rotate by published date (content/blog/themes.json); images come from tools/build-covers.mjs.
+const themesFile = JSON.parse(readFileSync(join(ROOT, 'content/blog/themes.json'), 'utf8'));
+function themeFor(p) {
+  if (p.theme && themesFile.themes[p.theme]) return p.theme;
+  const step = Math.floor(Math.floor((Date.parse(p.published) - Date.parse(themesFile.anchor)) / 864e5) / themesFile.rotateEveryDays);
+  const n = themesFile.order.length;
+  return themesFile.order[((step % n) + n) % n];
+}
+const hasCover = (p) => existsSync(join(ROOT, 'blog/covers', `${p.slug}-640.webp`));
+const coverJpg = (p) => `${SITE}/blog/covers/${p.slug}.jpg`;
 // Practice-area pages: one static page per area and language, at its own URL.
 const practiceAreas = JSON.parse(readFileSync(join(ROOT, 'content/practice/areas.json'), 'utf8'));
 const practicePath = (a, lang) => (lang === 'hi' ? `/practice-areas/hi/${a.slug}/` : `/practice-areas/${a.slug}/`);
@@ -203,7 +213,7 @@ const SCRIPT = `<script>
 })();
 </script>`;
 
-function head({ lang, title, description, canonical, type, image, extra = '' }) {
+function head({ lang, title, description, canonical, type, image, imageAlt, themeColor, extra = '' }) {
   const feed = lang === 'hi' ? `${SITE}/blog/hi/feed.xml` : `${SITE}/blog/feed.xml`;
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -214,7 +224,7 @@ function head({ lang, title, description, canonical, type, image, extra = '' }) 
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#0C1A2E">
+<meta name="theme-color" content="${themeColor || '#FAF8F3'}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate" type="application/rss+xml" title="Legal House — ${U[lang].blog}" href="${feed}">
 <meta property="og:type" content="${type}">
@@ -224,6 +234,12 @@ function head({ lang, title, description, canonical, type, image, extra = '' }) 
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:image" content="${image || LOGO}">
+${image ? `<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(imageAlt || title)}">
+<meta name="twitter:image" content="${image}">
+<meta name="twitter:image:alt" content="${esc(imageAlt || title)}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 ${extra}
 ${FONTS}
@@ -266,20 +282,27 @@ function authorFacts(au, lang) {
   return rows.length ? `<ul class="ab-facts">${rows.join('')}</ul>` : '';
 }
 
-// A typographic cover in the firm's navy and gold, since posts have no photos yet.
-function cover(p, big = false) {
+// The post's poster (tools/build-covers.mjs), in the theme of its published date.
+// Decorative here (alt=""): the title is right beside it as text.
+// eager = the first image on the page (the index's feature card), loaded at once for LCP.
+function cover(p, big = false, eager = false) {
   const lang = p.lang || 'hi';
+  if (hasCover(p)) {
+    const b = `/blog/covers/${p.slug}`;
+    const sizes = big ? '(max-width: 860px) 100vw, 640px' : '(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 400px';
+    return `<span class="cover-img${big ? ' big' : ''} t-${themeFor(p)}"><img src="${b}-640.webp" srcset="${b}-640.webp 640w, ${b}-1200.webp 1200w" sizes="${sizes}" width="1200" height="630" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></span>`;
+  }
   return `<span class="cover${big ? ' big' : ''}" aria-hidden="true"><span class="cv-cat" lang="${lang}">${esc(categories[p.category][lang])}</span><span class="cv-word" lang="${lang}">${esc(p.coverHi || p.short || '')}</span>${p.coverEn ? `<span class="cv-en">${esc(p.coverEn)}</span>` : ''}<span class="cv-mark">Legal House</span></span>`;
 }
 
 // ui = the language of the page the card sits on.
-function card(p, ui, big = false) {
+function card(p, ui, big = false, eager = false) {
   const lang = p.lang || 'hi';
   const u = U[ui];
   const text = [p.title, p.titleEn, p.summaryEn, p.description, categories[p.category].en, categories[p.category].hi, ...(p.keywords || [])].join(' ').toLowerCase();
   const sum = ui === 'en' ? (lang === 'en' ? p.description : p.summaryEn) : p.description;
   return `<a class="card${big ? ' feature' : ''}" href="/blog/${p.slug}/" data-cat="${p.category}" data-text="${esc(text)}">
-  ${cover(p, big)}
+  ${cover(p, big, eager)}
   <span class="card-body">
     <span class="card-meta"><span class="pill" lang="${ui}">${esc(categories[p.category][ui])}</span>${lang !== ui ? `<span class="pill lang">In ${LANG_NAME[lang]}</span>` : ''}<span lang="${ui}">${readMinutes(p)} ${u.min}</span></span>
     <span class="card-title" lang="${lang}">${esc(p.title)}</span>
@@ -315,7 +338,7 @@ function buildPost(p) {
     jsonLd({
       '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, alternativeHeadline: p.titleEn, description: p.description,
       inLanguage: lang, datePublished: p.published, dateModified: p.updated || p.published,
-      mainEntityOfPage: url(p), url: url(p), image: [LOGO], keywords: (p.keywords || []).join(', '),
+      mainEntityOfPage: url(p), url: url(p), image: hasCover(p) ? [{ '@type': 'ImageObject', url: coverJpg(p), width: 1200, height: 630 }] : [LOGO], keywords: (p.keywords || []).join(', '),
       articleSection: cat[lang], author: personLd(author), publisher: publisher(),
       about: (p.about || []).map((name) => ({ '@type': 'Thing', name })),
     }),
@@ -350,15 +373,21 @@ function buildPost(p) {
   </div></div>`;
   const relHtml = related.length ? `<section class="more" lang="${lang}"><div class="wrap"><div class="more-head"><p class="eyebrow">${u.keep}</p><h2>${u.more} <em>${u.blog}</em></h2></div><div class="cards">${related.map((r) => card(r, lang)).join('')}</div><p class="all"><a class="btn-line" href="${LISTING[lang]}">${u.seeAll} ${ICON.arrow}</a></p></div></section>` : '';
 
-  return `${head({ lang, title: `${p.seoTitle || p.title} | Legal House`, description: p.description, canonical: url(p), type: 'article', extra })}
-<body class="is-post">
+  const th = themeFor(p);
+  return `${head({ lang, title: `${p.seoTitle || p.title} | Legal House`, description: p.description, canonical: url(p), type: 'article', image: hasCover(p) ? coverJpg(p) : '', imageAlt: p.title, themeColor: themesFile.themes[th].bg, extra })}
+<body class="is-post t-${th}">
 ${header(lang, hrefs)}
 <div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
   <div class="post-hero"><div class="wrap">
     <div class="hero-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">${u.home}</a><span>›</span><a href="${LISTING[lang]}">${u.blog}</a><span>›</span><span aria-current="page">${esc(cat[lang])}</span></nav>${alt ? langSwitch(lang, hrefs, 'hero') : ''}</div>
-    <div class="post-tags">${pa ? `<a class="pill" href="${practicePath(pa, lang)}">${esc(cat[lang])}</a>` : `<span class="pill">${esc(cat[lang])}</span>`}<span>${minutes} ${u.min}</span></div>
-    <h1>${esc(p.title)}</h1>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="post-tags">${pa ? `<a class="pill" href="${practicePath(pa, lang)}">${esc(cat[lang])}</a>` : `<span class="pill">${esc(cat[lang])}</span>`}<span>${minutes} ${u.min}</span></div>
+        <h1>${esc(p.title)}</h1>
+      </div>
+      ${hasCover(p) ? `<figure class="hero-cover t-${th}"><img src="/blog/covers/${p.slug}-1200.webp" srcset="/blog/covers/${p.slug}-640.webp 640w, /blog/covers/${p.slug}-1200.webp 1200w" sizes="(max-width: 1080px) 100vw, 520px" width="1200" height="630" alt="${esc(p.title)}" fetchpriority="high" decoding="async"></figure>` : ''}
+    </div>
   </div></div>
   <div class="wrap post-layout">
     <article>
@@ -438,7 +467,7 @@ ${header(lang, hrefs)}
   </div></section>
   <section class="index-body"><div class="wrap">
     <div class="chips" role="toolbar" aria-label="${u.filter}">${chips}</div>
-    ${first ? `<div class="feature-wrap">${card(first, lang, true)}</div>` : ''}
+    ${first ? `<div class="feature-wrap">${card(first, lang, true, true)}</div>` : ''}
     ${rest.length ? `<div class="cards">${rest.map((p) => card(p, lang)).join('')}</div>` : ''}
     <p class="empty" hidden>${u.empty}</p>
     <div class="index-cta"><div><p class="eyebrow">${u.ctaEy}</p><p class="cta-h">${u.ctaH}</p></div><div class="cta-btns"><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a><a class="btn-line light" href="/#location">${u.contact} ${ICON.arrow}</a></div></div>
