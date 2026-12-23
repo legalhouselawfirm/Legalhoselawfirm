@@ -140,5 +140,138 @@
         { "q": "क्या आप मध्य प्रदेश के बाहर के आपराधिक मामले भी लेते हैं?", "a": "हाँ। Legal House पूरे भारत में कार्य करता है और सर्वोच्च न्यायालय तथा मध्य प्रदेश के बाहर के न्यायालयों में उपस्थित होता है।" }
       ]
     }
+  },
+  {
+    "key": "banking",
+    "slug": "banking-sarfaesi-drt",
+    "category": "banking",
+    "en": {
+      "title": "Banking, SARFAESI & DRT",
+      "seoTitle": "Banking law: SARFAESI notices, bank auctions, DRT and DRAT, loan recovery and settlements",
+      "short": "Banking & DRT",
+      "description": "Legal House acts for borrowers, guarantors and businesses across India in banking matters: SARFAESI notices and auctions, applications before the Debts Recovery Tribunal, DRAT appeals, recovery suits, one-time settlements and frozen or liened accounts.",
+      "intro": [
+        "Legal House advises and represents borrowers, guarantors and businesses when a bank or financial institution moves to recover a loan. We act from the first demand notice through objections, Debts Recovery Tribunal proceedings, appeals and writ petitions, from our offices in Indore and New Delhi.",
+        "Recovery law runs on fixed deadlines: 60 days to answer a SARFAESI demand notice, 45 days to apply to the DRT after a possession step, and the right to pay off and save a property, which ends once an auction notice is published. Our work and our guides follow those timelines and the Supreme Court rulings that shape them."
+      ],
+      "services": [
+        {
+          "title": "SARFAESI notices and objections",
+          "desc": "Replies and objections to demand notices under Section 13(2) and 13(3A) of the SARFAESI Act, checking the NPA date, dues and interest."
+        },
+        {
+          "title": "Stopping or challenging auctions",
+          "desc": "Securitisation applications under Section 17 before the DRT against possession, auction notices and sales that break the Act or the Rules."
+        },
+        {
+          "title": "DRT and DRAT proceedings",
+          "desc": "Defence of recovery applications by banks under the Recovery of Debts and Bankruptcy Act, and appeals to the Debts Recovery Appellate Tribunal."
+        },
+        {
+          "title": "Settlements and restructuring",
+          "desc": "One-time settlement proposals and restructuring requests to banks, timed before the auction notice."
+        },
+        {
+          "title": "Guarantors",
+          "desc": "Advice and representation for guarantors whose own property or accounts are pursued."
+        },
+        {
+          "title": "Frozen and liened accounts",
+          "desc": "Challenges to account freezes and liens marked by banks or on police requests, including writ petitions in the High Court."
+        }
+      ],
+      "forums": [
+        "Debts Recovery Tribunals and the Debts Recovery Appellate Tribunal",
+        "Chief Judicial Magistrates and District Magistrates under Section 14 of the SARFAESI Act",
+        "High Court of Madhya Pradesh",
+        "Supreme Court of India"
+      ],
+      "faqs": [
+        {
+          "q": "Can a bank sell my property without going to court?",
+          "a": "Yes. Under the SARFAESI Act a bank can take possession of mortgaged property and sell it once the loan is an NPA, but only by following the notices and time limits in the Act and the Security Interest (Enforcement) Rules, 2002."
+        },
+        {
+          "q": "How long do I have to apply to the DRT?",
+          "a": "An application under Section 17 is due within 45 days of the bank's possession step or other measure under Section 13(4)."
+        },
+        {
+          "q": "Can I save my property by paying the dues?",
+          "a": "Yes, if the full dues with costs and charges are tendered before the auction notice is published. The Supreme Court has held that the right ends once the notice is published."
+        },
+        {
+          "q": "Does SARFAESI apply to agricultural land?",
+          "a": "No. Security over agricultural land, loans up to ₹1 lakh, and cases where less than 20% of the dues remain are outside SARFAESI."
+        },
+        {
+          "q": "Do you take banking matters outside Madhya Pradesh?",
+          "a": "Yes. Legal House works across India and appears before DRTs and courts outside Madhya Pradesh, as well as the Supreme Court."
+        }
+      ]
+    },
+    "hi": {
+      "title": "बैंकिंग, SARFAESI और DRT",
+      "seoTitle": "बैंकिंग कानून: SARFAESI नोटिस, बैंक नीलामी, DRT और DRAT, ऋण वसूली और समझौते",
+      "short": "बैंकिंग और DRT",
+      "description": "Legal House पूरे भारत में उधारकर्ताओं, गारंटरों और व्यवसायों के लिए बैंकिंग मामलों में कार्य करता है: SARFAESI नोटिस और नीलामी, ऋण वसूली अधिकरण में आवेदन, DRAT अपील, वसूली के मामले, एकमुश्त समझौते और फ्रीज़ या लियन वाले खाते।",
+      "intro": [
+        "Legal House उन उधारकर्ताओं, गारंटरों और व्यवसायों को सलाह देता है और उनका प्रतिनिधित्व करता है जिनके कर्ज की वसूली के लिए बैंक या वित्तीय संस्था कदम उठाती है। पहले माँग नोटिस से लेकर आपत्ति, ऋण वसूली अधिकरण की कार्यवाही, अपील और रिट याचिका तक, हम इंदौर और नई दिल्ली के अपने कार्यालयों से कार्य करते हैं।",
+        "वसूली कानून तय समय-सीमाओं पर चलता है: SARFAESI माँग नोटिस के जवाब के लिए 60 दिन, कब्जे की कार्रवाई के बाद DRT में आवेदन के लिए 45 दिन, और बकाया चुकाकर संपत्ति बचाने का अधिकार, जो नीलामी नोटिस छपते ही खत्म हो जाता है। हमारा कार्य और हमारे लेख इन समय-सीमाओं और सुप्रीम कोर्ट के संबंधित फैसलों के अनुसार चलते हैं।"
+      ],
+      "services": [
+        {
+          "title": "SARFAESI नोटिस और आपत्ति",
+          "desc": "SARFAESI अधिनियम की धारा 13(2) और 13(3A) के नोटिस का जवाब और आपत्ति, NPA की तारीख, बकाया और ब्याज की जाँच के साथ।"
+        },
+        {
+          "title": "नीलामी रोकना या चुनौती देना",
+          "desc": "कब्जे, नीलामी नोटिस और नियम तोड़कर हुई बिक्री के खिलाफ DRT में धारा 17 का आवेदन।"
+        },
+        {
+          "title": "DRT और DRAT की कार्यवाही",
+          "desc": "ऋण वसूली एवं दिवालियापन अधिनियम के तहत बैंकों के वसूली आवेदनों में बचाव, और ऋण वसूली अपीलीय अधिकरण में अपील।"
+        },
+        {
+          "title": "समझौता और रीस्ट्रक्चरिंग",
+          "desc": "बैंक को एकमुश्त समझौते (OTS) और रीस्ट्रक्चरिंग के प्रस्ताव, नीलामी नोटिस से पहले।"
+        },
+        {
+          "title": "गारंटर",
+          "desc": "उन गारंटरों को सलाह और प्रतिनिधित्व जिनकी अपनी संपत्ति या खातों पर कार्रवाई हो रही है।"
+        },
+        {
+          "title": "फ्रीज़ और लियन वाले खाते",
+          "desc": "बैंक या पुलिस के कहने पर खाते पर लगी रोक या लियन को चुनौती, उच्च न्यायालय में रिट याचिका सहित।"
+        }
+      ],
+      "forums": [
+        "ऋण वसूली अधिकरण (DRT) और ऋण वसूली अपीलीय अधिकरण (DRAT)",
+        "SARFAESI अधिनियम की धारा 14 के तहत मुख्य न्यायिक मजिस्ट्रेट और जिला मजिस्ट्रेट",
+        "मध्य प्रदेश उच्च न्यायालय",
+        "भारत का सर्वोच्च न्यायालय"
+      ],
+      "faqs": [
+        {
+          "q": "क्या बैंक बिना कोर्ट गए मेरी संपत्ति बेच सकता है?",
+          "a": "हाँ। SARFAESI अधिनियम के तहत कर्ज NPA होने पर बैंक गिरवी संपत्ति का कब्जा लेकर उसे बेच सकता है, पर केवल अधिनियम और प्रतिभूति हित (प्रवर्तन) नियम, 2002 के नोटिस और समय-सीमाओं का पालन करके।"
+        },
+        {
+          "q": "DRT में आवेदन के लिए कितना समय मिलता है?",
+          "a": "धारा 17 का आवेदन बैंक की धारा 13(4) की कार्रवाई, जैसे कब्जा, से 45 दिन के भीतर करना होता है।"
+        },
+        {
+          "q": "क्या बकाया चुकाकर संपत्ति बचाई जा सकती है?",
+          "a": "हाँ, अगर नीलामी नोटिस छपने से पहले पूरा बकाया, खर्च और शुल्क जमा कर दिया जाए। सुप्रीम कोर्ट ने कहा है कि नोटिस छपते ही यह अधिकार खत्म हो जाता है।"
+        },
+        {
+          "q": "क्या खेती की ज़मीन पर SARFAESI लागू होता है?",
+          "a": "नहीं। खेती की ज़मीन, ₹1 लाख तक के कर्ज, और 20% से कम बचे बकाये के मामले SARFAESI से बाहर हैं।"
+        },
+        {
+          "q": "क्या आप मध्य प्रदेश के बाहर के बैंकिंग मामले लेते हैं?",
+          "a": "हाँ। Legal House पूरे भारत में कार्य करता है और मध्य प्रदेश के बाहर के DRT और न्यायालयों तथा सर्वोच्च न्यायालय में उपस्थित होता है।"
+        }
+      ]
+    }
   }
 ]

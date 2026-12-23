@@ -2,6 +2,7 @@
 const PRACTICE_PAGES = {
   'property-disputes': '/practice-areas/property-land-law/',
   'criminal-litigation': '/practice-areas/criminal-law/',
+  'banking-finance': '/practice-areas/banking-sarfaesi-drt/',
 };
 
 function ExpertiseSection({ onOpenArea }) {

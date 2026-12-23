@@ -1,5 +1,323 @@
 [
   {
+    "slug": "gift-deed-radd-varishth-nagrik-dhara-23",
+    "lang": "hi",
+    "alternate": "cancel-gift-deed-senior-citizens-act-section-23",
+    "help": {
+      "title": "देखभाल की शर्त पर दी संपत्ति वापस चाहिए?",
+      "text": "ट्रिब्यूनल के आदेश के खिलाफ अपील 60 दिन में होती है। गिफ्ट डीड और देखभाल के वादे के कागज़ लेकर जल्द अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "Sudesh Chhikara v. Ramti Devi (Supreme Court, 6 December 2022)",
+        "url": "https://www.livelaw.in/pdf_upload/1011-sudesh-chhikara-v-ramti-devi-6-dec-2022-447941.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "sapna-patwa",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "title": "बेटे को मकान गिफ्ट कर दिया और अब वह देखभाल नहीं करता? क्या गिफ्ट डीड रद्द होकर मकान वापस मिल सकता है?",
+    "seoTitle": "बेटा देखभाल नहीं करता? वरिष्ठ नागरिक अधिनियम धारा 23 में गिफ्ट डीड कैसे रद्द कराएँ",
+    "short": "गिफ्ट डीड रद्द कराना",
+    "coverHi": "गिफ्ट डीड",
+    "coverEn": "Gift Deed",
+    "description": "देखभाल की शर्त पर दिया मकान वापस कैसे मिलता है? वरिष्ठ नागरिक अधिनियम की धारा 23, SDM के भरण-पोषण ट्रिब्यूनल में आवेदन, और सुप्रीम कोर्ट का 2025 का उर्मिला दीक्षित फैसला आसान भाषा में।",
+    "keywords": [
+      "गिफ्ट डीड कैसे रद्द करें",
+      "बेटा देखभाल नहीं करता मकान वापस",
+      "वरिष्ठ नागरिक अधिनियम धारा 23",
+      "माता-पिता की संपत्ति वापस",
+      "भरण-पोषण ट्रिब्यूनल आवेदन",
+      "उर्मिला दीक्षित फैसला"
+    ],
+    "about": [
+      "गिफ्ट डीड रद्द करना",
+      "माता-पिता एवं वरिष्ठ नागरिकों का भरण-पोषण तथा कल्याण अधिनियम, 2007",
+      "धारा 23"
+    ],
+    "faqs": [
+      {
+        "q": "गिफ्ट डीड में देखभाल की शर्त नहीं लिखी है, तब भी क्या रद्द हो सकती है?",
+        "a": "लिखी शर्त सबसे मज़बूत सबूत है। अलग वचन पत्र या उसी समय का कोई और लिखित वादा भी काम आता है। सुप्रीम कोर्ट ने शर्तों को बुज़ुर्गों के हित में पढ़ने को कहा है, पर हर केस अपने कागज़ों पर तय होता है।"
+      },
+      {
+        "q": "क्या ट्रिब्यूनल बेटे को घर से निकाल सकता है?",
+        "a": "हाँ। उर्मिला दीक्षित फैसले में सुप्रीम कोर्ट ने कहा कि ट्रिब्यूनल ज़रूरत पड़ने पर बेदखली और कब्जा लौटाने का आदेश दे सकता है।"
+      },
+      {
+        "q": "क्या यह सिर्फ माता-पिता के लिए है?",
+        "a": "नहीं। 60 साल या अधिक उम्र का कोई भी व्यक्ति, जिसने देखभाल की शर्त पर संपत्ति दी हो, आवेदन कर सकता है।"
+      },
+      {
+        "q": "क्या इसमें कोर्ट फीस लगती है?",
+        "a": "भरण-पोषण ट्रिब्यूनल में आवेदन की कोई कोर्ट फीस नहीं है और मामला सारांश प्रक्रिया से चलता है।"
+      },
+      {
+        "q": "अगर बेटे ने मकान आगे बेच दिया हो तो?",
+        "a": "तब खरीदार के अधिकार अलग से देखने होते हैं। ऐसे में जल्दी कागज़ दिखाकर सलाह लें।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007: Sections 9, 16, 17, 23",
+        "url": "https://indiacode.nic.in/handle/123456789/2033"
+      },
+      {
+        "label": "Urmila Dixit v. Sunil Sharan Dixit, 2025 INSC 20 (Supreme Court, 2 January 2025): summary",
+        "url": "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/maintenance-and-welfare-of-parents-and-senior-citizens-urmila-dixit-v-sunil-sharan-dixit/"
+      },
+      {
+        "label": "Sudesh Chhikara v. Ramti Devi (Supreme Court, 6 December 2022)",
+        "url": "https://www.livelaw.in/pdf_upload/1011-sudesh-chhikara-v-ramti-devi-6-dec-2022-447941.pdf"
+      }
+    ],
+    "titleEn": "Gifted your house to your son and now he won't look after you? Can you cancel the gift deed and get it back?",
+    "summaryEn": "A senior citizen can take back property gifted on a promise of care. Section 23 of the Senior Citizens Act, how to apply to the Maintenance Tribunal, and the Supreme Court's 2025 ruling in Urmila Dixit."
+  },
+  {
+    "slug": "cancel-gift-deed-senior-citizens-act-section-23",
+    "lang": "en",
+    "alternate": "gift-deed-radd-varishth-nagrik-dhara-23",
+    "help": {
+      "title": "Want back property you gave on a promise of care?",
+      "text": "An appeal against the Tribunal's order is due within 60 days. Speak with an advocate soon, with the gift deed and any written promise of care."
+    },
+    "judgments": [
+      {
+        "label": "Sudesh Chhikara v. Ramti Devi (Supreme Court, 6 December 2022)",
+        "url": "https://www.livelaw.in/pdf_upload/1011-sudesh-chhikara-v-ramti-devi-6-dec-2022-447941.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "sapna-patwa",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "title": "Gifted your house to your son and now he won't look after you? Can you cancel the gift deed and get it back?",
+    "seoTitle": "Son not looking after you? Cancel a gift deed under Section 23 of the Senior Citizens Act",
+    "short": "Cancelling a gift deed",
+    "coverHi": "Gift Deed",
+    "description": "A senior citizen can take back property gifted on a promise of care. Section 23 of the Senior Citizens Act, how to apply to the Maintenance Tribunal, and the Supreme Court's 2025 ruling in Urmila Dixit.",
+    "keywords": [
+      "cancel gift deed parents",
+      "gift deed cancellation senior citizen",
+      "son not taking care property back",
+      "section 23 senior citizens act",
+      "maintenance tribunal gift deed",
+      "Urmila Dixit judgment"
+    ],
+    "about": [
+      "Cancellation of a gift deed",
+      "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+      "Section 23"
+    ],
+    "faqs": [
+      {
+        "q": "The gift deed doesn't mention care. Can it still be cancelled?",
+        "a": "A written condition is the strongest proof. A separate undertaking or another written promise made at the same time also helps. The Supreme Court has asked for the conditions to be read in favour of the elderly, but each case turns on its papers."
+      },
+      {
+        "q": "Can the Tribunal make my son leave the house?",
+        "a": "Yes. In Urmila Dixit the Supreme Court held that the Tribunal can order eviction and restore possession where needed."
+      },
+      {
+        "q": "Is this only for parents?",
+        "a": "No. Anyone aged 60 or above who transferred property on a condition of care can apply."
+      },
+      {
+        "q": "Is there a court fee?",
+        "a": "No court fee is charged on an application to the Maintenance Tribunal, and it follows a summary procedure."
+      },
+      {
+        "q": "What if the son has already sold the house?",
+        "a": "The buyer's rights then need separate examination. Get advice on the papers quickly."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007: Sections 9, 16, 17, 23",
+        "url": "https://indiacode.nic.in/handle/123456789/2033"
+      },
+      {
+        "label": "Urmila Dixit v. Sunil Sharan Dixit, 2025 INSC 20 (Supreme Court, 2 January 2025): summary",
+        "url": "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/maintenance-and-welfare-of-parents-and-senior-citizens-urmila-dixit-v-sunil-sharan-dixit/"
+      },
+      {
+        "label": "Sudesh Chhikara v. Ramti Devi (Supreme Court, 6 December 2022)",
+        "url": "https://www.livelaw.in/pdf_upload/1011-sudesh-chhikara-v-ramti-devi-6-dec-2022-447941.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "bank-nilami-kaise-roke-sarfaesi-dhara-13",
+    "lang": "hi",
+    "alternate": "stop-bank-auction-sarfaesi-notice-section-13-drt",
+    "help": {
+      "title": "बैंक से SARFAESI या नीलामी का नोटिस आया?",
+      "text": "कब्जे की कार्रवाई से 45 दिन में DRT आवेदन होता है, और बकाया चुकाकर संपत्ति बचाने का मौका नीलामी नोटिस छपते ही खत्म हो जाता है। नोटिस लेकर जल्द अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "Celir LLP v. Bafna Motors (Mumbai) Pvt. Ltd., 2023 INSC 838 (Supreme Court, 21 September 2023)",
+        "url": "https://api.sci.gov.in/supremecourt/2023/34154/34154_2023_1_1501_47088_Judgement_21-Sep-2023.pdf"
+      }
+    ],
+    "category": "banking",
+    "author": "naman-chaurasia",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "title": "बैंक से नीलामी का नोटिस आया? घर या दुकान की नीलामी कैसे रोकें?",
+    "seoTitle": "बैंक नीलामी का नोटिस आया? SARFAESI में घर या दुकान की नीलामी कैसे रोकें",
+    "short": "बैंक नीलामी रोकना",
+    "coverHi": "बैंक नीलामी",
+    "coverEn": "Bank Auction",
+    "description": "SARFAESI नोटिस मिलने पर 60, 15, 45 और 30 दिन की समय-सीमाएँ, बैंक को आपत्ति, DRT में धारा 17 का आवेदन, और नीलामी नोटिस से पहले बकाया चुकाकर संपत्ति बचाने का अधिकार।",
+    "keywords": [
+      "बैंक नीलामी कैसे रोकें",
+      "SARFAESI नोटिस जवाब",
+      "धारा 13(2) नोटिस",
+      "DRT धारा 17 आवेदन",
+      "बैंक ने घर पर कब्जा",
+      "नीलामी से पहले बकाया जमा"
+    ],
+    "about": [
+      "SARFAESI के तहत बैंक नीलामी",
+      "प्रतिभूतिकरण और पुनर्गठन अधिनियम, 2002 (SARFAESI)",
+      "ऋण वसूली अधिकरण"
+    ],
+    "faqs": [
+      {
+        "q": "क्या नीलामी नोटिस छपने के बाद भी पूरा पैसा देकर घर बच सकता है?",
+        "a": "सामान्य नियम है नहीं। सेलिर LLP और एम. राजेंद्रन फैसलों के अनुसार नोटिस छपते ही छुड़ाने का अधिकार खत्म हो जाता है। पर अगर नीलामी में नियम टूटे हों, जैसे खरीदार ने समय पर पैसा न दिया हो, तो बिक्री को चुनौती दी जा सकती है।"
+      },
+      {
+        "q": "बैंक ने आपत्ति का जवाब नहीं दिया, तो?",
+        "a": "धारा 13(3A) में 15 दिन में कारण बताना बैंक की ज़िम्मेदारी है। जवाब न देना DRT में चुनौती का आधार बन सकता है।"
+      },
+      {
+        "q": "क्या सीधे हाई कोर्ट जा सकते हैं?",
+        "a": "आम तौर पर नहीं। सत्यवती टंडन फैसले के अनुसार पहले DRT जाना होता है। बिल्कुल अधिकार-क्षेत्र से बाहर की कार्रवाई जैसे अपवाद ही रिट में सुने जाते हैं।"
+      },
+      {
+        "q": "क्या गारंटर की संपत्ति भी नीलाम हो सकती है?",
+        "a": "अगर गारंटर ने अपनी संपत्ति गिरवी रखी है, तो हाँ। गारंटर को भी वही नोटिस और वही अधिकार मिलते हैं।"
+      },
+      {
+        "q": "घर में किराएदार है तो?",
+        "a": "किराएदार के अधिकार उसके किरायेदारी की शर्तों पर निर्भर करते हैं। उसे भी धारा 17 में DRT में आवेदन का अधिकार है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SARFAESI Act, 2002: Sections 13, 14, 17, 18, 31",
+        "url": "https://indiacode.nic.in/handle/123456789/2006"
+      },
+      {
+        "label": "Security Interest (Enforcement) Rules, 2002: Rules 8 and 9"
+      },
+      {
+        "label": "Celir LLP v. Bafna Motors (Mumbai) Pvt. Ltd., 2023 INSC 838 (Supreme Court, 21 September 2023)",
+        "url": "https://api.sci.gov.in/supremecourt/2023/34154/34154_2023_1_1501_47088_Judgement_21-Sep-2023.pdf"
+      },
+      {
+        "label": "M. Rajendran v. KPK Oils and Proteins India Pvt. Ltd., 2025 INSC 1144 (Supreme Court, 22 September 2025)",
+        "url": "https://api.sci.gov.in/supremecourt/2023/20228/20228_2023_8_1501_64472_Judgement_22-Sep-2025.pdf"
+      },
+      {
+        "label": "M.R. Vasumathi v. Authorised Officer, 2026 INSC 633 (Supreme Court, 9 June 2026)",
+        "url": "https://www.livelaw.in/pdf_upload/2026/06/10/mr-vasumathi-v-the-authorized-officer-679026.pdf"
+      },
+      {
+        "label": "United Bank of India v. Satyawati Tondon, (2010) 8 SCC 110"
+      }
+    ],
+    "titleEn": "Got a bank auction notice for your home or shop? How can you stop the auction?",
+    "summaryEn": "The 60, 15, 45 and 30-day deadlines after a SARFAESI notice, how to object to the bank, when to apply to the DRT under Section 17, and your right to save the property by paying before the auction notice."
+  },
+  {
+    "slug": "stop-bank-auction-sarfaesi-notice-section-13-drt",
+    "lang": "en",
+    "alternate": "bank-nilami-kaise-roke-sarfaesi-dhara-13",
+    "help": {
+      "title": "Got a SARFAESI or auction notice from your bank?",
+      "text": "A DRT application is due within 45 days of the possession step, and the chance to pay off and save the property ends when the auction notice is published. Speak with an advocate soon, with the notice."
+    },
+    "judgments": [
+      {
+        "label": "Celir LLP v. Bafna Motors (Mumbai) Pvt. Ltd., 2023 INSC 838 (Supreme Court, 21 September 2023)",
+        "url": "https://api.sci.gov.in/supremecourt/2023/34154/34154_2023_1_1501_47088_Judgement_21-Sep-2023.pdf"
+      }
+    ],
+    "category": "banking",
+    "author": "naman-chaurasia",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "title": "Got a bank auction notice for your home or shop? How can you stop the auction?",
+    "seoTitle": "Bank auction notice for your home or shop? How to stop a SARFAESI auction",
+    "short": "Stopping a bank auction",
+    "coverHi": "Bank Auction",
+    "description": "The 60, 15, 45 and 30-day deadlines after a SARFAESI notice, how to object to the bank, when to apply to the DRT under Section 17, and your right to save the property by paying before the auction notice.",
+    "keywords": [
+      "how to stop bank auction of property",
+      "SARFAESI notice reply",
+      "section 13(2) notice what to do",
+      "DRT section 17 limitation",
+      "right of redemption SARFAESI",
+      "Celir LLP judgment"
+    ],
+    "about": [
+      "Bank auction under SARFAESI",
+      "SARFAESI Act, 2002",
+      "Debts Recovery Tribunal"
+    ],
+    "faqs": [
+      {
+        "q": "Can I still save my house by paying in full after the auction notice is published?",
+        "a": "As a rule, no. Under Celir LLP and M. Rajendran, the right to redeem ends on publication. But if the auction broke the Rules, for example the buyer paid late, the sale can be challenged."
+      },
+      {
+        "q": "The bank never replied to my objection. What now?",
+        "a": "Section 13(3A) requires reasons within 15 days. No reply can be a ground to challenge the bank's action before the DRT."
+      },
+      {
+        "q": "Can I go straight to the High Court?",
+        "a": "Usually not. After Satyawati Tondon, the DRT comes first. Writs are heard only in exceptional cases, such as action wholly without jurisdiction."
+      },
+      {
+        "q": "Can a guarantor's property be auctioned?",
+        "a": "Yes, if the guarantor mortgaged it. The guarantor gets the same notices and the same remedies."
+      },
+      {
+        "q": "What if there is a tenant in the property?",
+        "a": "The tenant's rights depend on the tenancy and its terms. A tenant can also apply to the DRT under Section 17."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SARFAESI Act, 2002: Sections 13, 14, 17, 18, 31",
+        "url": "https://indiacode.nic.in/handle/123456789/2006"
+      },
+      {
+        "label": "Security Interest (Enforcement) Rules, 2002: Rules 8 and 9"
+      },
+      {
+        "label": "Celir LLP v. Bafna Motors (Mumbai) Pvt. Ltd., 2023 INSC 838 (Supreme Court, 21 September 2023)",
+        "url": "https://api.sci.gov.in/supremecourt/2023/34154/34154_2023_1_1501_47088_Judgement_21-Sep-2023.pdf"
+      },
+      {
+        "label": "M. Rajendran v. KPK Oils and Proteins India Pvt. Ltd., 2025 INSC 1144 (Supreme Court, 22 September 2025)",
+        "url": "https://api.sci.gov.in/supremecourt/2023/20228/20228_2023_8_1501_64472_Judgement_22-Sep-2025.pdf"
+      },
+      {
+        "label": "M.R. Vasumathi v. Authorised Officer, 2026 INSC 633 (Supreme Court, 9 June 2026)",
+        "url": "https://www.livelaw.in/pdf_upload/2026/06/10/mr-vasumathi-v-the-authorized-officer-679026.pdf"
+      },
+      {
+        "label": "United Bank of India v. Satyawati Tondon, (2010) 8 SCC 110"
+      }
+    ]
+  },
+  {
     "slug": "builder-kabja-deri-rera-refund-dhara-18",
     "lang": "hi",
     "alternate": "builder-delay-flat-possession-refund-rera-section-18",
