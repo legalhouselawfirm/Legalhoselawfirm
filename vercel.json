@@ -4,6 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "git": { "deploymentEnabled": { "upload-*": false, "upload-dec24": false } },
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true }
   ],
