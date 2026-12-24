@@ -1,5 +1,359 @@
 [
   {
+    "slug": "mrityu-ke-baad-bank-paisa-uttaradhikar-praman-patra",
+    "lang": "hi",
+    "alternate": "claim-deceased-bank-account-fd-succession-certificate",
+    "help": {
+      "title": "परिवार में मृत्यु के बाद बैंक पैसा नहीं दे रहा?",
+      "text": "नॉमिनी को भुगतान हो जाने से पहले बैंक को लिखित आपत्ति देना सबसे काम का कदम है। मृत्यु प्रमाण पत्र और खातों का विवरण लेकर जल्द अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "शक्ति येज़दानी बनाम जयानंद जयंत सालगांवकर, 2023 INSC 1076 (सुप्रीम कोर्ट, 14 दिसंबर 2023)",
+        "url": "https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "sapna-patwa",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "title": "पिता या पति की मौत के बाद बैंक पैसा नहीं दे रहा? खाता, FD और शेयर का पैसा वारिसों को कैसे मिलेगा?",
+    "seoTitle": "मौत के बाद बैंक पैसा नहीं दे रहा? वारिस कैसे पाएँ",
+    "short": "मृत्यु के बाद बैंक का पैसा",
+    "coverHi": "वारिस और बैंक",
+    "coverEn": "Heirs & Bank",
+    "description": "परिवार में मृत्यु के बाद खाता, FD और शेयर का पैसा कैसे मिलता है? नॉमिनी का असली अधिकार, उत्तराधिकार प्रमाण पत्र (धारा 372) और सुप्रीम कोर्ट के फैसले।",
+    "keywords": [
+      "मृत्यु के बाद बैंक से पैसा कैसे निकालें",
+      "उत्तराधिकार प्रमाण पत्र",
+      "नॉमिनी का अधिकार",
+      "FD का पैसा वारिस",
+      "धारा 372 उत्तराधिकार अधिनियम",
+      "शेयर ट्रांसमिशन नॉमिनी"
+    ],
+    "about": [
+      "मृतक के बैंक खाते और FD का दावा",
+      "भारतीय उत्तराधिकार अधिनियम, 1925",
+      "उत्तराधिकार प्रमाण पत्र"
+    ],
+    "faqs": [
+      {
+        "q": "खाताधारक की मौत के बाद बैंक से पैसा कैसे निकालें?",
+        "a": "सबसे पहले बैंक की शाखा को मृत्यु की लिखित सूचना और मृत्यु प्रमाण पत्र दें, ताकि खाता फ्रीज़ हो जाए और कोई गलत निकासी न हो। अगर नॉमिनी दर्ज है, तो नॉमिनी दावा फॉर्म, अपनी पहचान और पासबुक या FD रसीद देकर पैसा ले सकता है। नॉमिनी न हो, तो बैंक वारिसों से उत्तराधिकार प्रमाण पत्र या, छोटी रकम पर, शपथ पत्र और क्षतिपूर्ति बंधपत्र माँगता है। संयुक्त खाते में 'either or survivor' जैसे निर्देश हों तो पैसा जीवित खाताधारक को जाता है। दावा हमेशा लिखित में दें, उसकी पावती लें और बैंक से उसकी सीमा व ज़रूरी कागज़ों की सूची लिखित में माँगें, ताकि बाद में देरी पर शिकायत का आधार रहे।"
+      },
+      {
+        "q": "क्या नॉमिनी पूरा पैसा अपने पास रख सकता है?",
+        "a": "नहीं, नॉमिनी केवल पैसा प्राप्त करने का अधिकारी है, मालिक नहीं। सुप्रीम कोर्ट ने राम चंदर तलवार (2010) में बैंक खातों के बारे में और शक्ति येज़दानी (2023) में शेयरों के बारे में कहा कि नॉमिनी पैसा कानूनी वारिसों के लिए रखता है। अगर मृतक ने वसीयत की है तो पैसा वसीयत के हिसाब से बँटेगा, और वसीयत नहीं है तो व्यक्तिगत उत्तराधिकार कानून, जैसे हिंदू उत्तराधिकार अधिनियम, के हिसाब से। बाकी वारिस नॉमिनी से अपने हिस्से की माँग लिखित नोटिस से कर सकते हैं और न मिलने पर दीवानी अदालत में वसूली का मुकदमा कर सकते हैं। इसलिए नॉमिनी को भी रकम बिना सहमति खर्च करने से बचना चाहिए।"
+      },
+      {
+        "q": "उत्तराधिकार प्रमाण पत्र बनने में कितना समय लगता है?",
+        "a": "बिना विवाद वाले मामलों में आम तौर पर कुछ महीने लगते हैं, पर समय अदालत के काम और नोटिस की प्रक्रिया पर निर्भर करता है। याचिका दाखिल होने के बाद धारा 373 के तहत सार्वजनिक नोटिस जारी होता है और आपत्ति के लिए समय दिया जाता है। अगर कोई वारिस या दूसरा व्यक्ति आपत्ति करता है, तो सबूत और बहस के कारण मामला लंबा खिंचता है। समय बचाने के लिए याचिका में सभी वारिसों के नाम-पते, हर खाते या FD का नंबर और रकम, और मृत्यु प्रमाण पत्र पहली बार में ही सही दें। बाकी वारिसों के अनापत्ति शपथ पत्र साथ हों तो सुनवाई जल्दी पूरी होती है।"
+      },
+      {
+        "q": "उत्तराधिकार प्रमाण पत्र और कानूनी वारिस प्रमाण पत्र में क्या फर्क है?",
+        "a": "दोनों अलग कागज़ हैं। उत्तराधिकार प्रमाण पत्र जिला न्यायालय भारतीय उत्तराधिकार अधिनियम की धारा 372 के तहत देता है और यह किसी व्यक्ति को मृतक के कर्ज़ और प्रतिभूतियाँ, जैसे बैंक जमा, FD और शेयर, वसूलने का अधिकार देता है। कानूनी वारिस प्रमाण पत्र आम तौर पर राजस्व या स्थानीय प्रशासन से मिलता है और यह बताता है कि मृतक के वारिस कौन हैं; इसका इस्तेमाल पेंशन, नौकरी पर अनुकंपा नियुक्ति, बिजली-पानी कनेक्शन या छोटी रकम के दावों में होता है। बड़ी रकम या विवाद वाले मामलों में बैंक और कंपनियाँ अक्सर अदालत का उत्तराधिकार प्रमाण पत्र ही मानती हैं।"
+      },
+      {
+        "q": "वसीयत हो तो क्या फिर भी उत्तराधिकार प्रमाण पत्र चाहिए?",
+        "a": "वसीयत होने पर सामान्य रास्ता प्रोबेट (यदि वसीयत में निष्पादक नामित है) या लेटर्स ऑफ एडमिनिस्ट्रेशन लेना है, जो उसी कानून के तहत जिला न्यायालय से मिलता है। मुंबई, कोलकाता और चेन्नई की सीमा में बनी कुछ वसीयतों के लिए प्रोबेट कानूनन ज़रूरी है; बाकी जगह यह अनिवार्य नहीं, पर बैंक बड़ी रकम पर अक्सर इसे माँगते हैं। अगर वसीयत को लेकर कोई विवाद नहीं है और बैंक उसके आधार पर भुगतान करने को तैयार है, तो अलग प्रमाण पत्र की ज़रूरत नहीं पड़ती। वसीयत की मूल प्रति सुरक्षित रखें और गवाहों का विवरण तैयार रखें।"
+      },
+      {
+        "q": "बेटी या विवाहित बेटी को भी हिस्सा मिलेगा?",
+        "a": "हाँ। हिंदू पिता बिना वसीयत गुज़रे तो हिंदू उत्तराधिकार अधिनियम की धारा 8 और अनुसूची के अनुसार विधवा, बेटे, बेटियाँ और माँ बराबर के प्रथम श्रेणी वारिस हैं, चाहे बेटी विवाहित हो या नहीं। बैंक खाते में नॉमिनी केवल बेटा हो, तब भी बेटी का हिस्सा खत्म नहीं होता, क्योंकि नॉमिनी केवल ट्रस्टी है। बेटी उत्तराधिकार प्रमाण पत्र की कार्यवाही में अपना नाम वारिस के रूप में दर्ज करा सकती है या नॉमिनी से अपने हिस्से की माँग कर सकती है। मुस्लिम, ईसाई और पारसी परिवारों में हिस्से उनके अपने उत्तराधिकार नियमों से तय होते हैं, इसलिए धर्म के अनुसार हिसाब अलग हो सकता है।"
+      },
+      {
+        "q": "बैंक दावा निपटाने में देरी करे तो शिकायत कहाँ करें?",
+        "a": "पहले बैंक की शाखा और फिर उसके शिकायत अधिकारी को लिखित शिकायत दें और पावती लें। 30 दिन में जवाब न मिले या जवाब संतोषजनक न हो, तो रिज़र्व बैंक की एकीकृत लोकपाल योजना, 2021 के तहत cms.rbi.org.in पर ऑनलाइन शिकायत की जा सकती है, जो निःशुल्क है। लोकपाल कागज़ों के आधार पर बैंक को समय पर भुगतान का निर्देश दे सकता है। ध्यान रहे, लोकपाल वारिसों के आपसी विवाद का फैसला नहीं करता; वह केवल बैंक की सेवा में कमी देखता है। वारिसों में झगड़ा हो तो रास्ता अदालत ही है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "भारतीय उत्तराधिकार अधिनियम, 1925: धारा 214, 370 से 390",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2385"
+      },
+      {
+        "label": "बैंकिंग रेगुलेशन एक्ट, 1949: धारा 45ZA"
+      },
+      {
+        "label": "राम चंदर तलवार बनाम देवेंदर कुमार तलवार, (2010) 10 SCC 671 (PDF)",
+        "url": "https://api.sci.gov.in/jonew/bosir/orderpdf/1171318.pdf"
+      },
+      {
+        "label": "शक्ति येज़दानी बनाम जयानंद जयंत सालगांवकर, 2023 INSC 1076 (PDF)",
+        "url": "https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf"
+      },
+      {
+        "label": "वित्त मंत्रालय: बैंकिंग कानून (संशोधन) अधिनियम, 2025, नॉमिनेशन प्रावधान",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2181734"
+      }
+    ],
+    "titleEn": "Father or husband passed away and the bank won't release the money? How do heirs claim the account, FDs and shares?",
+    "summaryEn": "What a bank nominee really gets, when heirs need a succession certificate under Section 372, how to apply, and what to do about shares, lockers and disputes between heirs.",
+    "coverRef": "उत्तराधिकार अधिनियम · धारा 372"
+  },
+  {
+    "slug": "claim-deceased-bank-account-fd-succession-certificate",
+    "lang": "en",
+    "alternate": "mrityu-ke-baad-bank-paisa-uttaradhikar-praman-patra",
+    "help": {
+      "title": "Bank holding back a late family member's money?",
+      "text": "A written objection to the bank before it pays the nominee is the most useful step. Speak with an advocate soon, with the death certificate and account details."
+    },
+    "judgments": [
+      {
+        "label": "Shakti Yezdani v. Jayanand Jayant Salgaonkar, 2023 INSC 1076 (Supreme Court, 14 December 2023)",
+        "url": "https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf"
+      }
+    ],
+    "category": "property-land",
+    "author": "sapna-patwa",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "title": "Father or husband passed away and the bank won't release the money? How do heirs claim the account, FDs and shares?",
+    "seoTitle": "Bank won't release a late parent's money?",
+    "short": "Claiming a deceased's bank money",
+    "coverHi": "Heirs & Bank",
+    "description": "How heirs claim a deceased person's bank balance, FDs and shares: what a nominee really gets, and how a succession certificate under Section 372 works.",
+    "keywords": [
+      "how to claim deceased bank account",
+      "succession certificate India",
+      "nominee rights bank account",
+      "FD claim legal heirs",
+      "section 372 indian succession act",
+      "Shakti Yezdani judgment"
+    ],
+    "about": [
+      "Claiming a deceased person's bank deposits",
+      "Indian Succession Act, 1925",
+      "Succession certificate"
+    ],
+    "faqs": [
+      {
+        "q": "How do I withdraw money from a deceased person's bank account?",
+        "a": "Start by informing the branch in writing and giving the death certificate, so the account is frozen and nothing is withdrawn wrongly. If a nominee is registered, the nominee files the bank's claim form with their ID and the passbook or FD receipt and receives the money. If there is no nominee, the bank asks the heirs for a succession certificate or, for smaller sums, affidavits and an indemnity bond. In a joint account with an \"either or survivor\" mandate, the money goes to the surviving holder. Always make the claim in writing, keep the acknowledgement, and ask the bank to state its limit and document list in writing, so you have a basis for a complaint if it delays."
+      },
+      {
+        "q": "Can the nominee keep all the money?",
+        "a": "No. A nominee is entitled to receive the money, not to own it. The Supreme Court said so for bank accounts in Ram Chander Talwar (2010) and for shares in Shakti Yezdani (2023): the nominee holds the money for the legal heirs. If the deceased left a will, it is divided as the will says; if not, under the personal succession law, such as the Hindu Succession Act. The other heirs can demand their share from the nominee by written notice and, if refused, file a civil suit for recovery. A nominee should therefore avoid spending the money without the other heirs' agreement."
+      },
+      {
+        "q": "How long does a succession certificate take?",
+        "a": "Uncontested petitions usually take a few months, though the time depends on the court's workload and the notice process. After filing, the court issues a public notice under Section 373 and allows time for objections. If an heir or anyone else objects, evidence and arguments make the case longer. To save time, give the names and addresses of all heirs, each account or FD number with the amount, and the death certificate correctly in the first filing. No-objection affidavits from the other heirs filed with the petition usually help the hearing finish faster."
+      },
+      {
+        "q": "What is the difference between a succession certificate and a legal heir certificate?",
+        "a": "They are different papers. A succession certificate is granted by the District Judge under Section 372 of the Indian Succession Act and authorises a person to collect the deceased's debts and securities, such as bank deposits, FDs and shares. A legal heir certificate is usually issued by the revenue or local administration and only states who the heirs are; it is used for pensions, compassionate appointment, utility connections and small claims. For large amounts or disputed cases, banks and companies usually insist on the court's succession certificate."
+      },
+      {
+        "q": "If there is a will, do I still need a succession certificate?",
+        "a": "With a will, the usual route is probate (where the will names an executor) or letters of administration, granted by the District Judge under the same Act. Probate is compulsory for certain wills made within Mumbai, Kolkata and Chennai; elsewhere it is not mandatory, but banks often ask for it for large sums. If the will is not disputed and the bank agrees to pay on it, no separate certificate is needed. Keep the original will safe and keep the witnesses' details ready, since the court may want them examined."
+      },
+      {
+        "q": "Will a daughter, even a married daughter, get a share?",
+        "a": "Yes. When a Hindu father dies without a will, Section 8 of the Hindu Succession Act and its Schedule make the widow, sons, daughters and mother equal Class I heirs, whether the daughter is married or not. Even if only the son is the bank nominee, the daughter's share survives, because the nominee is only a trustee. She can be named as an heir in the succession certificate case or demand her share from the nominee. In Muslim, Christian and Parsi families, shares follow their own succession rules, so the calculation can differ by religion."
+      },
+      {
+        "q": "Where can I complain if the bank delays the claim?",
+        "a": "First complain in writing to the branch and then to the bank's grievance officer, and keep the acknowledgement. If there is no reply within 30 days, or the reply is unsatisfactory, you can file a free online complaint at cms.rbi.org.in under the Reserve Bank – Integrated Ombudsman Scheme, 2021. The Ombudsman can direct the bank to pay on time if the papers are complete. Note that the Ombudsman does not decide disputes between heirs; it only looks at deficiency in the bank's service. If the heirs are in a dispute, the route is the court."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Indian Succession Act, 1925: Sections 214, 370 to 390",
+        "url": "https://www.indiacode.nic.in/handle/123456789/2385"
+      },
+      {
+        "label": "Banking Regulation Act, 1949: Section 45ZA"
+      },
+      {
+        "label": "Ram Chander Talwar v. Devender Kumar Talwar, (2010) 10 SCC 671 (PDF)",
+        "url": "https://api.sci.gov.in/jonew/bosir/orderpdf/1171318.pdf"
+      },
+      {
+        "label": "Shakti Yezdani v. Jayanand Jayant Salgaonkar, 2023 INSC 1076 (PDF)",
+        "url": "https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf"
+      },
+      {
+        "label": "Ministry of Finance: Banking Laws (Amendment) Act, 2025, nomination provisions",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2181734"
+      }
+    ],
+    "coverRef": "Indian Succession Act · Section 372"
+  },
+  {
+    "slug": "loan-recovery-agent-dhamki-rbi-niyam-shikayat",
+    "lang": "hi",
+    "alternate": "loan-recovery-agent-harassment-rbi-rules-complaint",
+    "help": {
+      "title": "रिकवरी एजेंट धमका रहे हैं?",
+      "text": "बैंक को शिकायत देने के 30 दिन बाद आप RBI लोकपाल जा सकते हैं, और बैंक के जवाब के एक साल के अंदर। सबूत और नोटिस लेकर जल्द अधिवक्ता से बात करें।"
+    },
+    "judgments": [
+      {
+        "label": "ICICI बैंक बनाम शांति देवी शर्मा, (2008) 7 SCC 532 (सुप्रीम कोर्ट, 15 मई 2008)",
+        "url": "https://main.sci.gov.in/jonew/judis/31571.pdf"
+      }
+    ],
+    "category": "banking",
+    "author": "naman-chaurasia",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "title": "लोन की EMI चूकी और रिकवरी एजेंट धमका रहे हैं या घरवालों को फोन कर रहे हैं? क्या करें?",
+    "seoTitle": "रिकवरी एजेंट धमका रहे हैं? RBI नियम और शिकायत",
+    "short": "रिकवरी एजेंट की धमकी",
+    "coverHi": "रिकवरी एजेंट",
+    "coverEn": "Recovery Agents",
+    "description": "EMI चूकने पर एजेंट गाली, धमकी, रात में कॉल या रिश्तेदारों को फोन कर रहे हैं? RBI के 2022 नियम, बैंक और RBI लोकपाल में शिकायत, और FIR का रास्ता।",
+    "keywords": [
+      "रिकवरी एजेंट धमकी शिकायत",
+      "लोन रिकवरी RBI नियम",
+      "EMI नहीं भरी तो क्या होगा",
+      "रिकवरी एजेंट रिश्तेदारों को फोन",
+      "RBI लोकपाल शिकायत",
+      "लोन ऐप ब्लैकमेल"
+    ],
+    "about": [
+      "लोन वसूली में उत्पीड़न",
+      "RBI रिकवरी एजेंट निर्देश, 2022",
+      "भारतीय न्याय संहिता, 2023"
+    ],
+    "faqs": [
+      {
+        "q": "क्या रिकवरी एजेंट रात में या सुबह जल्दी कॉल कर सकते हैं?",
+        "a": "नहीं। RBI के 12 अगस्त 2022 के निर्देश के अनुसार बैंक, NBFC और उनके रिकवरी एजेंट बकाया वसूली के लिए सुबह 8 बजे से पहले और शाम 7 बजे के बाद कॉल नहीं कर सकते। इसी निर्देश में बार-बार लगातार कॉल करना, गुमनाम या धमकी भरे कॉल करना भी मना है। अगर ऐसा हो रहा है, तो हर कॉल का समय, नंबर और बातचीत का सार लिखें, कॉल लॉग का स्क्रीनशॉट लें और बैंक के शिकायत अधिकारी को लिखित शिकायत भेजें। 30 दिन में हल न हो, तो यह शिकायत RBI एकीकृत लोकपाल के पास cms.rbi.org.in पर की जा सकती है। समय-सीमा का उल्लंघन बैंक की सेवा में कमी माना जाता है।"
+      },
+      {
+        "q": "क्या एजेंट मेरे रिश्तेदारों, दोस्तों या ऑफिस में फोन कर सकते हैं?",
+        "a": "सामान्य तौर पर नहीं। RBI के निर्देश कहते हैं कि वसूली में कर्ज़दार के परिवार, रेफरी और दोस्तों की निजता में दखल नहीं दिया जाएगा और कर्ज़दार को सार्वजनिक रूप से बेइज़्ज़त नहीं किया जाएगा। रिश्तेदारों या सहकर्मियों को फोन करके आपके कर्ज़ की बात बताना, या सोशल मीडिया पर आपके बारे में पोस्ट करना, इसी दायरे में आता है। गारंटर की स्थिति अलग है, क्योंकि उसने खुद भुगतान की ज़िम्मेदारी ली है, पर उससे भी शालीनता से बात करनी होती है। जिन लोगों को फोन गए, उनसे लिखित बयान लें और बैंक व RBI लोकपाल को शिकायत में लगाएँ। बदनामी की धमकी हो तो पुलिस में शिकायत भी हो सकती है।"
+      },
+      {
+        "q": "रिकवरी एजेंट धमकी दे तो क्या FIR हो सकती है?",
+        "a": "हाँ। जान, माल या इज़्ज़त को नुकसान पहुँचाने की धमकी भारतीय न्याय संहिता (BNS) की धारा 351 के तहत आपराधिक धमकी है। डरा-धमकाकर पैसा, गाड़ी या सामान लेना धारा 308 के तहत उद्दापन (extortion) हो सकता है, और रास्ता रोकना धारा 126 के तहत सदोष अवरोध। महिला के साथ अपमानजनक शब्द या इशारे पर धारा 79 लागू हो सकती है। FIR के लिए लिखित शिकायत, रिकॉर्डिंग, स्क्रीनशॉट और गवाहों के नाम साथ ले जाएँ। थाना FIR न लिखे, तो पुलिस अधीक्षक को लिखित शिकायत और फिर मजिस्ट्रेट के सामने आवेदन का रास्ता है। साथ में बैंक को भी सूचना दें, क्योंकि बैंक अपने एजेंट के व्यवहार के लिए ज़िम्मेदार है।"
+      },
+      {
+        "q": "क्या एजेंट मेरी गाड़ी या सामान ज़बरदस्ती उठा सकते हैं?",
+        "a": "नहीं। सुप्रीम कोर्ट ने ICICI बैंक बनाम शांति देवी शर्मा (2008) 7 SCC 532 में साफ कहा कि कर्ज़ की वसूली या वाहन की ज़ब्ती केवल कानूनी तरीके से हो सकती है; बैंक बाहुबल का इस्तेमाल नहीं कर सकते। वाहन लोन में भी बैंक को लोन समझौते की शर्तों और कानून के अनुसार नोटिस देकर ही गाड़ी वापस लेनी होती है, रास्ते में धमकाकर छीनना नहीं। घर या दुकान के लिए SARFAESI कानून की धारा 13(2) का नोटिस और आगे की प्रक्रिया ज़रूरी है। अगर ज़बरदस्ती हुई है, तो तुरंत 112 पर कॉल करें, घटना का वीडियो या गवाह रखें और FIR दर्ज कराएँ।"
+      },
+      {
+        "q": "बैंक में शिकायत के बाद RBI लोकपाल में शिकायत कैसे और कब करें?",
+        "a": "पहले बैंक या NBFC को लिखित शिकायत देना ज़रूरी है। अगर 30 दिन में जवाब नहीं आता, या जवाब से आप संतुष्ट नहीं हैं, तो रिज़र्व बैंक – एकीकृत लोकपाल योजना, 2021 के तहत cms.rbi.org.in पर ऑनलाइन शिकायत करें। यह सेवा निःशुल्क है और इसके लिए वकील ज़रूरी नहीं। शिकायत बैंक के जवाब के एक साल के अंदर, या जवाब न आने पर शिकायत की तारीख से एक साल और 30 दिन के अंदर करनी होती है। अगर वही मामला किसी अदालत में चल रहा है, तो लोकपाल उसे नहीं सुनता। शिकायत में लोन खाता संख्या, बैंक को दी गई शिकायत की प्रति और सारे सबूत लगाएँ।"
+      },
+      {
+        "q": "क्या उत्पीड़न की शिकायत करने से मेरा लोन माफ हो जाएगा?",
+        "a": "नहीं। शिकायत से एजेंट के गलत व्यवहार पर कार्रवाई होती है, बकाया कर्ज़ खत्म नहीं होता। इसलिए शिकायत के साथ-साथ बैंक से लिखित में अपनी स्थिति बताएँ और पुनर्गठन, अवधि बढ़ाकर EMI कम करने या एकमुश्त समझौते (OTS) का प्रस्ताव माँगें। हर प्रस्ताव और जवाब ईमेल या पत्र से रखें। समझौता होने पर समझौता पत्र और पूरी अदायगी के बाद \"No Dues\" प्रमाण पत्र लें, और देखें कि क्रेडिट रिपोर्ट में खाता सही दिखे। अगर बैंक ने चेक बाउंस या SARFAESI जैसी कानूनी कार्रवाई शुरू की है, तो उसकी समय-सीमा अलग चलती है और उसका जवाब समय पर देना होता है।"
+      },
+      {
+        "q": "किसी लोन ऐप के लोग फोटो वायरल करने की धमकी दे रहे हैं, क्या करें?",
+        "a": "यह सामान्य वसूली नहीं, बल्कि साइबर अपराध है। पहले जाँचें कि ऐप किसी RBI-पंजीकृत बैंक या NBFC से जुड़ा है या नहीं; RBI की वेबसाइट पर पंजीकृत NBFC की सूची उपलब्ध है। धमकी भरे मैसेज, कॉल और मॉर्फ की गई तस्वीरों के स्क्रीनशॉट रखें, पर धमकी में आकर बार-बार पैसे न भेजें। तुरंत राष्ट्रीय साइबर हेल्पलाइन 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत दर्ज करें, और स्थानीय थाने या साइबर सेल में FIR कराएँ। फोन से ऐप हटाने से पहले उसकी अनुमतियाँ और जानकारी का स्क्रीनशॉट ले लें। अपने संपर्कों को पहले से बता देना भी ब्लैकमेल का असर कम करता है।"
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBI: Outsourcing of Financial Services – Responsibilities of regulated entities employing Recovery Agents (12 अगस्त 2022)",
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12378"
+      },
+      {
+        "label": "ICICI बैंक बनाम शांति देवी शर्मा, (2008) 7 SCC 532 (PDF)",
+        "url": "https://main.sci.gov.in/jonew/judis/31571.pdf"
+      },
+      {
+        "label": "RBI शिकायत प्रबंधन प्रणाली (एकीकृत लोकपाल योजना, 2021)",
+        "url": "https://cms.rbi.org.in"
+      },
+      {
+        "label": "भारतीय न्याय संहिता, 2023: धारा 79, 126, 308, 351"
+      }
+    ],
+    "titleEn": "Missed a loan EMI and recovery agents are threatening you or calling your family? What can you do?",
+    "summaryEn": "What the RBI's 2022 rules forbid recovery agents to do, how to collect evidence, and how to complain to the bank, the RBI Ombudsman and the police, plus what to do about the loan itself.",
+    "coverRef": "RBI वसूली नियम · BNS धारा 351"
+  },
+  {
+    "slug": "loan-recovery-agent-harassment-rbi-rules-complaint",
+    "lang": "en",
+    "alternate": "loan-recovery-agent-dhamki-rbi-niyam-shikayat",
+    "help": {
+      "title": "Recovery agents threatening you?",
+      "text": "You can approach the RBI Ombudsman 30 days after complaining to the bank, and within one year of the bank's reply. Speak with an advocate soon, with your evidence and notices."
+    },
+    "judgments": [
+      {
+        "label": "ICICI Bank v. Shanti Devi Sharma, (2008) 7 SCC 532 (Supreme Court, 15 May 2008)",
+        "url": "https://main.sci.gov.in/jonew/judis/31571.pdf"
+      }
+    ],
+    "category": "banking",
+    "author": "naman-chaurasia",
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "title": "Missed a loan EMI and recovery agents are threatening you or calling your family? What can you do?",
+    "seoTitle": "Recovery agents threatening you? RBI rules",
+    "short": "Recovery agent harassment",
+    "coverHi": "Recovery Agents",
+    "description": "Missed an EMI and agents abuse you, call late or phone relatives? The RBI's 2022 rules, complaints to the bank and RBI Ombudsman, and when to file an FIR.",
+    "keywords": [
+      "recovery agent harassment complaint",
+      "RBI rules recovery agents",
+      "loan recovery calling relatives",
+      "RBI ombudsman complaint",
+      "recovery agent threat FIR",
+      "loan app blackmail"
+    ],
+    "about": [
+      "Harassment in loan recovery",
+      "RBI recovery agent directions, 2022",
+      "Bharatiya Nyaya Sanhita, 2023"
+    ],
+    "faqs": [
+      {
+        "q": "Can recovery agents call late at night or early in the morning?",
+        "a": "No. Under the RBI's direction of 12 August 2022, banks, NBFCs and their recovery agents cannot make recovery calls before 8 AM or after 7 PM. The same direction bars persistent calling and anonymous or threatening calls. If this is happening, note the time, number and gist of each call, screenshot your call log, and send a written complaint to the bank's grievance officer. If it isn't resolved in 30 days, you can take it to the RBI Integrated Ombudsman at cms.rbi.org.in. Breaking the permitted hours counts as deficiency in the bank's service, and the bank answers for its agents."
+      },
+      {
+        "q": "Can agents call my relatives, friends or office?",
+        "a": "Generally, no. The RBI's direction says recovery must not intrude on the privacy of the borrower's family, referees and friends, and must not publicly humiliate the borrower. Calling relatives or colleagues to tell them about your loan, or posting about you on social media, falls within that bar. A guarantor stands differently, because they agreed to pay, but even they must be spoken to politely. Get written statements from the people who were called and attach them to your complaints to the bank and the RBI Ombudsman. If there are threats to defame you, a police complaint is also possible."
+      },
+      {
+        "q": "Can I file an FIR if a recovery agent threatens me?",
+        "a": "Yes. A threat to harm your person, property or reputation is criminal intimidation under Section 351 of the Bharatiya Nyaya Sanhita (BNS). Taking money, a vehicle or goods by putting you in fear can be extortion under Section 308, and blocking your way is wrongful restraint under Section 126. Insulting words or gestures towards a woman can attract Section 79. Take a written complaint, recordings, screenshots and witness names to the police station. If the station refuses, the routes are a written complaint to the Superintendent of Police and then an application before the Magistrate. Inform the bank too, since it is responsible for its agent's conduct."
+      },
+      {
+        "q": "Can agents forcibly take my vehicle or goods?",
+        "a": "No. In ICICI Bank v. Shanti Devi Sharma, (2008) 7 SCC 532, the Supreme Court made clear that the recovery of loans or seizure of vehicles can only be done through legal means; banks cannot use muscle power. For a vehicle loan, the bank must repossess according to the loan agreement and the law, with notice, not by threatening you on the road. For a home or shop, a SARFAESI notice under Section 13(2) and the later steps are required. If force is used, call 112 at once, keep a video or witnesses, and get an FIR registered."
+      },
+      {
+        "q": "How and when do I go to the RBI Ombudsman after complaining to the bank?",
+        "a": "You must first complain in writing to the bank or NBFC. If there is no reply within 30 days, or you are not satisfied with it, file an online complaint at cms.rbi.org.in under the Reserve Bank – Integrated Ombudsman Scheme, 2021. It is free and needs no lawyer. The complaint must be filed within one year of the bank's reply, or, if the bank did not reply, within one year and 30 days of your complaint. The Ombudsman does not take up a matter already pending in court. Attach the loan account number, a copy of your complaint to the bank, and all your evidence."
+      },
+      {
+        "q": "Will a harassment complaint get my loan waived?",
+        "a": "No. A complaint leads to action on the agent's misconduct; it does not wipe out the debt. So, alongside the complaint, write to the bank explaining your situation and ask for restructuring, a longer tenure with a lower EMI, or a one-time settlement (OTS). Keep every proposal and reply by email or letter. On settlement, take the settlement letter, and after full payment a \"No Dues\" certificate, and check that your credit report shows the account correctly. If the bank has started legal action, such as a cheque bounce case or SARFAESI, those have their own deadlines and need a timely reply."
+      },
+      {
+        "q": "A loan app's people are threatening to share my photos. What should I do?",
+        "a": "This is not ordinary recovery; it is a cyber crime. First check whether the app is linked to an RBI-registered bank or NBFC; the RBI's website lists registered NBFCs. Keep screenshots of threatening messages, calls and morphed images, but do not keep paying under threat. Call the national cyber helpline 1930 or report at cybercrime.gov.in at once, and file an FIR at your local station or cyber cell. Before uninstalling the app, screenshot its permissions and details. Telling your contacts in advance also blunts the blackmail."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBI: Outsourcing of Financial Services – Responsibilities of regulated entities employing Recovery Agents (12 August 2022)",
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12378"
+      },
+      {
+        "label": "ICICI Bank v. Shanti Devi Sharma, (2008) 7 SCC 532 (PDF)",
+        "url": "https://main.sci.gov.in/jonew/judis/31571.pdf"
+      },
+      {
+        "label": "RBI Complaint Management System (Integrated Ombudsman Scheme, 2021)",
+        "url": "https://cms.rbi.org.in"
+      },
+      {
+        "label": "Bharatiya Nyaya Sanhita, 2023: Sections 79, 126, 308, 351"
+      }
+    ],
+    "coverRef": "RBI Recovery Rules · BNS Section 351"
+  },
+  {
     "slug": "gift-deed-radd-varishth-nagrik-dhara-23",
     "lang": "hi",
     "alternate": "cancel-gift-deed-senior-citizens-act-section-23",

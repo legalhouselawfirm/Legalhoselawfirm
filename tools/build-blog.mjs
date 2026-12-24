@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '7';
+const CSS_VERSION = '8';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
@@ -458,7 +458,7 @@ function buildIndex(lang) {
       ],
     }),
   ].join('\n');
-  return `${head({ lang, title: u.title, description: u.description, canonical, type: 'website', extra })}
+  return `${head({ lang, title: u.title, description: u.description, canonical, type: 'website', themeColor: '#0C1A2E', extra })}
 <body class="is-index">
 ${header(lang, hrefs)}
 <main id="main">

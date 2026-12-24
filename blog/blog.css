@@ -377,20 +377,9 @@ a { color: var(--gold-ink); }
 .eyebrow { color: var(--gold); letter-spacing: 3.5px; font-size: 12.5px; }
 .divider { background: var(--rule-2); width: 64px; height: 1px; }
 
-/* Index */
-.index-hero { background: var(--paper); color: var(--ink); padding: 56px 0 44px; border-bottom: 1px solid var(--rule); }
-.index-hero::before { background-image: none; }
-.index-hero .eyebrow { color: var(--gold); }
-.index-hero h1 { color: var(--ink); font-size: clamp(52px, 7vw, 84px); font-weight: 600; letter-spacing: 0; }
-.index-hero .crumbs a { color: var(--muted); }
-.index-hero .crumbs [aria-current] { color: var(--ink); }
-.lede { color: var(--muted); font-size: 18px; }
-.search { box-shadow: none; border: 1px solid var(--rule-2); }
-.search:focus-within { box-shadow: 0 0 0 3px rgba(154,122,44,.22); border-color: var(--gold); }
-.lang-switch.big { background: #fff; border-color: var(--rule-2); }
-.lang-switch.big a, .lang-switch.big a:hover { color: var(--ink); }
-.lang-switch.big svg { color: var(--gold); }
-.lang-switch.big a[aria-current] { background: var(--ink); color: #fff; }
+/* Index: the hero (title, language switch, search) keeps the original navy look */
+.index-hero .eyebrow { font-size: 13px; letter-spacing: 3px; }
+.index-hero .divider { width: 120px; height: 2px; background: linear-gradient(90deg, transparent, #B49630, #FECE00, #B49630, transparent); }
 .index-body { background: var(--paper); padding: 36px 0 72px; }
 .chip { background: transparent; border-color: var(--rule-2); color: var(--ink-soft); }
 .chip:hover { border-color: var(--ink-soft); }
@@ -500,5 +489,4 @@ html[lang="hi"] .prose th { letter-spacing: 0; text-transform: none; font-size: 
   .post-hero h1:lang(en), html[lang="en"] .post-hero h1 { font-size: 34px; }
   html[lang="en"] .prose h2 { font-size: 28px; }
   .hero-cover { border-radius: 6px; margin: 0 -4px; }
-  .index-hero { padding: 40px 0 32px; }
 }
