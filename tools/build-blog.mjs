@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '8';
+const CSS_VERSION = '9';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
@@ -276,7 +276,17 @@ function helpBox(p, lang, cls = 'help-box') {
   if (!p.help) return '';
   const a = A[lang];
   const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${a.waText} ${p.title}`)}`;
-  return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p><p>${esc(p.help.text)}</p><div class="hb-btns"><a class="btn-gold" href="tel:+${WHATSAPP}">${ICON.phone} ${a.call} ${BOOKING_SHOW}</a><a class="btn-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp} ${a.wa}</a></div></aside>`;
+  const btns = `<div class="hb-btns"><a class="btn-gold" href="tel:+${WHATSAPP}">${ICON.phone} ${a.call} ${BOOKING_SHOW}</a><a class="btn-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp} ${a.wa}</a></div>`;
+  // In the sidebar the buttons come straight under the title, so they stay in view (Jerry, 28 Dec 2026).
+  if (cls.includes('help-side')) return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p>${btns}<p class="hb-note">${esc(p.help.text)}</p></aside>`;
+  return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p><p>${esc(p.help.text)}</p>${btns}</aside>`;
+}
+
+// Mobile: a slim bar with Call and WhatsApp that stays at the bottom of the screen on article pages.
+function mobileBar(p, lang) {
+  const a = A[lang];
+  const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${a.waText} ${p.title}`)}`;
+  return `<nav class="mbar" aria-label="${lang === 'hi' ? 'संपर्क' : 'Contact'}"><a class="mb-call" href="tel:+${WHATSAPP}">${ICON.phone}<span>${a.call}</span></a><a class="mb-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp}<span>WhatsApp</span></a></nav>`;
 }
 
 // Author details: bar memberships, with a placeholder only in a preview build. The enrolment number is not shown (Jerry, 21 Dec 2026).
@@ -383,7 +393,7 @@ function buildPost(p) {
 
   const th = themeFor(p);
   return `${head({ lang, title: `${p.seoTitle || p.title} | Legal House`, description: p.description, canonical: url(p), type: 'article', image: hasCover(p) ? coverJpg(p) : '', imageAlt: p.title, themeColor: themesFile.themes[th].bg, extra })}
-<body class="is-post t-${th}">
+<body class="is-post has-mbar t-${th}">
 ${header(lang, hrefs)}
 <div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
@@ -421,14 +431,15 @@ ${body}
       <p class="back"><a href="${LISTING[lang]}">${ICON.back} ${u.back}</a></p>
     </article>
     <aside class="side">
+      ${p.help ? helpBox(p, lang, 'side-card help-side') : `<div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>`}
       ${toc ? `<nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       ${share}
-      ${p.help ? helpBox(p, lang, 'side-card help-side') : `<div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>`}
     </aside>
   </div>
   ${relHtml}
 </main>
 ${footer()}
+${mobileBar(p, lang)}
 ${SCRIPT}
 </body>
 </html>
