@@ -32,7 +32,7 @@ function InsightsSection() {
             >
               <div className="lh-reel-thumb" style={{ position: 'relative', aspectRatio: '4 / 5', background: '#0C1A2E', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
                 {/* reel still */}
-                <img src={r.image} alt="" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img loading="lazy" decoding="async" src={r.image} alt="" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
                 {/* dark gradient for legibility */}
                 <span aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(6,14,26,0.55) 0%, rgba(6,14,26,0.05) 32%, rgba(6,14,26,0.12) 62%, rgba(6,14,26,0.72) 100%)' }} />
                 {/* top wordmark + kind badge */}

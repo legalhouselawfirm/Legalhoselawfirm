@@ -33,6 +33,12 @@ function ChatWidget() {
     return () => { if (io) io.disconnect(); };
   }, []);
   React.useEffect(() => {
+    // The top-bar chip opens the chat straight at the call-back form.
+    const openEnquiry = () => { setOpen(true); setLeadMode(true); setShowPing(false); };
+    window.addEventListener('lh-enquiry', openEnquiry);
+    return () => window.removeEventListener('lh-enquiry', openEnquiry);
+  }, []);
+  React.useEffect(() => {
     if (bodyRef.current) bodyRef.current.scrollTop = bodyRef.current.scrollHeight;
   }, [messages, leadMode]);
 

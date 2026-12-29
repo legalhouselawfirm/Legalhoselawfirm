@@ -4,7 +4,7 @@
 // standing in for the full 24-area dataset in frontend/src/data/practiceAreas.js.
 
 const contactInfo = {
-  phones: ['+91 93431 38491', '+91 9893555578'],
+  phones: ['+91 98935 55578'],
   bookingPhone: '9893555578',
   office: '0731 4072188',
   email: 'legalhouselawfirm@gmail.com',
@@ -25,18 +25,18 @@ const contactInfo = {
 // shown in the "Law, explained." strip. `motif` picks a faint watermark icon
 // for the branded cover (designed in-page; no external thumbnail needed).
 const contentReels = [
-  { id: 1, image: 'assets/reel-1.jpg', platform: 'Instagram', kind: 'Reel', url: 'https://www.instagram.com/reel/DXR7P69kr6O/' },
-  { id: 2, image: 'assets/reel-2.jpg', platform: 'Instagram', kind: 'Reel', url: 'https://www.instagram.com/reel/DXcffUzEvOO/' },
-  { id: 3, image: 'assets/reel-3.jpg', platform: 'Instagram', kind: 'Reel', url: 'https://www.instagram.com/reel/DVJpJ-djkx9/' },
+  { id: 1, image: 'assets/reel-1.webp', platform: 'Instagram', kind: 'Reel', url: 'https://www.instagram.com/reel/DXR7P69kr6O/' },
+  { id: 2, image: 'assets/reel-2.webp', platform: 'Instagram', kind: 'Reel', url: 'https://www.instagram.com/reel/DXcffUzEvOO/' },
+  { id: 3, image: 'assets/reel-3.webp', platform: 'Instagram', kind: 'Reel', url: 'https://www.instagram.com/reel/DVJpJ-djkx9/' },
 ];
 
 // NOTE: the source site's team photos are hosted on an ephemeral asset URL that
 // could not be fetched into this project. These are neutral stock placeholders —
 // swap in the real headshots when available.
 const teamMembers = [
-  { id: 2, name: 'Anirudh Patwa', title: 'Advocate', subtitle: 'Supreme Court of India', image: 'assets/anirudh-sc-square.jpg', email: 'advanirudhpatwa@gmail.com', linkedin: 'https://www.linkedin.com/in/patwaanirudh/' },
-  { id: 1, name: 'Sapna Patwa', title: 'Founding Manager, Legal House', subtitle: 'Ex-Judge', image: 'assets/sapna-patwa.jpg', email: 'advsapnapatwa@gmail.com', linkedin: 'https://www.linkedin.com/in/sapnapatwacj/' },
-  { id: 3, name: 'Muskan Patwa', title: 'Advocate', subtitle: 'Tax Consultant', image: 'assets/muskan-patwa.jpg', linkedin: 'https://www.linkedin.com/in/patwamuskan9007/' },
+  { id: 2, name: 'Anirudh Patwa', title: 'Advocate', subtitle: 'Supreme Court of India', image: 'assets/anirudh-sc-square.webp', email: 'advanirudhpatwa@gmail.com', linkedin: 'https://www.linkedin.com/in/patwaanirudh/' },
+  { id: 1, name: 'Sapna Patwa', title: 'Founding Manager, Legal House', subtitle: 'Ex-Judge', image: 'assets/sapna-patwa.webp', email: 'advsapnapatwa@gmail.com', linkedin: 'https://www.linkedin.com/in/sapnapatwacj/' },
+  { id: 3, name: 'Muskan Patwa', title: 'Advocate', subtitle: 'Tax Consultant', image: 'assets/muskan-patwa.webp', linkedin: 'https://www.linkedin.com/in/patwamuskan9007/' },
 ];
 
 const expertiseAreas = {
@@ -252,9 +252,9 @@ Object.entries(extraServices).forEach(([slug, arr]) => {
 
 // Associate partners (shown in the dark teaser section).
 const associates = [
-  { id: 1, name: 'Chetal Soni', image: 'assets/chetal-soni.jpg' },
-  { id: 2, name: 'Aditya Trivedi', image: 'assets/aditya-trivedi.jpg' },
-  { id: 3, name: 'Naman Chaurasia', image: 'assets/naman-chaurasia-v2.jpg' },
+  { id: 1, name: 'Chetal Soni', image: 'assets/chetal-soni.webp' },
+  { id: 2, name: 'Aditya Trivedi', image: 'assets/aditya-trivedi.webp' },
+  { id: 3, name: 'Naman Chaurasia', image: 'assets/naman-chaurasia-v2.webp' },
 ];
 
 window.LHMockData = { contactInfo, teamMembers, associates, expertiseAreas, navLinks, aboutContent, practiceAreaDetails, testimonials, contentReels };

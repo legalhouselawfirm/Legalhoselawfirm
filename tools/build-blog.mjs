@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://legalhouselawfirm.com';
 const LOGO = `${SITE}/assets/legal-house-logo-full.png`;
-const CSS_VERSION = '8';
+const CSS_VERSION = '11';
 const BLOG_NAME = 'Blogs';
 
 const posts = JSON.parse(readFileSync(join(ROOT, 'content/blog/posts.json'), 'utf8'))
@@ -65,30 +65,30 @@ const A = {
 const U = {
   en: {
     blog: 'Blogs', home: 'Home', eyebrow: 'From Our Chambers', min: 'min read', read: 'Read article', updated: 'Updated',
-    lede: 'Clear, well-sourced guides on the law that shapes everyday life: land and property, criminal and corporate law. Every article cites the statute and the court rulings behind it.',
+    lede: 'Clear, well-sourced guides on the law that shapes everyday life: land and property, criminal law, and banking and recovery. Every article cites the statute and the court rulings behind it.',
     search: 'Search articles', placeholder: 'Search articles, e.g. partition, anticipatory bail', all: 'All', filter: 'Filter by area of law',
     empty: 'No articles match your search yet. Try another word, or pick a different area of law.',
     ctaEy: 'Have a question of your own?', ctaH: 'Speak with the advocates of Legal House.', contact: 'Contact us', book: 'Book Free Consultation',
     disclaimer: 'These articles are general legal information only. They are not legal advice and do not create an advocate-client relationship. Consult a qualified advocate on the facts of your matter.',
     inArticle: 'In this article', share: 'Share this article', copy: 'Copy link', copied: 'Link copied', talkH: 'Talk to Legal House', talk: 'Questions on a matter of your own? Speak with our advocates.', offices: 'All offices and contact details',
-    keep: 'Keep reading', more: 'More from our', seeAll: 'See all articles', back: 'Back to all articles', readIn: 'Read in Hindi',
+    keep: 'Keep reading', more: 'More from our', seeAll: 'See all articles', back: 'Back to all articles', readIn: 'Read in Hindi', shareQa: 'Share this answer on WhatsApp', next: 'Read next',
     switch: 'Language', title: 'Legal Guides on Land, Property and Criminal Law | Legal House',
     description: 'Plain-language guides on Indian land, property, criminal and banking law by the advocates of Legal House, each citing the statute and court rulings behind it.',
-    feed: 'Guides on Indian land, property, criminal and corporate law',
+    feed: 'Guides on Indian land, property, criminal, banking and recovery law',
     nudge: 'You chose English.', nudgeGo: 'Read this page in English',
   },
   hi: {
     blog: 'Blogs', home: 'होम', eyebrow: 'Legal House की कलम से', min: 'मिनट', read: 'लेख पढ़ें', updated: 'अद्यतन',
-    lede: 'रोज़मर्रा के जीवन से जुड़े कानून पर सरल और प्रमाणिक मार्गदर्शन: भूमि और संपत्ति, आपराधिक और कॉर्पोरेट कानून। हर लेख में संबंधित धारा और न्यायालयों के निर्णयों का संदर्भ दिया गया है।',
+    lede: 'रोज़मर्रा के जीवन से जुड़े कानून पर सरल और प्रमाणिक मार्गदर्शन: भूमि और संपत्ति, आपराधिक कानून, तथा बैंकिंग और वसूली। हर लेख में संबंधित धारा और न्यायालयों के निर्णयों का संदर्भ दिया गया है।',
     search: 'लेख खोजें', placeholder: 'लेख खोजें, जैसे बँटवारा, अग्रिम जमानत', all: 'सभी', filter: 'कानून के क्षेत्र से छाँटें',
     empty: 'आपकी खोज से मेल खाता कोई लेख नहीं मिला। कोई दूसरा शब्द आज़माएँ या कानून का कोई अन्य क्षेत्र चुनें।',
     ctaEy: 'आपका कोई अपना प्रश्न है?', ctaH: 'Legal House के अधिवक्ताओं से बात करें।', contact: 'संपर्क करें', book: 'निःशुल्क परामर्श बुक करें',
     disclaimer: 'ये लेख केवल सामान्य कानूनी जानकारी के लिए हैं। ये कानूनी सलाह नहीं हैं और इनसे अधिवक्ता-मुवक्किल संबंध नहीं बनता। अपने मामले के तथ्यों पर सलाह के लिए किसी योग्य अधिवक्ता से परामर्श करें।',
     inArticle: 'इस लेख में', share: 'यह लेख साझा करें', copy: 'लिंक कॉपी करें', copied: 'लिंक कॉपी हुआ', talkH: 'Legal House से बात करें', talk: 'अपने मामले पर कोई प्रश्न है? हमारे अधिवक्ताओं से बात करें।', offices: 'सभी कार्यालय और संपर्क विवरण',
-    keep: 'और पढ़ें', more: 'हमारे', seeAll: 'सभी लेख देखें', back: 'सभी लेखों पर वापस', readIn: 'Read in English',
+    keep: 'और पढ़ें', more: 'हमारे', seeAll: 'सभी लेख देखें', back: 'सभी लेखों पर वापस', readIn: 'Read in English', shareQa: 'यह उत्तर WhatsApp पर भेजें', next: 'आगे पढ़ें',
     switch: 'भाषा', title: 'भूमि, संपत्ति और आपराधिक कानून पर हिंदी लेख | Legal House',
     description: 'भारतीय भूमि, संपत्ति, आपराधिक और बैंकिंग कानून पर Legal House के अधिवक्ताओं के सरल हिंदी लेख, हर लेख में धारा और न्यायालय के निर्णयों के संदर्भ के साथ।',
-    feed: 'भारतीय भूमि, संपत्ति, आपराधिक और कॉर्पोरेट कानून पर हिंदी लेख',
+    feed: 'भारतीय भूमि, संपत्ति, आपराधिक, बैंकिंग और वसूली कानून पर हिंदी लेख',
     nudge: 'आपने हिन्दी चुनी है।', nudgeGo: 'यह पृष्ठ हिन्दी में पढ़ें',
   },
 };
@@ -99,7 +99,7 @@ const P = {
   hi: { onPage: 'इस पृष्ठ पर', areas: 'प्रैक्टिस क्षेत्र', eyebrow: 'प्रैक्टिस क्षेत्र', expertise: 'Area of Expertise', handle: 'हम किन मामलों में कार्य करते हैं', forums: 'न्यायालय और मंच', guides: 'हमारे Blogs से मार्गदर्शन', faq: 'अक्सर पूछे जाने वाले प्रश्न', other: 'अन्य प्रैक्टिस क्षेत्र', area: 'प्रैक्टिस क्षेत्र', areaLink: 'Legal House ऐसे मामलों में कैसे कार्य करता है', begin: 'मामला कैसे शुरू होता है', beginText: 'पहले परामर्श में तथ्यों, आपके पास उपलब्ध कागज़ों और लागू समय-सीमाओं को देखा जाता है। फिर हम सही मंच और अगले कदम पर सलाह देते हैं, जहाँ उपयोगी हो वहाँ लिखित में।', disclaimer: 'यह पृष्ठ उन कानूनी क्षेत्रों का विवरण है जिनमें Legal House प्रैक्टिस करता है। यह सामान्य जानकारी है, कानूनी सलाह या कार्य का आग्रह नहीं।' },
 };
 
-const PHONES = ['+91 93431 38491', '+91 9893555578'];
+const PHONES = ['+91 98935 55578'];
 const OFFICE_PHONE = '0731 4072188';
 const BOOKING = '9893555578';
 const WHATSAPP = '919893555578';
@@ -129,6 +129,8 @@ const NAV = [
 ];
 
 const ICON = {
+  chat: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg>',
+  close: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>',
   phone: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
   mail: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>',
   pin: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
@@ -161,13 +163,27 @@ function header(lang, hrefs, current = 'blog') {
   const links = NAV.map((l) => `<a href="${l.blog ? LISTING[lang] : l.href}"${isCur(l) ? ' aria-current="page"' : ''}>${l.name}</a>`).join('');
   return `<a class="skip" href="#main">Skip to content</a>
 <div class="lh-chrome" lang="en">
-<div class="lh-top"><div class="wrap"><span class="appt"><span class="lbl">Request Appointment:</span><a href="tel:${PHONES[0].replace(/\s/g, '')}">${PHONES[0]}</a><span class="sep">|</span><a class="p2" href="tel:${PHONES[1].replace(/\s/g, '')}">${PHONES[1]}</a></span></div></div>
+<div class="lh-top"><div class="wrap"><button type="button" class="lh-chip" data-enquiry aria-haspopup="dialog" aria-controls="lh-enq"><span class="lh-chip-ico" aria-hidden="true">${ICON.chat}</span><span class="lh-chip-t"><span class="q">Facing this issue? </span><b>Speak to our team.</b></span></button><span class="appt"><span class="lbl">Request Appointment:</span><a href="tel:+${WHATSAPP}">${ICON.phone}<span>${BOOKING_SHOW}</span></a></span></div></div>
 <header class="lh-bar"><div class="wrap">
   <a href="/" class="brand"><img src="/assets/legal-house-logo-full.png" alt="Legal House — Advocates &amp; Consultants" width="260" height="68"></a>
   <nav class="lh-nav" aria-label="Main">${links}<a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a></nav>
   <button class="lh-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="lh-mnav">${ICON.menu}</button>
 </div>
 <nav class="lh-mnav" id="lh-mnav" aria-label="Main" hidden>${links}<a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} Book Free Consultation</a></nav>
+<dialog class="lh-enq" id="lh-enq" aria-labelledby="lh-enq-h"><form method="dialog" class="lh-enq-x-f"><button class="lh-enq-x" aria-label="Close">${ICON.close}</button></form>
+  <p class="lh-enq-eb">${ICON.chat} Legal House</p>
+  <h2 id="lh-enq-h">Facing this issue? Speak to our team.</h2>
+  <p class="lh-enq-sub">Share your name, number and city. Your message opens in WhatsApp, ready to send to our team.</p>
+  <form class="lh-enq-f" data-enq-form>
+    <label>Your name<input name="n" required autocomplete="name"></label>
+    <label>Phone number<input name="p" required type="tel" inputmode="tel" autocomplete="tel"></label>
+    <label>City<input name="c" autocomplete="address-level2"></label>
+    <label>What is it about? <span>(optional)</span><textarea name="m" rows="3"></textarea></label>
+    <button type="submit" class="btn-wa">${ICON.whatsapp} Send on WhatsApp</button>
+    <a class="lh-enq-call" href="tel:+${WHATSAPP}">${ICON.phone} Or call ${BOOKING_SHOW}</a>
+  </form>
+  <p class="lh-enq-note">Sharing your details does not by itself create an advocate and client relationship.</p>
+</dialog>
 </header>
 <div class="lang-nudge" data-page-lang="${lang}" hidden><div class="wrap">${['en', 'hi'].filter((l) => l !== lang && hrefs[l]).map((l) => `<span lang="${l}">${U[l].nudge}</span> <a href="${hrefs[l]}" hreflang="${l}" lang="${l}" data-lang="${l}">${U[l].nudgeGo} →</a>`).join('')}<button type="button" class="nudge-x" aria-label="Close">×</button></div></div>
 </div>`;
@@ -206,6 +222,9 @@ const SCRIPT = `<script>
   if(nd&&st){var pref=st.getItem(K),pl=nd.getAttribute('data-page-lang');if(pref&&pref!==pl&&!st.getItem(K+'-x')&&nd.querySelector('a[data-lang="'+pref+'"]'))nd.removeAttribute('hidden');
     var x=nd.querySelector('.nudge-x');if(x)x.addEventListener('click',function(){nd.setAttribute('hidden','');try{st.setItem(K,pl);}catch(e){}});}
   document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-copy');var done=function(){var l=b.querySelector('.lbl');if(l){var o=l.textContent;l.textContent=b.getAttribute('data-copied')||'Link copied';setTimeout(function(){l.textContent=o;},1800);}};if(navigator.clipboard)navigator.clipboard.writeText(u).then(done,done);else done();});});
+  var dg=document.getElementById('lh-enq');
+  document.querySelectorAll('[data-enquiry]').forEach(function(b){b.addEventListener('click',function(){if(!dg)return;if(dg.showModal)dg.showModal();else dg.setAttribute('open','');var i=dg.querySelector('input');if(i)i.focus();});});
+  if(dg){dg.addEventListener('click',function(e){if(e.target===dg)dg.close();});var ef=dg.querySelector('[data-enq-form]');if(ef)ef.addEventListener('submit',function(e){e.preventDefault();var v=function(k){return (ef.elements[k].value||'').trim();};var t='Hi Legal House, I would like to speak to your team.\\nName: '+v('n')+'\\nPhone: '+v('p')+(v('c')?'\\nCity: '+v('c'):'')+(v('m')?'\\nAbout: '+v('m'):'')+'\\nPage: '+document.title+' '+location.href.split('#')[0];window.open('https://wa.me/${WHATSAPP}?text='+encodeURIComponent(t),'_blank','noopener');dg.close();});}
   var q=document.getElementById('q'),chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('[data-cat]'),empty=document.querySelector('.empty');
   if(cards.length){var cat='all';var run=function(){var s=(q&&q.value||'').trim().toLowerCase(),n=0;cards.forEach(function(c){var ok=(cat==='all'||c.getAttribute('data-cat')===cat)&&(!s||c.getAttribute('data-text').indexOf(s)>-1);c.hidden=!ok;if(ok)n++;});if(empty)empty.hidden=n>0;};
     chips.forEach(function(c){c.addEventListener('click',function(){cat=c.getAttribute('data-filter');chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===c));});run();});});
@@ -234,6 +253,8 @@ function head({ lang, title, description, canonical, type, image, imageAlt, them
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="${themeColor || '#FAF8F3'}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Legal House — ${U[lang].blog}" href="${feed}">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="Legal House">
@@ -276,7 +297,17 @@ function helpBox(p, lang, cls = 'help-box') {
   if (!p.help) return '';
   const a = A[lang];
   const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`${a.waText} ${p.title}`)}`;
-  return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p><p>${esc(p.help.text)}</p><div class="hb-btns"><a class="btn-gold" href="tel:+${WHATSAPP}">${ICON.phone} ${a.call} ${BOOKING_SHOW}</a><a class="btn-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp} ${a.wa}</a></div></aside>`;
+  const btns = `<div class="hb-btns"><a class="btn-gold" href="tel:+${WHATSAPP}">${ICON.phone} ${a.call} ${BOOKING_SHOW}</a><a class="btn-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp} ${a.wa}</a></div>`;
+  // In the sidebar the buttons come straight under the title, so they stay in view (Jerry, 28 Dec 2026).
+  if (cls.includes('help-side')) return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p>${btns}<p class="hb-note">${esc(p.help.text)}</p></aside>`;
+  return `<aside class="${cls}" aria-label="${esc(p.help.title)}"><p class="hb-h">${esc(p.help.title)}</p><p>${esc(p.help.text)}</p>${btns}</aside>`;
+}
+
+// Mobile: a slim bar with Call and WhatsApp that stays at the bottom of the screen on article pages.
+function mobileBar(p, lang) {
+  const a = A[lang];
+  const wa = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(p.waText || `${a.waText} ${p.title}`)}`;
+  return `<nav class="mbar" aria-label="${lang === 'hi' ? 'संपर्क' : 'Contact'}"><a class="mb-call" href="tel:+${WHATSAPP}">${ICON.phone}<span>${a.call}</span></a><a class="mb-wa" href="${wa}" rel="noopener" target="_blank">${ICON.whatsapp}<span>WhatsApp</span></a></nav>`;
 }
 
 // Author details: bar memberships, with a placeholder only in a preview build. The enrolment number is not shown (Jerry, 21 Dec 2026).
@@ -328,11 +359,17 @@ function buildPost(p) {
   const body = readFileSync(join(ROOT, 'content/blog', `${p.slug}.html`), 'utf8').replace(/<div class="keybox">\s*<p>[^<]*<\/p>/, `<div class="keybox"><p class="qa-h">${A[lang].quick}</p>`);
   const author = authors[p.author];
   const minutes = readMinutes(p);
+  const kb = body.match(/<div class="keybox">([\s\S]*?)<\/div>/);
+  const kbPoints = kb ? [...kb[1].matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => '• ' + m[1].replace(/<[^>]+>/g, '').trim()) : [];
+  const qaText = `${p.title}\n\n${kbPoints.join('\n')}\n\n${SITE}/blog/${p.slug}/`;
+  const qaShare = `<a class="qa-share" href="https://wa.me/?text=${encodeURIComponent(qaText)}" rel="noopener" target="_blank">${ICON.whatsapp} ${U[lang].shareQa}</a>`;
   const headings = [...body.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)];
   const toc = headings.map((m) => `<li><a href="#${m[1]}">${m[2]}</a></li>`).join('') + (p.faqs && p.faqs.length ? `<li><a href="#faq">${a.faq}</a></li>` : '');
   const cat = categories[p.category];
   const others = listedIn(lang).filter((o) => o.slug !== p.slug && o.slug !== p.alternate);
   const related = [...others.filter((o) => o.category === p.category), ...others.filter((o) => o.category !== p.category)].slice(0, 3);
+  const nextLinks = (list) => list.map((o) => `<li><a href="/blog/${o.slug}/">${esc(o.title)}</a></li>`).join('');
+  const readNext = (cls, list) => list.length ? `<aside class="read-next ${cls}" aria-label="${u.next}"><p class="rn-h">${u.next}</p><ul>${nextLinks(list)}</ul></aside>` : '';
   const alt = altOf(p);
   const pa = practiceFor(p.category);
   const hrefs = { [lang]: `/blog/${p.slug}/` };
@@ -383,7 +420,7 @@ function buildPost(p) {
 
   const th = themeFor(p);
   return `${head({ lang, title: `${p.seoTitle || p.title} | Legal House`, description: p.description, canonical: url(p), type: 'article', image: hasCover(p) ? coverJpg(p) : '', imageAlt: p.title, themeColor: themesFile.themes[th].bg, extra })}
-<body class="is-post t-${th}">
+<body class="is-post has-mbar t-${th}">
 ${header(lang, hrefs)}
 <div class="progress" aria-hidden="true"><span></span></div>
 <main id="main">
@@ -403,13 +440,14 @@ ${header(lang, hrefs)}
         <p class="dek">${esc(p.description)}</p>
         <div class="byline">${authorPhoto(author, 44, 'bl-photo')}<div><p class="bl-name">${a.by} ${authorProfile(author, lang) ? `<a href="${authorProfile(author, lang)}" rel="author">${esc(authorName(author, lang))}</a>` : `<strong>${esc(authorName(author, lang))}</strong>`}</p><p class="bl-dates">${a.published} <time datetime="${p.published}">${fmtDate(p.published, lang)}</time>${p.updated && p.updated !== p.published ? ` · ${a.updated} <time datetime="${p.updated}">${fmtDate(p.updated, lang)}</time>` : ` · ${a.updated} <time datetime="${p.published}">${fmtDate(p.published, lang)}</time>`}${alt ? ` · <a href="/blog/${alt.slug}/" hreflang="${alt.lang}" lang="en">Read in ${LANG_NAME[alt.lang]}</a>` : ''}</p></div></div>
       </header>
-      ${toc ? `<nav class="toc toc-inline" aria-label="${u.inArticle}"><p>${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
+      ${toc ? `<details class="toc toc-inline"><summary>${u.inArticle}</summary><ol>${toc}</ol></details>` : ''}
       <div class="prose">
-${body}
+${body.replace(/(<div class="keybox">[\s\S]*?<\/div>)/, `$1\n${qaShare}\n${readNext('rn-top', related.slice(0, 1))}`)}
       </div>
       ${judgHtml}
       ${helpBox(p, lang)}
       ${faqHtml}
+      ${readNext('rn-end', related.slice(1, 3))}
       ${srcHtml}
       ${pa ? `<a class="practice-link" href="${practicePath(pa, lang)}"><span class="pl-k">${P[lang].area}</span><span class="pl-t">${esc(pa[lang].title)}</span><span class="pl-d">${P[lang].areaLink} ${ICON.arrow}</span></a>` : ''}
       <section class="author-box">
@@ -421,14 +459,15 @@ ${body}
       <p class="back"><a href="${LISTING[lang]}">${ICON.back} ${u.back}</a></p>
     </article>
     <aside class="side">
+      ${p.help ? helpBox(p, lang, 'side-card help-side') : `<div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>`}
       ${toc ? `<nav class="toc" aria-label="${u.inArticle}"><p class="side-h">${u.inArticle}</p><ol>${toc}</ol></nav>` : ''}
       ${share}
-      ${p.help ? helpBox(p, lang, 'side-card help-side') : `<div class="side-card"><p class="side-h">${u.talkH}</p><p>${u.talk}</p><a class="btn-gold" href="tel:${BOOKING}">${ICON.phone} ${u.book}</a>${pa ? `<a class="side-link" href="${practicePath(pa, lang)}">${esc(pa[lang].title)} ${ICON.arrow}</a>` : ''}<a class="side-link" href="/#location">${u.offices} ${ICON.arrow}</a></div>`}
     </aside>
   </div>
   ${relHtml}
 </main>
 ${footer()}
+${mobileBar(p, lang)}
 ${SCRIPT}
 </body>
 </html>
@@ -525,7 +564,7 @@ function buildPractice(area, lang) {
   const toc = [['handle', pl.handle], ['forums', pl.forums], ['begin', pl.begin], ...(guides.length ? [['guides', pl.guides]] : []), ['faq', pl.faq]]
     .map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('');
   return `${head({ lang, title: `${d.seoTitle} | Legal House`, description: d.description, canonical, type: 'website', extra })}
-<body class="is-post is-practice">
+<body class="is-post is-practice has-mbar">
 ${header(lang, hrefs, 'practice')}
 <main id="main">
   <div class="post-hero"><div class="wrap">
@@ -536,7 +575,7 @@ ${header(lang, hrefs, 'practice')}
   <div class="wrap post-layout">
     <article>
       <header class="post-head"><p class="dek">${esc(d.description)}</p></header>
-      <nav class="toc toc-inline" aria-label="${pl.onPage}"><p>${pl.onPage}</p><ol>${toc}</ol></nav>
+      <details class="toc toc-inline"><summary>${pl.onPage}</summary><ol>${toc}</ol></details>
       <div class="prose">
         ${d.intro.map((t) => `<p>${esc(t)}</p>`).join('\n        ')}
         <h2 id="handle">${pl.handle}</h2>
@@ -558,6 +597,7 @@ ${header(lang, hrefs, 'practice')}
   </div>
 </main>
 ${footer()}
+${mobileBar({ waText: lang === 'hi' ? `नमस्ते Legal House, मुझे ${d.title} से जुड़े मामले पर बात करनी है।` : `Hello Legal House, I would like to discuss a matter about ${d.title}.` }, lang)}
 ${SCRIPT}
 </body>
 </html>
@@ -606,7 +646,7 @@ function buildAuthor(au, lang) {
   ].filter(Boolean);
   const links = (au.sameAs || []).map((h) => `<a href="${h}" rel="noopener me" target="_blank">${h.includes('linkedin') ? `${ICON.linkedin} LinkedIn` : h.includes('instagram') ? `${ICON.instagram} Instagram` : h}</a>`).join('');
   return `${head({ lang, title: `${title} | Legal House`, description: metaDesc(bio[0]), canonical, type: 'profile', extra })}
-<body class="is-post is-author">
+<body class="is-post is-author has-mbar">
 ${header(lang, hrefs, 'about')}
 <main id="main">
   <div class="post-hero"><div class="wrap">
@@ -630,6 +670,7 @@ ${header(lang, hrefs, 'about')}
   </div>
 </main>
 ${footer()}
+${mobileBar({ waText: lang === 'hi' ? 'नमस्ते Legal House, मुझे अपने मामले पर बात करनी है।' : 'Hello Legal House, I would like to discuss my matter.' }, lang)}
 ${SCRIPT}
 </body>
 </html>
