@@ -45,7 +45,7 @@ function ExpertiseSection({ onOpenArea }) {
         <div style={{ marginTop: 56, display: 'flex', gap: 56, alignItems: 'flex-start', flexWrap: 'wrap' }} className="lh-expertise-layout">
           <div className="lh-expertise-photo" style={{ position: 'relative', width: 320, flexShrink: 0, margin: '0 auto' }}>
             <div style={{ borderRadius: 16, overflow: 'hidden', boxShadow: 'var(--shadow-xl)' }}>
-              <img src={tabImages[activeTab]} alt="Legal House — practice" style={{ width: '100%', height: 420, objectFit: 'cover', display: 'block' }} />
+              <img loading="lazy" decoding="async" src={tabImages[activeTab]} alt="Legal House — practice" style={{ width: '100%', height: 420, objectFit: 'cover', display: 'block' }} />
             </div>
             {activeBubbles.map((icon, i) => (
               <div key={icon} style={{

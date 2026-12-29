@@ -11,6 +11,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="canonical" href="https://legalhouselawfirm.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Legal House — Advocates & Consultants">
@@ -44,12 +45,31 @@ REMOVE THIS LINE to enable analytics -->
   section[id], footer[id] { scroll-margin-top: 145px; }
   .lh-mobile-toggle { display: none; }
   .lh-top-bar-text { display: inline; }
+  .lh-disc-short { display: none; }
+  .lh-chip { display: inline-flex; align-items: center; gap: 9px; height: 28px; padding: 0 14px 0 4px; margin: -5px 0; border: 1px solid rgba(254,206,0,.45); border-radius: 9999px; background: rgba(254,206,0,.08); color: #F3F4F6; font: 500 13.5px/1 var(--font-sans); cursor: pointer; white-space: nowrap; min-width: 0; animation: lhFloat 3.2s ease-in-out infinite; transition: background .2s, border-color .2s; }
+  .lh-chip b { color: var(--gold-500); font-weight: 700; }
+  .lh-chip:hover, .lh-chip:focus-visible { background: rgba(254,206,0,.18); border-color: var(--gold-500); outline: none; }
+  .lh-chip-ico { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--gradient-gold); color: var(--ink-950); flex: none; }
+  .lh-chip-ico svg { animation: lhNudge 3.2s ease-in-out infinite; }
+  .lh-chip-ico::after { content: ''; position: absolute; inset: 0; border-radius: 50%; animation: lhPing 2.4s ease-out infinite; }
+  .lh-chip-t { overflow: hidden; text-overflow: ellipsis; }
+  @keyframes lhFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+  @keyframes lhPing { 0% { box-shadow: 0 0 0 0 rgba(254,206,0,.55); } 70%, 100% { box-shadow: 0 0 0 8px rgba(254,206,0,0); } }
+  @keyframes lhNudge { 0%, 70%, 100% { transform: rotate(0); } 76% { transform: rotate(-14deg); } 82% { transform: rotate(12deg); } 88% { transform: rotate(-8deg); } 94% { transform: rotate(4deg); } }
+  @media (prefers-reduced-motion: reduce) { .lh-chip, .lh-chip-ico svg, .lh-chip-ico::after { animation: none; } }
 
   @media (max-width: 900px) {
     .lh-desktop-nav { display: none !important; }
     .lh-mobile-toggle { display: flex !important; }
     .lh-top-bar-text { display: none; }
-    .lh-top-bar-label { display: inline !important; }
+    .lh-top-wrap { padding: 0 12px !important; gap: 8px !important; }
+    .lh-disc-short { display: block; }
+    .lh-disc-short.lh-disc-open { display: none; }
+    .lh-disc-full { display: none; }
+    .lh-disc-full.lh-disc-open { display: block; padding: 18px 22px !important; max-height: 55vh !important; }
+    .lh-chip { font-size: 12.5px; padding: 0 10px 0 4px; gap: 7px; }
+    .lh-top-phone { width: 28px; height: 28px; margin: -5px 0; justify-content: center; border-radius: 50%; border: 1px solid rgba(254,206,0,.45); }
+    .lh-top-phone-n { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
     .lh-logo { height: 54px !important; max-width: 210px !important; }
     .lh-hero-section { padding-top: 150px !important; padding-bottom: 48px !important; min-height: 0 !important; }
     .lh-hero-grid { grid-template-columns: 1fr !important; gap: 28px !important; min-height: 0 !important; }

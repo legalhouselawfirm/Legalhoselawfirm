@@ -10,7 +10,7 @@ function AssociatesTeaser() {
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 40 }}>
           {associates.map((m) => (
             <div key={m.id} style={{ position: 'relative', width: 300, height: 340, borderRadius: 6, overflow: 'hidden' }}>
-              <img src={m.image} alt={m.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+              <img loading="lazy" decoding="async" src={m.image} alt={m.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               <div style={{ position: 'absolute', left: 16, right: 16, bottom: 16, background: 'rgba(107,74,46,0.9)', borderRadius: 10, padding: '12px 18px' }}>
                 <p style={{ fontFamily: 'var(--font-sans)', fontWeight: 600, fontSize: 17, color: '#fff', margin: 0 }}>{m.name}</p>
               </div>

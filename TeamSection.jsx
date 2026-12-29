@@ -20,7 +20,7 @@ function TeamSection() {
             <div key={m.id} style={{ position: 'relative', width: 300, marginTop: offsets[i] || 0 }}>
               <div style={{ position: 'relative', background: '#454B64', borderRadius: 22, padding: '0 22px 26px 0' }}>
                 <div style={{ borderRadius: '22px 28px 28px 28px', overflow: 'hidden', height: heights[i] || 360 }}>
-                  <img src={m.image} alt={m.name} style={{ width: '100%', height: '100%', objectFit: m.imageFit || 'cover', transform: m.imageTransform, transformOrigin: 'center' }} />
+                  <img loading="lazy" decoding="async" src={m.image} alt={m.name} style={{ width: '100%', height: '100%', objectFit: m.imageFit || 'cover', transform: m.imageTransform, transformOrigin: 'center' }} />
                 </div>
                 <div style={{ padding: '22px 20px 6px', display: 'flex', flexDirection: 'column', gap: 8 }}>
                   <p style={{ fontFamily: 'var(--font-sans)', fontWeight: 700, fontSize: 19, letterSpacing: 1, color: '#fff', margin: 0, textTransform: 'uppercase', textAlign: 'center', lineHeight: 1.3 }}>{m.name}</p>
