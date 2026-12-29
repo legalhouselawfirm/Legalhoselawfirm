@@ -490,3 +490,23 @@ html[lang="hi"] .prose th { letter-spacing: 0; text-transform: none; font-size: 
   html[lang="en"] .prose h2 { font-size: 28px; }
   .hero-cover { border-radius: 6px; margin: 0 -4px; }
 }
+
+/* ---------- Call and WhatsApp always in reach (28 Dec 2026) ---------- */
+/* Desktop: the contact card leads the sticky sidebar, buttons right under its title. */
+.side .help-side { padding: 20px; }
+.side .help-side .hb-h { margin-bottom: 12px; }
+.side .help-side .hb-btns { gap: 8px; }
+.side .help-side .hb-btns a { padding: 11px 16px; font-size: 14.5px; }
+.side .help-side .hb-note { margin: 12px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+.side .toc { max-height: 38vh; }
+/* Mobile and tablet: a slim bar at the bottom of the screen. */
+.mbar { display: none; }
+@media (max-width: 1080px) {
+  .mbar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); border-top: 1px solid var(--rule); box-shadow: 0 -6px 20px rgba(20,19,15,.08); }
+  .mbar a { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 9999px; font-family: 'DM Sans', system-ui, sans-serif; font-weight: 700; font-size: 16px; text-decoration: none; }
+  .mbar svg { width: 20px; height: 20px; }
+  .mbar .mb-call { background: var(--gold-grad); color: var(--ink); }
+  .mbar .mb-wa { background: #25D366; color: #06331A; }
+  body.has-mbar { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+}
+@media print { .mbar { display: none !important; } body.has-mbar { padding-bottom: 0; } }
