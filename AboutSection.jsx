@@ -11,7 +11,7 @@ function AboutSection() {
           <div style={{ width: 120, height: 2, background: 'linear-gradient(90deg, transparent, var(--gold-600), var(--gold-500), var(--gold-600), transparent)', margin: '20px auto 0' }} />
         </div>
         <p style={{ textAlign: 'center', color: 'rgba(15,12,2,0.8)', fontSize: 20, lineHeight: 1.6, fontFamily: 'var(--font-sans)' }}>
-          Founded in 2013 and headquartered in <strong>Indore, Madhya Pradesh</strong>, Legal House is a full-service law firm built on one uncompromising promise — your remedy should never wait. Our chambers comprising of <strong>Ex-Judges, Senior Advocates, and multi-specialty associates</strong> brings decades of courtroom experience to every matter, appearing before the <strong>Supreme Court, High Courts, District Courts, Family Courts, and Tribunals</strong> across India. We provide our services <strong>PAN India</strong>.
+          Founded in 2013, Legal House is a full-service law firm built on one uncompromising promise — your remedy should never wait. Our chambers comprising of <strong>Ex-Judges, Senior Advocates, and multi-specialty associates</strong> brings decades of courtroom experience to every matter, appearing before the <strong>Supreme Court, High Courts, District Courts, Family Courts, and Tribunals</strong> across India. We provide our services <strong>PAN India</strong>.
         </p>
         <div style={{ marginTop: 56, textAlign: 'center' }}>
           <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 28, color: 'var(--ink-950)', margin: '0 0 8px' }}>Our Promise:</h3>
